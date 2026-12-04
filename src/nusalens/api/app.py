@@ -5,6 +5,7 @@ import statistics
 import time
 from decimal import Decimal
 from pathlib import Path
+from typing import TYPE_CHECKING, Any
 
 import psycopg
 import httpx
@@ -12,28 +13,33 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
-from nusalens.agents.sql_guard import execute_readonly, validate_sql
 from nusalens.config import settings
-from nusalens.pipeline import Pipeline
-from nusalens.retrieval.hybrid_search import HybridSearcher
 from nusalens.warehouse.migrations.runner import MIGRATIONS_DIR
+
+if TYPE_CHECKING:
+    from nusalens.pipeline import Pipeline
+    from nusalens.retrieval.hybrid_search import HybridSearcher
 
 app = FastAPI(title="NusaLens API", version="0.1.0")
 
-_pipeline: Pipeline | None = None
-_searcher: HybridSearcher | None = None
+_pipeline: Any | None = None
+_searcher: Any | None = None
 
 
-def get_pipeline() -> Pipeline:
+def get_pipeline() -> "Pipeline":
     global _pipeline
     if _pipeline is None:
+        # Keep model-backed imports out of startup/readiness checks.  This lets the API surface
+        # report missing Docker/Ollama/index dependencies without importing ML packages/models.
+        from nusalens.pipeline import Pipeline
         _pipeline = Pipeline()
     return _pipeline
 
 
-def get_searcher() -> HybridSearcher:
+def get_searcher() -> "HybridSearcher":
     global _searcher
     if _searcher is None:
+        from nusalens.retrieval.hybrid_search import HybridSearcher
         _searcher = HybridSearcher(settings.db_dsn, device="cpu")
     return _searcher
 
@@ -245,6 +251,8 @@ def search(req: SearchRequest) -> SearchResponse:
 @app.post("/sql", response_model=SqlResponse)
 def run_sql(req: SqlRequest) -> SqlResponse:
     require_ready("database", "migrations")
+    from nusalens.agents.sql_guard import execute_readonly, validate_sql
+
     result = validate_sql(req.sql, settings.db_dsn)
     if not result.ok:
         raise HTTPException(status_code=400, detail=result.reason)

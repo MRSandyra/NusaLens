@@ -1,9 +1,16 @@
-PYTHON := .venv/Scripts/python
+UV ?= uv
+# `uv run python` selects the environment interpreter on Windows, Linux, and macOS.
+# Override PYTHON (for example, `make PYTHON=python verify`) only when you deliberately
+# manage the environment yourself.
+PYTHON ?= $(UV) run python
+# This intentionally avoids installing the project's ML/runtime dependency set.  It has only
+# the packages needed to import the CLI/API surface and validate recorded evidence.
+SMOKE_PYTHON ?= $(UV) run --no-project --with typer==0.27.2 --with pydantic==2.13.5 --with pydantic-settings==2.15.0 --with pyyaml==6.0.3 --with httpx==0.28.1 --with fastapi==0.142.1 --with "psycopg[binary]==3.3.6" python
 
-.PHONY: setup setup-env models migrate seed health ingest index bootstrap verify eval train-embed serve mcp test test-unit test-integration all db-up db-down
+.PHONY: setup setup-env models migrate seed health ingest index bootstrap verify smoke eval train-embed serve mcp test test-unit test-integration all db-up db-down
 
 setup-env:
-	uv sync --group dev
+	$(UV) sync --group dev
 
 models:
 	ollama pull qwen3:4b
@@ -64,5 +71,10 @@ test-integration:
 
 verify:
 	$(PYTHON) scripts/verify_evaluation.py
+
+# No Docker, Ollama, model, dataset, benchmark, or artifact writes.  The first invocation may
+# download the small pinned Python dependencies if they are absent from uv's cache.
+smoke:
+	$(SMOKE_PYTHON) scripts/offline_smoke.py
 
 all: bootstrap verify test

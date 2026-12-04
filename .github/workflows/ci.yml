@@ -8,6 +8,25 @@ permissions:
   contents: read
 
 jobs:
+  offline-smoke:
+    name: Offline smoke (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: astral-sh/setup-uv@v5
+      - name: Install GNU Make on Windows
+        if: runner.os == 'Windows'
+        run: choco install make --no-progress --yes
+      - name: Validate lightweight review surface through Make
+        run: make smoke
+
   quality-and-safe-tests:
     runs-on: ubuntu-latest
     steps:

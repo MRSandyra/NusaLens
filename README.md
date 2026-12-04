@@ -65,7 +65,24 @@ Detailed flow, data schema, and sequence diagram: `docs/ARCHITECTURE.md`.
 
 ## Quickstart
 
-Prerequisites: Python 3.11 with [uv](https://docs.astral.sh/uv/), Docker Compose, and Ollama. GNU Make is optional. The first bootstrap requires network access and downloads the retrieval models plus source datasets; it can take substantial disk space and time. Generated data, model weights, and index artifacts are intentionally ignored by Git.
+There are two intentionally separate paths:
+
+- **Offline review smoke:** Python 3.11, [uv](https://docs.astral.sh/uv/), and GNU Make (or the equivalent `uv` command below). It needs no Docker, Ollama, model, or dataset. The first run may access the package index only to obtain the small, direct, version-pinned smoke dependencies if they are absent from the local uv cache.
+- **Full local runtime:** Python 3.11, uv, Docker Compose, Ollama, GNU Make (optional), reliable network access, and enough free disk/RAM for Postgres, downloaded datasets, two Ollama models, embedding/reranker weights, and generated indexes. Plan for **at least 20 GB free disk and 16 GB RAM**; CPU-only indexing works but is slow. These are planning minima, not a performance guarantee—measure the downloads and memory use on the target machine before relying on them.
+
+Generated data, model weights, indexes, `.env`, and caches are intentionally ignored by Git. `make` refers to GNU Make; on Windows use a GNU Make installation (PowerShell users can use the native bootstrap script instead).
+
+### Lightweight, offline review
+
+```bash
+make smoke
+# equivalent without Make:
+uv run --no-project --with typer==0.27.2 --with pydantic==2.13.5 --with pydantic-settings==2.15.0 --with pyyaml==6.0.3 --with httpx==0.28.1 --with fastapi==0.142.1 --with "psycopg[binary]==3.3.6" python scripts/offline_smoke.py
+```
+
+This validates CLI import/help, checked-in config and active prompts, stored evaluation artifacts, and representative API failure states. It hashes the two consumed evaluation artifacts before and after verification and fails if either changes. It does not start Docker, contact Ollama, load a model, read a dataset, rerun a benchmark, or turn the production gate into a passing result. Its successful result must still report fact coverage 68.6% and `production_gate: NOT_MET`.
+
+### Full local runtime
 
 PowerShell on Windows:
 
@@ -101,7 +118,7 @@ make health
 make verify
 ```
 
-`make verify` (or `./.venv/Scripts/python.exe scripts/verify_evaluation.py` on PowerShell) reads the checked-in evaluation artifacts and prints one JSON summary for retrieval, routing, abstention, and evidence coverage. It does not rerun a benchmark or change metrics. Add `--require-fact-coverage-target` to `scripts/verify_evaluation.py` when a non-zero exit is required for the 80% fact-coverage gate.
+`make verify` (or `uv run python scripts/verify_evaluation.py`) reads the checked-in evaluation artifacts and prints one JSON summary for retrieval, routing, abstention, and evidence coverage. It does not rerun a benchmark or change metrics. Add `--require-fact-coverage-target` to `uv run python scripts/verify_evaluation.py` when a non-zero exit is required for the 80% fact-coverage gate.
 
 Once health is `OK`, start the API and Streamlit UI with `make serve`, then ask a question. The UI reports an actionable unavailable/degraded state when Ollama is down, migrations are pending, or the retrieval index is empty; it labels insufficient evidence as an abstention rather than an answered result.
 
@@ -116,6 +133,8 @@ make verify
 ```
 
 The recorded artifact summary currently reports the `rrf_rerank_exp` retrieval configuration, routing accuracy, abstain recall, and document/hybrid fact coverage. It explicitly sets `production_gate` to `NOT_MET` until fact coverage reaches the 80% target in a newly run benchmark. This is a report of stored evidence, not a new benchmark claim.
+
+For a fast, no-service review of the same evidence plus config/CLI/failure-state checks, run `make smoke`. CI runs this exact Make target on Windows and Linux (installing GNU Make on the Windows runner); the heavier quality suite remains Linux-only because it installs the complete ML dependency set.
 
 ## Limitations and next steps
 
