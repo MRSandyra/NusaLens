@@ -1,0 +1,468 @@
+{
+  "benchmark": "grounded_v2 end-to-end benchmark",
+  "dataset": "eval\\grounded_v3_failures_dev.jsonl",
+  "n_items": 10,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v3-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Mars, apa yang menyebabkan permukaan planet tampak merah-jingga dan mineral apa yang disebut terkait warna itu?",
+        "required_claims": [
+          "Mars adalah planet keempat dari Matahari.",
+          "Warna kemerahan Mars disebabkan oleh besi(III) oksida di permukaannya."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Mars_0",
+          "wikipedia:Mars_370",
+          "wikipedia:Mars_2590",
+          "wikipedia:Alam_4440",
+          "wikipedia:Metana_1480",
+          "wikipedia:Mars_1110",
+          "wikipedia:Planet_5920",
+          "wikipedia:Mars_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kenampakan permukaan Mars yang merah-jingga diakibatkan oleh keberadaan besi(III) oksida, yang lebih dikenal dengan nama hematite. Planet ini sering dijuluki sebagai \"planet merah\" karena tampak dari jauh berwarna kemerah-kemerahan. Metana dapat pula dihasilkan oleh proses non-biologis yang disebut serpentinisasi yang melibatkan air, karbon dioksida, dan mineral olivin.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Mars_0",
+          "wikipedia:Mars_2590"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-doc-008",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Pythagoras, sebagai filsuf seperti apa ia digambarkan, aliran apa yang dirintisnya, dan pemikiran Plato serta Aristoteles dipengaruhi oleh apa?",
+        "required_claims": [
+          "Pythagoras digambarkan sebagai filsuf Yunani Ionia kuno dan perintis pythagoreanisme.",
+          "Ajarannya memengaruhi pemikiran Plato dan Aristoteles."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Plato_0",
+          "wikipedia:Pythagoras_370",
+          "wikipedia:Sokrates_0",
+          "wikipedia:Pythagoras_0",
+          "wikipedia:Filsafat_740",
+          "wikipedia:Sokrates_740",
+          "wikipedia:Pythagoras_5550",
+          "wikipedia:Pythagoras_4810"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pythagoras terus dianggap sebagai seorang filsuf ulung pada Abad Pertengahan, dan filsafatnya sangat berpengaruh terhadap ilmuwan seperti Nicolaus Copernicus, Johannes Kepler, dan Isaac Newton. Pythagoras dari Samos (lahir sekitar tahun 570 SMmeninggal sekitar tahun 495 SM) adalah seorang filsuf Yunani Ionia kuno dan perintis aliran pythagoreanisme. Pemikiran Pythagoras memengaruhi Plato, dan dialog-dialog karya Plato (khususnya Timaios) menunjukkan pengaruh dari ajaran pythagoreanisme. Ajaran politik dan keagamaannya dikenal di kawasan Magna Graecia pada masanya dan telah memengaruhi pemikiran Plato dan Aristoteles, sehingga secara tidak langsung ia juga telah berdampak terhadap perkembangan filsafat Barat.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pythagoras_370",
+          "wikipedia:Pythagoras_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-doc-010",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Telepon, untuk apa pesawat telepon dipakai antara dua orang yang berjauhan, dan bagaimana sinyalnya membantu mereka berkomunikasi?",
+        "required_claims": [
+          "Telepon digunakan untuk bercakap-cakap antara dua orang yang berjauhan.",
+          "Transmisi sinyal listrik melalui jaringan telepon memungkinkan pengguna berkomunikasi dengan pengguna lain."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Telepon_0",
+          "wikipedia:Komunikasi_7770",
+          "wikipedia:Telekomunikasi_0",
+          "wikipedia:Telepon_genggam_1480",
+          "wikipedia:Komunikasi_740",
+          "wikipedia:Radio_1850",
+          "wikipedia:Asymmetric_digital_subscriber_line_0",
+          "wikipedia:Telepon_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Telepon adalah pesawat dengan listrik dan kawat, untuk bercakap-cakap antara dua orang yang berjauhan tempatnya. Kebanyakan telepon beroperasi dengan menggunakan transmisi sinyal listrik dalam jaringan telepon sehingga memungkinkan pengguna telepon untuk berkomunikasi dengan pengguna lainnya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Telepon_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-doc-014",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kalimantan, apa peringkatnya sebagai pulau terbesar di dunia dan berapa persentase wilayah pulau yang berada di Indonesia, Malaysia, serta Brunei?",
+        "required_claims": [
+          "Kalimantan adalah pulau terbesar ketiga di dunia.",
+          "Wilayah pulau terbagi menjadi Indonesia 73 persen, Malaysia 26 persen, dan Brunei 1 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kalimantan_0",
+          "wikipedia:Geografi_Indonesia_370",
+          "wikipedia:Sulawesi_0",
+          "wikipedia:Brunei_Darussalam_0",
+          "wikipedia:Indonesia_0",
+          "wikipedia:Kalimantan_1480",
+          "wikipedia:Indonesia_14060",
+          "wikipedia:Geografi_Indonesia_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kalimantan (toponim: Kalamantan, Calémantan, Kalémantan, Kelamantan, Kilamantan, Klamantan, Klémantan, K'lemantan, Quallamontan), atau juga disebut Borneo oleh dunia internasional, adalah pulau terbesar ketiga di dunia yang terletak di sebelah utara Pulau Jawa dan di sebelah barat Pulau Sulawesi. Pulau Kalimantan dibagi menjadi wilayah Indonesia (73%), Malaysia (26%), dan Brunei (1%).",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kalimantan_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-doc-017",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Fotosintesis, bagaimana tumbuhan berklorofil membentuk karbohidrat dari bahan anorganik? Dengan zat hara, karbon dioksida, air, dan bantuan energi apa proses itu berlangsung?",
+        "required_claims": [
+          "Fotosintesis adalah proses biokimia pembentukan karbohidrat dari bahan anorganik, terutama oleh tumbuhan berklorofil.",
+          "Proses tersebut menggunakan zat hara, karbon dioksida, dan air dengan bantuan energi cahaya matahari."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Fotosintesis_0",
+          "wikipedia:Karbohidrat_0",
+          "wikipedia:Fotosintesis_1480",
+          "wikipedia:Karbohidrat_1850",
+          "wikipedia:Fotosintesis_1110",
+          "wikipedia:Fotosintesis_740",
+          "wikipedia:Botani_740",
+          "wikipedia:Karbon_dioksida_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil. Selain yang mengandung zat hijau daun, ada juga makhluk hidup yang berfotosintesis yaitu alga, dan beberapa jenis bakteri dengan menggunakan zat hara, karbon dioksida, dan air serta dibutuhkan bantuan energi cahaya matahari. Hampir semua makhluk hidup bergantung pada energi yang dihasilkan dalam proses fotosintesis.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Fotosintesis_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-doc-019",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Perserikatan Bangsa-Bangsa, pada tanggal berapa organisasi internasional ini didirikan dan berapa negara anggota PBB tercatat saat berdirinya serta saat ini?",
+        "required_claims": [
+          "Perserikatan Bangsa-Bangsa didirikan pada 24 Oktober 1945.",
+          "PBB memiliki 51 anggota saat didirikan dan 193 anggota saat ini menurut artikel."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Perserikatan_Bangsa-Bangsa_0",
+          "wikipedia:Liga_Bangsa-Bangsa_0",
+          "wikipedia:Perserikatan_Bangsa-Bangsa_370",
+          "wikipedia:Perserikatan_Bangsa-Bangsa_2590",
+          "wikipedia:Organisasi_Penerbangan_Sipil_Internasional_0",
+          "wikipedia:Organisasi_internasional_0",
+          "wikipedia:Majelis_Umum_Perserikatan_Bangsa-Bangsa_0",
+          "wikipedia:Dana_Anak-Anak_Perserikatan_Bangsa-Bangsa_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sebagai tindak lanjut Atlantic Charter tersebut, pada tanggal 25 April 1945, Konferensi PBB tentang Organisasi Internasional diadakan di San Francisco, dengan dihadiri oleh 50 pemerintah negara, dan sejumlah organisasi non-pemerintah yang terlibat dalam penyusunan Piagam Perserikatan Bangsa-Bangsa (Declaration of the United Nations). Pada saat didirikan, PBB memiliki 51 negara anggota dan saat ini terdapat 193 anggota PBB.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Perserikatan_Bangsa-Bangsa_370",
+          "wikipedia:Perserikatan_Bangsa-Bangsa_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Cengkih, bagian bunga apa yang kering dan beraroma serta dari keluarga pohon apa? Tanaman ini berasal dari mana dan digunakan untuk apa, lalu berikan Life expectancy at birth, total (years) Indonesia tahun 2024.",
+        "required_claims": [
+          "Cengkih adalah kuncup bunga kering beraroma dari keluarga Myrtaceae dan tanaman asli Indonesia.",
+          "Cengkih digunakan sebagai bumbu masakan pedas di negara Eropa dan bahan utama rokok kretek Indonesia.",
+          "Life expectancy at birth, total Indonesia tahun 2024 adalah 71.288 tahun."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Cengkih_0",
+          "wikipedia:Cengkih_740",
+          "wikipedia:Cengkih_370",
+          "wikipedia:Cengkih_1110",
+          "wikipedia:Tanjung_(pohon)_0",
+          "wikipedia:Cengkih_1480",
+          "wikipedia:Sakura_0",
+          "wikipedia:Kapuk_randu_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Adalah kuncup bunga kering beraroma dari keluarga pohon Myrtaceae. Selain itu, cengkih dapat mengobati gangguan pencernaan seperti diare, sakit perut yang berasal dari kembung dan dispepsia. Cengkih adalah tanaman asli Indonesia, banyak digunakan sebagai bumbu masakan pedas di negara-negara Eropa, dan sebagai bahan utama rokok kretek khas Indonesia. Hasil SQL terverifikasi (indikator Life expectancy at birth, total (years); negara Indonesia; tahun 2024): 71.288",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Cengkih_0",
+          "wikipedia:Cengkih_740",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Life expectancy at birth, total (years)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "71.288"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Life expectancy at birth, total (years), Indonesia 2024",
+          "value": "71.288"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Nil, ke mana Sungai Nil mengalir dan apakah arah umumnya ke utara? Di benua mana sungai ini terpanjang, lalu berikan School enrollment, primary (% gross) Indonesia tahun 2024.",
+        "required_claims": [
+          "Sungai Nil mengalir ke utara di timur laut Afrika dan bermuara ke Laut Mediterania.",
+          "Sungai Nil adalah sungai terpanjang di Afrika.",
+          "School enrollment, primary Indonesia tahun 2024 adalah 100.036318150714 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Nil_0",
+          "wikipedia:Afrika_370",
+          "wikipedia:Sudan_0",
+          "wikipedia:Peradaban_Lembah_Sungai_Nil_0",
+          "wikipedia:Sungai_Nil_370",
+          "wikipedia:Sungai_Nil_1110",
+          "wikipedia:Sungai_Amazon_1850",
+          "wikipedia:Kenya_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sungai Nil adalah sungai besar yang mengalir ke utara di timur laut Afrika. Sungai Nil merupakan sungai terpanjang di Afrika, dan sempat dianggap sebagai sungai terpanjang di dunia, hingga penelitian terbaru menunjukkan bahwa Sungai Amazon sedikit lebih panjang. Hasil SQL terverifikasi (indikator School enrollment, primary (% gross); negara Indonesia; tahun 2024): 100.036318150714",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Nil_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'School enrollment, primary (% gross)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "100.036318150714"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "School enrollment, primary (% gross), Indonesia 2024",
+          "value": "100.036318150714"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-hybrid-013",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Bandung, apa peran Bandung sebagai ibu kota dan pusat pemerintahan serta perekonomian Jawa Barat, dan pada posisi berapa kota ini diurutkan menurut besarnya di Indonesia, lalu berikan Services, value added (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kota Bandung adalah ibu kota sekaligus pusat pemerintahan dan perekonomian Provinsi Jawa Barat.",
+          "Kota Bandung adalah kota terbesar keempat di Indonesia.",
+          "Services, value added Indonesia tahun 2024 adalah 43.7709161521491 persen dari PDB."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Bandung_0",
+          "wikipedia:Kota_Bandung_1110",
+          "wikipedia:Jawa_0",
+          "wikipedia:Kota_Bandung_2960",
+          "wikipedia:Jawa_2960",
+          "wikipedia:Kota_Semarang_0",
+          "wikipedia:Ngamprah,_Bandung_Barat_0",
+          "wikipedia:Kabupaten_Bandung_2220"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kota Bandung () adalah ibu kota yang sekaligus menjadi pusat pemerintahan dan perekonomian dari provinsi Jawa Barat, Indonesia. Yana ditangkap Komisi Pemberantasan Korupsi pada 15 April 2023 atas dugaan menerima suap, sehingga posisi wali kota Bandung kembali kosong. Hasil SQL terverifikasi (indikator Services, value added (% of GDP); negara Indonesia; tahun 2024): 43.7709161521491",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Bandung_0",
+          "wikipedia:Kota_Bandung_1110",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Services, value added (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "43.7709161521491"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Services, value added (% of GDP), Indonesia 2024",
+          "value": "43.7709161521491"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v3-hybrid-014",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Candi Prambanan, tiga dewa apa yang disebut sebagai Trimurti dan pada abad berapa candi ini dibangun, lalu berikan Gross capital formation (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Candi Prambanan dibangun pada abad ke-9 Masehi.",
+          "Candi Prambanan dipersembahkan kepada Trimurti: Brahma, Wisnu, dan Siwa.",
+          "Gross capital formation Indonesia tahun 2024 adalah 31.396316156558 persen dari PDB."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Candi_Prambanan_0",
+          "wikipedia:Candi_Prambanan_370",
+          "wikipedia:Candi_Prambanan_2220",
+          "wikipedia:Candi_0",
+          "wikipedia:Candi_Prambanan_3700",
+          "wikipedia:Candi_Prambanan_2590",
+          "wikipedia:Candi_1480",
+          "wikipedia:Gunung_Lawu_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Candi yang juga disebut sebagai Rara Jonggrang ini dipersembahkan untuk Trimurti, tiga dewa utama Hindu yaitu dewa Brahma sebagai dewa pencipta, dewa Wisnu sebagai dewa pemelihara, dan dewa Siwa sebagai dewa pemusnah. Candi Prambanan () adalah bangunan candi bercorak agama Hindu terbesar di Indonesia yang dibangun pada abad ke-9 Masehi. Hasil SQL terverifikasi (indikator Gross capital formation (% of GDP); negara Indonesia; tahun 2024): 31.396316156558",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Candi_Prambanan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gross capital formation (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "31.396316156558"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gross capital formation (% of GDP), Indonesia 2024",
+          "value": "31.396316156558"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

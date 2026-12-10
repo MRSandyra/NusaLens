@@ -1,0 +1,65 @@
+{
+  "benchmark": "grounded_v2 end-to-end benchmark",
+  "dataset": "eval\\grounded_v3_nile_dev.jsonl",
+  "n_items": 1,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v3-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Nil, ke arah mana Sungai Nil mengalir dan ke laut mana alirannya menuju, serta di benua mana sungai ini terpanjang, lalu berikan School enrollment, primary (% gross) Indonesia tahun 2024.",
+        "required_claims": [
+          "Sungai Nil mengalir ke utara di timur laut Afrika dan bermuara ke Laut Mediterania.",
+          "Sungai Nil adalah sungai terpanjang di Afrika.",
+          "School enrollment, primary Indonesia tahun 2024 adalah 100.036318150714 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Nil_0",
+          "wikipedia:Sungai_Nil_1110",
+          "wikipedia:Peradaban_Lembah_Sungai_Nil_0",
+          "wikipedia:Sudan_0",
+          "wikipedia:Sungai_Amazon_1850",
+          "wikipedia:Sungai_Nil_370",
+          "wikipedia:Kenya_740",
+          "wikipedia:Laut_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sungai Nil adalah sungai besar yang mengalir ke utara di timur laut Afrika. Mengikuti arus sungai, sedangkan yang menuju ke selatan (melawan arus) didorong oleh angin yang biasanya bertiup ke daratan dari L. Sungai Nil merupakan sungai terpanjang di Afrika, dan sempat dianggap sebagai sungai terpanjang di dunia, hingga penelitian terbaru menunjukkan bahwa Sungai Amazon sedikit lebih panjang. Hasil SQL terverifikasi (indikator School enrollment, primary (% gross); negara Indonesia; tahun 2024): 100.036318150714",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Nil_0",
+          "wikipedia:Sungai_Nil_1110",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'School enrollment, primary (% gross)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "100.036318150714"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "School enrollment, primary (% gross), Indonesia 2024",
+          "value": "100.036318150714"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

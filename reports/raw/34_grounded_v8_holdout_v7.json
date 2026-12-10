@@ -1,0 +1,1878 @@
+{
+  "benchmark": "grounded v8 holdout end-to-end benchmark",
+  "dataset": "eval\\grounded_v8_holdout.jsonl",
+  "n_items": 40,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v8-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Aksara, Apa yang dimaksud aksara dan apa sebutan lain untuk aksara?",
+        "required_claims": [
+          "Aksara adalah sistem simbol visual untuk mengungkapkan unsur-unsur dalam suatu bahasa.",
+          "Istilah lain untuk aksara adalah sistem tulisan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Aksara_0",
+          "wikipedia:Prasejarah_0",
+          "wikipedia:Aksara_Nusantara_2590",
+          "wikipedia:Aksara_Nusantara_2960",
+          "wikipedia:Aksara_Jawa_0",
+          "wikipedia:Kanji_0",
+          "wikipedia:Aksara_Jawa_2590",
+          "wikipedia:Nusa_Tenggara_Barat_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Aksara atau sistem penulisan adalah suatu sistem simbol visual yang tertera pada kertas maupun media lainnya (batu, kayu, kain, dll) untuk mengungkapkan unsur-unsur yang ekspresif dalam suatu bahasa. Istilah lain untuk menyebut aksara adalah sistem tulisan. Unsur-unsur yang lebih kecil yang terkandung dalam suatu aksara antara lain: grafem, huruf, diakritik, tanda baca, dsb.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Aksara_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Aljabar, Bidang matematika apa yang mencakup aljabar dan apa yang dipelajari aljabar secara umum?",
+        "required_claims": [
+          "Aljabar adalah salah satu bagian dari matematika bersama teori bilangan, geometri, dan analisis.",
+          "Aljabar mempelajari simbol-simbol matematika dan aturan untuk memanipulasi simbol tersebut."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Aljabar_0",
+          "wikipedia:Aljabar_740",
+          "wikipedia:Matematika_0",
+          "wikipedia:Aljabar_370",
+          "wikipedia:Aljabar_1480",
+          "wikipedia:Kalkulus_0",
+          "wikipedia:Aljabar_Boolean_0",
+          "wikipedia:Matematika_4070"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Aljabar (dari bahasa Arab الجبر \"al-jabr\" yang berarti \"pengumpulan bagian yang rusak\") adalah salah satu bagian dari bidang matematika yang luas, bersama-sama dengan teori bilangan, geometri dan analisis. Dalam bentuk paling umum, aljabar adalah ilmu yang mempelajari simbol-simbol matematika dan aturan untuk memanipulasi simbol-simbol ini; aljabar adalah benang pemersatu dari hampir semua bidang matematika. Aljabar semesta, di mana sifat-sifat yang umum untuk semua struktur aljabar dipelajari. Aljabar abstrak merupakan topik utama dalam matematika tingkat lanjut, yang dipelajari terutama oleh para profesional dan pakar matematika.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Aljabar_0",
+          "wikipedia:Aljabar_1480"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Aluminium, Apa lambang dan nomor atom aluminium, serta bagaimana kelimpahannya sebagai logam?",
+        "required_claims": [
+          "Lambang aluminium adalah Al dan nomor atomnya 13.",
+          "Aluminium adalah logam paling berlimpah."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Aluminium_0",
+          "wikipedia:Metaloid_7400",
+          "wikipedia:Besi_0",
+          "wikipedia:Nonlogam_3700",
+          "wikipedia:Timbal_740",
+          "wikipedia:Talium_0",
+          "wikipedia:Litium_0",
+          "wikipedia:Metaloid_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Lambang aluminium ialah Al (Bahasa Latin: Aluminium), dan nomor atomnya 13. Aluminium ialah unsur kimia. Aluminium ialah logam paling berlimpah.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Aluminium_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Api, Apa yang terjadi secara kimia saat api menyala dan apa yang dilepaskan dari pembakaran?",
+        "required_claims": [
+          "Api adalah oksidasi cepat bahan bakar dalam proses pembakaran eksotermik.",
+          "Pembakaran melepaskan panas, cahaya, dan berbagai produk reaksi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Api_0",
+          "wikipedia:Biogas_370",
+          "wikipedia:Kimia_740",
+          "wikipedia:Kalium_4440",
+          "wikipedia:Las_gas_370",
+          "wikipedia:Hidrogen_0",
+          "wikipedia:Metana_370",
+          "wikipedia:Reaksi_kimia_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Api adalah oksidasi cepat suatu bahan (bahan bakar) dalam proses kimia eksotermik dari pembakaran, yang mengakibatkan pelepasan panas, cahaya, dan berbagai produk reaksi. Tergantung pada zat yang menyala, dan zat lain yang ikut tercampur, warna nyala api dan intensitas api bisa berbeda-beda. Selain itu ketika vegetasi dibakar, nitrogen yang dikandungnya dilepaskan ke atmosfer, tidak seperti unsur-unsur seperti kalium dan fosfor yang tetap berada di abu dan dengan cepat didaur ulang ke dalam tanah.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Api_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Arsitektur, Apa yang dimaksud arsitektur dan bagaimana karya arsitektur dipandang?",
+        "required_claims": [
+          "Arsitektur adalah proses dan produk dari perencanaan, perancangan, dan konstruksi bangunan atau struktur lainnya.",
+          "Karya arsitektur dianggap sebagai simbol kultural dan karya seni."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Arsitektur_0",
+          "wikipedia:Arsitek_0",
+          "wikipedia:Arsitektur_370",
+          "wikipedia:Arsitektur_lanskap_0",
+          "wikipedia:Le_Corbusier_0",
+          "wikipedia:Kota_1480",
+          "wikipedia:Le_Corbusier_370",
+          "wikipedia:Y.B._Mangunwijaya_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Arsitektur atau seni bina () adalah proses dan produk dari perencanaan, perancangan, dan konstruksi bangunan atau struktur lainnya. Karya arsitektur, dalam bentuk bangunan atau struktur, dianggap sebagai simbol kultural dan sebagai karya seni. Keberhasilan arsitektur diasumsikan sebagai produk dari proses percobaan dan replikasi.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Arsitektur_0",
+          "wikipedia:Arsitektur_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa, Apa itu bahasa dan apa sebutan bagi kajian ilmiah bahasa?",
+        "required_claims": [
+          "Bahasa adalah kemampuan manusia untuk berkomunikasi menggunakan tanda, misalnya kata dan gerakan.",
+          "Kajian ilmiah bahasa disebut ilmu linguistik."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Linguistik_0",
+          "wikipedia:Bahasa_3700",
+          "wikipedia:Bahasa_10360",
+          "wikipedia:Bahasa_370",
+          "wikipedia:Bahasa_2220",
+          "wikipedia:Tata_bahasa_0",
+          "wikipedia:Tata_bahasa_370",
+          "wikipedia:Bahasa_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bahasa adalah kemampuan yang dimiliki manusia untuk berkomunikasi dengan manusia lainnya menggunakan tanda, misalnya kata dan gerakan. Kajian ilmiah bahasa disebut ilmu linguistik. Kajian ilmiah bahasa diperluas dari bahasa Indo-Eropa ke bahasa secara umum oleh Wilhelm von Humboldt.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bahasa_0",
+          "wikipedia:Bahasa_2220"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-007",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Banjir, Bagaimana banjir didefinisikan secara umum dan menurut pengarahan banjir Uni Eropa?",
+        "required_claims": [
+          "Banjir adalah bencana alam yang terjadi ketika aliran air berlebihan merendam daratan.",
+          "Pengarahan banjir Uni Eropa mendefinisikan banjir sebagai perendaman sementara pada daratan yang biasanya tidak terendam air."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Banjir_0",
+          "wikipedia:Bendungan_0",
+          "wikipedia:Hidrologi_0",
+          "wikipedia:Banjir_1480",
+          "wikipedia:Uni_Eropa_4440",
+          "wikipedia:1_Februari_740",
+          "wikipedia:Air_4440",
+          "wikipedia:Uni_Eropa_4810"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Banjir lumpur adalah proses lembah bukit, dan tidak Banjir adalah peristiwa bencana alam yang terjadi ketika aliran air yang berlebihan merendam daratan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Banjir_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 2 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-doc-008",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Beruang, Dalam kelas dan famili apa beruang dikelompokkan dan bagaimana ciri tubuhnya?",
+        "required_claims": [
+          "Beruang adalah mamalia yang tergolong dalam ordo Carnivora dan famili Ursidae.",
+          "Beruang berbulu tebal, dapat berdiri dengan kedua kaki, bercakar, dan bermoncong panjang."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Beruang_0",
+          "wikipedia:Mamalia_8140",
+          "wikipedia:Beruang_370",
+          "wikipedia:Beruang_kutub_0",
+          "wikipedia:Panda_raksasa_0",
+          "wikipedia:Mamalia_370",
+          "wikipedia:Artropoda_740",
+          "wikipedia:Beruang_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Beruang adalah binatang dalam kelas mamalia yang tergolong ordo Carnivora, familia Ursidae. Pada spesies beruang yang hidup di utara, kelahiran terjadi selama dormansi musim dingin. Warna bulu beruang juga bervariasi walaupun mereka masih dalam satu spesies. Etimologi Beruang adalah binatang buas jenis Ursus, berbulu tebal, dapat berdiri di atas kedua kakinya, bercakar, dan bermoncong panjang.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Beruang_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-009",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Cahaya, Berapa rentang panjang gelombang cahaya kasatmata dan partikel apa yang disebut paket cahaya?",
+        "required_claims": [
+          "Cahaya kasatmata memiliki panjang gelombang sekitar 380–750 nm.",
+          "Paket partikel cahaya disebut foton."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Cahaya_0",
+          "wikipedia:Spektrum_kasatmata_0",
+          "wikipedia:Ultraungu_0",
+          "wikipedia:Radiasi_elektromagnetik_0",
+          "wikipedia:Panjang_gelombang_0",
+          "wikipedia:Elektron_4440",
+          "wikipedia:Spektrum_0",
+          "wikipedia:Laju_cahaya_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Cahaya adalah energi berbentuk gelombang elektromagnetik yang kasat mata dengan panjang gelombang sekitar 380–750 nm. Pada bidang fisika, cahaya adalah radiasi elektromagnetik, baik dengan panjang gelombang kasatmata maupun yang tidak. Selain itu, cahaya adalah paket partikel yang disebut foton. Paket cahaya yang disebut spektrum kemudian dipersepsikan secara visual oleh indra penglihatan sebagai warna.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Cahaya_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-010",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Candi, Dari peradaban apa bangunan candi berasal dan untuk apa bangunan itu digunakan?",
+        "required_claims": [
+          "Candi adalah bangunan keagamaan peninggalan purbakala dari peradaban Hindu-Buddha.",
+          "Candi digunakan untuk ritual ibadah, pemujaan dewa-dewi, penghormatan leluhur, atau memuliakan Buddha."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Candi_0",
+          "wikipedia:Candi_2220",
+          "wikipedia:Candi_1110",
+          "wikipedia:Candi_740",
+          "wikipedia:Borobudur_370",
+          "wikipedia:Candi_Ceto_0",
+          "wikipedia:Majapahit_7030",
+          "wikipedia:Candi_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Candi adalah istilah dalam Bahasa Indonesia yang merujuk kepada sebuah bangunan keagamaan tempat ibadah peninggalan purbakala yang berasal dari peradaban Hindu-Buddha. Bangunan-bangunan ini hingga kini menjadi bukti betapa tingginya kebudayaan dan peradaban nenek moyang bangsa Indonesia. Candi ini kadang berfungsi sebagai candi pemujaan juga karena arwah raja yang telah meninggal sering kali dianggap bersatu dengan dewa perwujudannya, contoh: candi Belahan tempat Airlangga dicandikan, arca perwujudannya adalah sebagai Wishnu menunggang Garuda.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Candi_0",
+          "wikipedia:Candi_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 2 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-doc-011",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Daun, Dari bagian mana daun tumbuh dan apa fungsi utamanya?",
+        "required_claims": [
+          "Daun adalah organ tumbuhan yang tumbuh dari ranting dan biasanya berwarna hijau karena mengandung klorofil.",
+          "Fungsi utama daun adalah menangkap energi cahaya matahari untuk fotosintesis."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Daun_0",
+          "wikipedia:Kelapa_0",
+          "wikipedia:Batang_0",
+          "wikipedia:Daun_370",
+          "wikipedia:Pohon_0",
+          "wikipedia:Sukun_(pohon)_740",
+          "wikipedia:Danau_370",
+          "wikipedia:Tumbuhan_lumut_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Daun adalah salah satu organ tumbuhan yang tumbuh dari ranting, biasanya berwarna hijau (mengandung klorofil) dan terutama berfungsi sebagai penangkap energi dari cahaya matahari untuk fotosintesis. Morfologi Daun sempurna tersusun dari tiga bagian: pelepah, tangkai (petiolus) dan helai daun. Helai daun merupakan bagian terpenting dari kebanyakan daun karena di sinilah fungsi utama daun sebagai organ fotosintetik paling dominan bekerja. Daun juga bisa bermodifikasi menjadi duri (misalnya pada kaktus) dan berakibat daun kehilangan fungsinya sebagai organ fotosintetik. Daun tumbuhan sukulen atau xerofit juga dapat mengalami peralihan fungsi menjadi organ penyimpan air.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Daun_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-012",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Ekosistem, Hubungan apa yang membentuk ekosistem dan unsur apa yang berinteraksi di dalamnya?",
+        "required_claims": [
+          "Ekosistem terbentuk dari hubungan timbal balik yang tidak terpisahkan antara makhluk hidup dan lingkungannya.",
+          "Ekosistem melibatkan interaksi antara organisme dan lingkungan fisik."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Ekosistem_0",
+          "wikipedia:Ekosistem_370",
+          "wikipedia:Ekologi_370",
+          "wikipedia:Lingkungan_hidup_0",
+          "wikipedia:Alam_2220",
+          "wikipedia:Ekologi_0",
+          "wikipedia:Anak_sungai_0",
+          "wikipedia:Biosfer_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Ekosistem adalah suatu sistem ekologi yang terbentuk oleh hubungan timbal balik tak terpisahkan antara makhluk hidup dengan lingkungannya. Komponen pembentuk Ekosistem terbentuk dari unsur lingkungan hidup yang memiliki dua peran yaitu adalah autotrofik dan heterotrofik. Komponen tersebut berada pada suatu tempat dan berinteraksi membentuk suatu kesatuan ekosistem yang teratur.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Ekosistem_0",
+          "wikipedia:Ekosistem_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 2 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-doc-013",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Enzim, Enzim merupakan biomolekul berupa apa dan bagaimana katalisnya bekerja?",
+        "required_claims": [
+          "Enzim adalah biomolekul berupa protein.",
+          "Enzim mempercepat proses reaksi tanpa habis bereaksi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Enzim_0",
+          "wikipedia:Katalisis_2590",
+          "wikipedia:Reaksi_kimia_3330",
+          "wikipedia:Enzim_1110",
+          "wikipedia:Enzim_370",
+          "wikipedia:Katalisis_1850",
+          "wikipedia:Enzim_1850",
+          "wikipedia:Enzim_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Enzim adalah biomolekul berupa protein yang berfungsi sebagai katalis (senyawa yang mempercepat proses reaksi tanpa habis bereaksi) dalam suatu reaksi kimia organik. Kofaktor dapat berupa gugus prostetik yang mengikat dengan kuat, ataupun koenzim, yang akan melepaskan diri dari tapak aktif enzim semasa reaksi. Sebagai contoh: X + C → XC (1) Y + XC → XYC (2) XYC → CZ (3) CZ → C + Z (4) Meskipun senyawa katalis dapat berubah pada reaksi awal, pada reaksi akhir molekul katalis akan kembali ke bentuk semula.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Enzim_0",
+          "wikipedia:Enzim_1850"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-014",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Fauna, Apa arti fauna dan apa istilah sejenis untuk tumbuhan?",
+        "required_claims": [
+          "Fauna adalah khazanah segala macam jenis hewan yang hidup di bagian tertentu atau periode tertentu.",
+          "Istilah sejenis untuk tumbuhan adalah flora atau nabatah."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Fauna_0",
+          "wikipedia:Flora_0",
+          "wikipedia:Asia_2960",
+          "wikipedia:Spesies_0",
+          "wikipedia:Botani_0",
+          "wikipedia:Ekologi_0",
+          "wikipedia:Kelapa_0",
+          "wikipedia:Ekologi_2220"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Fauna, dari bahasa Latin, atau alam hewan artinya adalah khazanah segala macam jenis hewan yang hidup di bagian tertentu atau periode tertentu. Istilah yang sejenis untuk tumbuhan adalah flora/nabatah dan untuk fungi adalah funga. Istilah Meiofauna diartikan sebagai kumpulan organisme yang lebih besar dari mikrofauna, tetapi lebih kecil dari makrofauna.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Fauna_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-015",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Flora, Apa arti flora dan apa istilah untuk alam hewan?",
+        "required_claims": [
+          "Flora adalah khazanah segala macam jenis tanaman atau tumbuhan.",
+          "Istilah untuk alam hewan adalah fauna."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Flora_0",
+          "wikipedia:Fauna_0",
+          "wikipedia:Flora_370",
+          "wikipedia:Alam_3330",
+          "wikipedia:Hutan_1480",
+          "wikipedia:Biologi_0",
+          "wikipedia:Alam_0",
+          "wikipedia:Alam_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Flora, dari bahasa Latin, alam tumbuhan atau nabatah adalah khazanah segala macam jenis tanaman atau tumbuhan. Untuk hewan hal ini disebut fauna/alam hewan. Alam tumbuhan dan hewan berarti semua khazanah kehidupan tanpa mikrob.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Flora_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-016",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Jembatan, Rintangan apa yang dapat diseberangi jembatan dan apa yang dapat melintas di atasnya?",
+        "required_claims": [
+          "Jembatan dibuat untuk menyeberangi jurang atau rintangan seperti sungai, rel kereta api, dan jalan raya.",
+          "Jembatan dibangun untuk penyeberangan pejalan kaki, kendaraan, atau kereta api."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Jembatan_0",
+          "wikipedia:Jembatan_1110",
+          "wikipedia:Jembatan_370",
+          "wikipedia:Jalan_raya_0",
+          "wikipedia:Teknik_sipil_1110",
+          "wikipedia:Jembatan_740",
+          "wikipedia:Jembatan_1480",
+          "wikipedia:Polisi_tidur_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jembatan merupakan struktur yang dibuat untuk menyeberangi jurang atau rintangan seperti sungai, rel kereta api ataupun jalan raya. Jembatan gerbang tertekan (Compression arch bridge) Jembatan berbentuk ini adalah antara jembatan yang paling awal yang dapat merintangi jarak yang jauh menggunakan batu bata ataupun beton. Jembatan dibangun untuk penyeberangan pejalan kaki, kendaraan atau kereta api di atas halangan.Jembatan juga merupakan bagian dari infrastruktur transportasi darat yang sangat vital dalam aliran perjalanan (traffic flows). Jembatan lengkung terbesar saat ini adalah Jembatan Chaotianmen di atas Sungai Yangtze dengan panjang 1,741m dan rentangan sejauh 552 m.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Jembatan_0",
+          "wikipedia:Jembatan_740",
+          "wikipedia:Jembatan_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-017",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kalium, Apa lambang dan nomor atom kalium serta kelompok logam apa yang mencakupnya?",
+        "required_claims": [
+          "Kalium memiliki lambang K dan nomor atom 19.",
+          "Kalium adalah salah satu logam alkali dalam tabel periodik."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kalium_0",
+          "wikipedia:Kalium_370",
+          "wikipedia:Unsur_kimia_3330",
+          "wikipedia:Logam_alkali_0",
+          "wikipedia:Talium_0",
+          "wikipedia:Mangan_0",
+          "wikipedia:Unsur_kimia_1110",
+          "wikipedia:Sesium_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kalium, atau juga disebut potasium, adalah suatu unsur kimia dalam tabel periodik yang memiliki lambang K dan nomor atom 19. Pada tahun 1814, kimiawan Swedia Berzelius menganjurkan nama kalium untuk potassium, dengan lambang kimia \"K\". Transfer ion kalium melalui membran sel saraf diperlukan untuk transmisi saraf normal; kekurangan dan kelebihan kalium masing-masing dapat mengakibatkan banyak kelainan, termasuk irama jantung yang abnormal dan berbagai kelainan elektrokardiografi (EKG). Dalam tabel periodik, kalium adalah salah satu logam alkali.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kalium_0",
+          "wikipedia:Kalium_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-018",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kapur, Dari bahan apa kapur berasal dan senyawa apa yang menjadi penyusun utamanya?",
+        "required_claims": [
+          "Kapur adalah material dari batuan sedimen berwarna putih dan halus yang terutama tersusun dari mineral kalsium.",
+          "Tiga senyawa utama kapur adalah kalsium karbonat, kalsium oksida, dan kalsium hidroksida."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kapur_0",
+          "wikipedia:Kalsium_1480",
+          "wikipedia:Logam_alkali_tanah_1480",
+          "wikipedia:Semen_0",
+          "wikipedia:Aspal_0",
+          "wikipedia:Kapas_0",
+          "wikipedia:Tanah_1110",
+          "wikipedia:Kapuk_randu_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kapur adalah material yang berasal dari batuan sedimen berwarna putih dan halus yang terutama tersusun dari mineral kalsium. Kapur adalah bahan yang sangat bermanfaat dalam berbagai aktivitas manusia dan relatif murah. Tiga senyawa utama yang mewujudkan kapur adalah kalsium karbonat (mendominasi gamping dan kapur tambang), kalsium oksida (penyusun utama kapur tohor), dan kalsium hidroksida (yang mendominasi kapur mati).",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kapur_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-019",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Karbon dioksida, Atom apa yang menyusun karbon dioksida dan bagaimana wujudnya pada kondisi standar?",
+        "required_claims": [
+          "Karbon dioksida terdiri dari dua atom oksigen yang terikat kovalen dengan satu atom karbon.",
+          "Karbon dioksida berbentuk gas pada temperatur dan tekanan standar."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Karbon_dioksida_0",
+          "wikipedia:Nitrogen_1850",
+          "wikipedia:Karbon_370",
+          "wikipedia:Atom_5180",
+          "wikipedia:Karbon_0",
+          "wikipedia:Karbon_2960",
+          "wikipedia:Metana_370",
+          "wikipedia:Karbon_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Karbon dioksida atau zat asam arang (rumus kimia: CO2) adalah sejenis senyawa kimia yang terdiri dari dua atom oksigen yang terikat secara kovalen dengan sebuah atom karbon. Karbon dioksida adalah gas rumah kaca yang penting karena ia menyerap gelombang inframerah dengan kuat. Ia berbentuk gas pada keadaan temperatur dan tekanan standar dan hadir di atmosfer bumi.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Karbon_dioksida_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-doc-020",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Pencemaran, Apa yang dimasukkan ke air atau udara dalam pencemaran dan apa dampaknya terhadap kualitasnya?",
+        "required_claims": [
+          "Pencemaran adalah masuknya makhluk hidup, zat, energi, atau komponen lain ke dalam air atau udara.",
+          "Pencemaran dapat mengubah komposisi air atau udara sehingga kualitasnya menurun atau tidak berfungsi sesuai peruntukannya."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pencemaran_0",
+          "wikipedia:Pencemaran_udara_0",
+          "wikipedia:Limbah_370",
+          "wikipedia:Pencemaran_370",
+          "wikipedia:Uap_air_0",
+          "wikipedia:Teknik_lingkungan_0",
+          "wikipedia:Pencemaran_udara_370",
+          "wikipedia:Karbon_dioksida_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pencemaran atau polusi adalah masuk atau dimasukkannya mahluk hidup, zat, energi dan/ atau komponen lain ke dalam air atau udara. Pencemaran terhadap lingkungan dapat terjadi di mana saja dengan laju yang sangat cepat, dan beban pencemaran yang semakin berat akibat limbah industri dari berbagai bahan kimia termasuk logam berat. Dampak negatif dari menurunnya kualitas lingkungan hidup, baik karena terjadinya pencemaran atau kerusakannya sumber daya alam adalah timbulnya ancaman atau dampak negatif terhadap kesehatan, menurunnya nilai estetika, kerugian ekonomi dan terganggunya sistem alami. Dampak negatif terhadap kesehatan masyarakat akan dirasakan dalam kurun waktu jangka panjang.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pencemaran_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 2 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Keramik, Apa bahan utama pembuatan keramik dan pada suhu berapa keramik dibakar? Lalu berikan Access to electricity (% of population) Indonesia tahun 2021.",
+        "required_claims": [
+          "Bahan utama keramik adalah tanah liat.",
+          "Keramik dibakar pada suhu 600°C hingga lebih dari 1300°C.",
+          "Nilai Access to electricity (% of population) Indonesia pada tahun 2021 adalah 99.2."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Keramik_0",
+          "wikipedia:Keramik_370",
+          "wikipedia:Bahan_0",
+          "wikipedia:Polimer_sintetik_370",
+          "wikipedia:Kromium_2590",
+          "wikipedia:Boron_0",
+          "wikipedia:Baja_5180",
+          "wikipedia:Perak_2220"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Keramik merupakan jenis produk yang dibuat dengan bahan utama tanah liat yang dibentuk dan dibakar dengan suhu 600º Celcius hingga lebih dari 1300º Celcius sehingga terjadi perubahan sifat tanah liat menjadi lebih kuat. Saat ini, keramik banyak digunakan sebagai bahan pembuatan busi, isolator listrik, dan bahan baku alat cetak. Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2021): 99.2",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Keramik_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.2"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2021",
+          "value": "99.2"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Malaysia, Terdiri dari berapa negeri dan wilayah federal Malaysia, serta apa ibu kota dan pusat pemerintahannya? Lalu berikan Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2021.",
+        "required_claims": [
+          "Malaysia terdiri dari 13 negeri dan tiga wilayah federal.",
+          "Ibu kota Malaysia adalah Kuala Lumpur dan pusat pemerintahan federalnya Putrajaya.",
+          "Nilai Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia pada tahun 2021 adalah 26.824."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Wilayah_federal_di_Malaysia_0",
+          "wikipedia:Malaysia_0",
+          "wikipedia:Federasi_Malaya_0",
+          "wikipedia:Ibu_kota_740",
+          "wikipedia:Kuala_Lumpur_370",
+          "wikipedia:Malaysia_2590",
+          "wikipedia:Selangor_0",
+          "wikipedia:Malaysia_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Malaysia (Jawi: مليسيا) adalah sebuah negara federal yang terdiri dari tiga belas negeri (negara bagian) dan tiga wilayah federal di Asia Tenggara dengan luas 330.803 km persegi. Malaysia sebagai negara federal belum pernah ada sampai tahun 1963. Ibu kotanya adalah Kuala Lumpur, sedangkan Putrajaya menjadi pusat pemerintahan federal. Kuala Lumpur juga merupakan pusat perdagangan dan keuangan Malaysia. Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2021): 26.824",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Malaysia_0",
+          "wikipedia:Malaysia_2590",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "26.824"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate (births per 1,000 women ages 15-19), Indonesia 2021",
+          "value": "26.824"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Mesir, Di kawasan mana sebagian besar wilayah Mesir berada dan negara mana yang pertama mengakui kedaulatan Indonesia? Lalu berikan Agriculture, forestry, and fishing, value added (% of GDP) Indonesia tahun 2021.",
+        "required_claims": [
+          "Sebagian besar wilayah Mesir terletak di Afrika Utara.",
+          "Mesir adalah negara pertama di dunia yang mengakui kedaulatan Indonesia pada 17 Agustus 1945.",
+          "Nilai Agriculture, forestry, and fishing, value added (% of GDP) Indonesia pada tahun 2021 adalah 13.2801691376596."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Mesir_0",
+          "wikipedia:Ikhwanul_Muslimin_1480",
+          "wikipedia:Timur_Tengah_0",
+          "wikipedia:Belanda_0",
+          "wikipedia:Kairo_0",
+          "wikipedia:Asia_Barat_0",
+          "wikipedia:Mesopotamia_0",
+          "wikipedia:Persengketaan_wilayah_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Mesir (), nama resmi Republik Arab Mesir (), adalah sebuah negara yang sebagian besar wilayahnya terletak di Afrika Utara. Dengan luas wilayah sekitar 997.739 km² Mesir mencakup Semenanjung Sinai (dianggap sebagai bagian dari Asia Barat) sedangkan sebagian besar wilayahnya terletak di Afrika Utara, sehingga Mesir di kenal sebagai negara Lintas benua. Mesir juga merupakan negara pertama di dunia yang mengakui Kedaulatan Indonesia pada 17 Agustus 1945. Etimologi Nama Mesir dalam bahasa Indonesia, berasal dari istilah Arab ( atau ; ) adalah Arab klasik Al Quran dan menjadi nama resmi Mesir, sementara (; ) adalah penyebutan lokal Bahasa Arab dialek Mesir. Hasil SQL terverifikasi (indikator Agriculture, forestry, and fishing, value added (% of GDP); negara Indonesia; tahun 2021): 13.2801691376596",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Mesir_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Agriculture, forestry, and fishing, value added (% of GDP)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "13.2801691376596"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Agriculture, forestry, and fishing, value added (% of GDP), Indonesia 2021",
+          "value": "13.2801691376596"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Mikroorganisme, Seberapa kecil mikroorganisme dan bantuan apa yang diperlukan untuk mengamatinya? Lalu berikan Air transport, passengers carried Indonesia tahun 2021.",
+        "required_claims": [
+          "Mikroorganisme berukuran sangat kecil sehingga diperlukan alat bantu untuk mengamatinya.",
+          "Mikroorganisme dapat bersel tunggal maupun bersel banyak.",
+          "Nilai Air transport, passengers carried Indonesia pada tahun 2021 adalah 33549828.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Mikroorganisme_0",
+          "wikipedia:Mikrobiologi_0",
+          "wikipedia:Bakteri_0",
+          "wikipedia:Bakteri_3330",
+          "wikipedia:Fermentasi_740",
+          "wikipedia:Biologi_2960",
+          "wikipedia:Metabolisme_2220",
+          "wikipedia:Pangan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Mikroorganisme atau mikroba (disebut juga jasad renik) adalah organisme yang berukuran sangat kecil sehingga untuk mengamatinya diperlukan alat bantuan. Kebanyakan orang beranggapan bahwa yang dapat dianggap mikroorganisme adalah semua organisme sangat kecil yang dapat dibiakkan dalam cawan petri atau inkubator di dalam laboratorium dan mampu memperbanyak diri secara mitosis. Hasil SQL terverifikasi (indikator Air transport, passengers carried; negara Indonesia; tahun 2021): 33549828.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Mikroorganisme_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Air transport, passengers carried' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "33549828.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Air transport, passengers carried, Indonesia 2021",
+          "value": "33549828.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 2 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Molekul, Berapa jumlah minimum atom yang membentuk molekul dan bagaimana muatan listriknya? Lalu berikan Annual freshwater withdrawals, total (% of internal resources) Indonesia tahun 2021.",
+        "required_claims": [
+          "Molekul terdiri dari dua atau lebih atom yang terikat bersama oleh ikatan kimia.",
+          "Molekul merupakan gugusan yang netral secara elektris.",
+          "Nilai Annual freshwater withdrawals, total (% of internal resources) Indonesia pada tahun 2021 adalah 11.0286322881062."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Muatan_listrik_0",
+          "wikipedia:Atom_2960",
+          "wikipedia:Ion_1110",
+          "wikipedia:Molekul_0",
+          "wikipedia:Kimia_2590",
+          "wikipedia:Atom_0",
+          "wikipedia:Ion_0",
+          "wikipedia:Molekul_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Rumus molekul mencerminkan jumlah atom yang tepat yang membentuk molekul dan mengkarakterisasi molekul yang berbeda. Molekul sederhananya adalah dua atau lebih atom yang saling terikat bersama dan diikat oleh ikatan kimia. Molekul dibedakan dari ion berdasarkan ketiadaan muatan listrik. Hasil SQL terverifikasi (indikator Annual freshwater withdrawals, total (% of internal resources); negara Indonesia; tahun 2021): 11.0286322881062",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Molekul_740",
+          "wikipedia:Molekul_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Annual freshwater withdrawals, total (% of internal resources)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "11.0286322881062"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Annual freshwater withdrawals, total (% of internal resources), Indonesia 2021",
+          "value": "11.0286322881062"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Panas, Apa penyebab perpindahan panas dan apa satuan SI untuk panas? Lalu berikan Cereal yield (kg per hectare) Indonesia tahun 2021.",
+        "required_claims": [
+          "Panas adalah energi yang berpindah akibat perbedaan suhu.",
+          "Satuan SI untuk panas adalah joule.",
+          "Nilai Cereal yield (kg per hectare) Indonesia pada tahun 2021 adalah 5695.7."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Panas_0",
+          "wikipedia:Iklim_2220",
+          "wikipedia:Energi_1480",
+          "wikipedia:Termodinamika_740",
+          "wikipedia:Angin_1480",
+          "wikipedia:Sistem_Satuan_Internasional_3700",
+          "wikipedia:Meter_1110",
+          "wikipedia:Kekekalan_energi_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Panas atau bahang, atau kalor dalam istilah fisika, adalah energi yang berpindah akibat perbedaan suhu. Panas bergerak dari daerah bersuhu tinggi ke daerah bersuhu rendah. Satuan SI untuk panas adalah joule. Hasil SQL terverifikasi (indikator Cereal yield (kg per hectare); negara Indonesia; tahun 2021): 5695.7",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Panas_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Cereal yield (kg per hectare)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "5695.7"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Cereal yield (kg per hectare), Indonesia 2021",
+          "value": "5695.7"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-007",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Perahu, Bagaimana ukuran perahu dibanding kapal laut dan siapa yang biasanya membawanya? Lalu berikan Consumer price index (2010 = 100) Indonesia tahun 2021.",
+        "required_claims": [
+          "Perahu biasanya berukuran lebih kecil daripada kapal laut.",
+          "Beberapa perahu biasanya dibawa oleh kapal laut.",
+          "Nilai Consumer price index (2010 = 100) Indonesia pada tahun 2021 adalah 156.48276998491."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Perahu_0",
+          "wikipedia:Kapal_0",
+          "wikipedia:Transportasi_umum_1480",
+          "wikipedia:Kayak_740",
+          "wikipedia:Kapal_740",
+          "wikipedia:Laut_370",
+          "wikipedia:Transportasi_umum_1110",
+          "wikipedia:Kayak_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Perahu adalah kendaraan air yang biasanya lebih kecil dari kapal laut. Akan tetapi kata perahu ini sebenarnya mengalami penyempitan makna, karena setidaknya sampai abad ke-17, perahu merujuk kepada kapal besar (lihat K'un-lun po/perahu Kunlun), bahkan galleon Barat pun dulunya dikategorikan sebagai perahu, sampai digantikan oleh kata \"kapal\" pada bahasa Indonesia dan bahasa Melayu modern, yang sejatinya berasal dari rumpun bahasa Dravida \"kappal\". Beberapa perahu biasanya dibawa oleh kapal laut. Hasil SQL terverifikasi (indikator Consumer price index (2010 = 100); negara Indonesia; tahun 2021): 156.48276998491",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Perahu_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Consumer price index (2010 = 100)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "156.48276998491"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Consumer price index (2010 = 100), Indonesia 2021",
+          "value": "156.48276998491"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-008",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Rantai makanan, Dari mana energi makanan berpindah dalam rantai makanan dan bagaimana alurnya? Lalu berikan Domestic credit to private sector (% of GDP) Indonesia tahun 2021.",
+        "required_claims": [
+          "Rantai makanan memindahkan energi makanan dari sumber daya tumbuhan melalui rangkaian organisme.",
+          "Rantai makanan bergerak secara linear dari produsen ke konsumen teratas.",
+          "Nilai Domestic credit to private sector (% of GDP) Indonesia pada tahun 2021 adalah 36.9908270556254."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Rantai_makanan_0",
+          "wikipedia:Lemak_1110",
+          "wikipedia:Ekosistem_740",
+          "wikipedia:Makanan_0",
+          "wikipedia:Ekologi_1480",
+          "wikipedia:Energi_terbarukan_1850",
+          "wikipedia:Dapur_0",
+          "wikipedia:Belerang_4810"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Rantai makanan atau biasa disebut Jaringan Makanan adalah suatu ekosistem makhluk hidup yaitu perpindahan energi makanan dari sumber daya tumbuhan melalui seri organisme atau melalui jenjang makan di mana suatu organisme memakan satu sama lain untuk mendapatkan energi dan nutrisi dari organisme yang dimakan. Pada setiap tahap pemindahan energi, 80%–90% energi potensial kimia hilang sebagai panas, karena itu langkah-langkah dalam rantai makanan umumnya terbatas 4-5 langkah saja. Hasil SQL terverifikasi (indikator Domestic credit to private sector (% of GDP); negara Indonesia; tahun 2021): 36.9908270556254",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Rantai_makanan_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic credit to private sector (% of GDP)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "36.9908270556254"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic credit to private sector (% of GDP), Indonesia 2021",
+          "value": "36.9908270556254"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 2 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-hybrid-009",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Revolusi Industri, Kapan Revolusi Industri berlangsung dan bidang apa saja yang berubah besar? Lalu berikan Domestic general government health expenditure per capita (current US$) Indonesia tahun 2021.",
+        "required_claims": [
+          "Revolusi Industri berlangsung antara tahun 1760 dan 1850.",
+          "Revolusi Industri membawa perubahan besar pada pertanian, manufaktur, pertambangan, transportasi, dan teknologi.",
+          "Nilai Domestic general government health expenditure per capita (current US$) Indonesia pada tahun 2021 adalah 94.4040503."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Revolusi_Industri_0",
+          "wikipedia:Revolusi_Industri_370",
+          "wikipedia:Industri_370",
+          "wikipedia:Industri_0",
+          "wikipedia:Revolusi_Industri_2220",
+          "wikipedia:Inggris_2590",
+          "wikipedia:Revolusi_0",
+          "wikipedia:Revolusi_Industri_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Revolusi Industri terjadi pada periode antara tahun 1760-1850 di mana terjadinya perubahan secara besar-besaran di bidang pertanian, manufaktur, pertambangan, transportasi, dan teknologi serta memiliki dampak yang mendalam terhadap kondisi sosial, ekonomi, dan budaya di dunia. Tidak ada titik pemisah dengan Revolusi Industri II pada sekitar tahun 1850, ketika kemajuan teknologi dan ekonomi mendapatkan momentum dengan perkembangan kapal tenaga-uap, rel, dan kemudian di akhir abad tersebut perkembangan mesin pembakaran dalam dan perkembangan pembangkit tenaga listrik. Perdagangan lokal berubah menjadi perdagangan regional dan internasional. Kemerosotan moral di kalangan para penguasa dan penderitaan penduduk jajahan tidak berubah. Hasil SQL terverifikasi (indikator Domestic general government health expenditure per capita (current US$); negara Indonesia; tahun 2021): 94.4040503",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Revolusi_Industri_0",
+          "wikipedia:Revolusi_Industri_2220",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic general government health expenditure per capita (current US$)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "94.4040503"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic general government health expenditure per capita (current US$), Indonesia 2021",
+          "value": "94.4040503"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-010",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Selandia Baru, Di mana letak Selandia Baru dan berapa pulau besar yang membentuk negara itu? Lalu berikan Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2021.",
+        "required_claims": [
+          "Selandia Baru adalah negara kepulauan di barat daya Samudra Pasifik.",
+          "Selandia Baru terdiri dari dua pulau besar, yakni Pulau Utara dan Pulau Selatan.",
+          "Nilai Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia pada tahun 2021 adalah 28.9871998196831."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Selandia_Baru_0",
+          "wikipedia:Selandia_Baru_1480",
+          "wikipedia:Selandia_Baru_1850",
+          "wikipedia:Australia_0",
+          "wikipedia:Selandia_Baru_370",
+          "wikipedia:Pulau_Selatan_0",
+          "wikipedia:Selandia_Baru_8510",
+          "wikipedia:Vanuatu_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Selandia Baru (dalam bahasa Maori disebut Aotearoa (artinya Tanah Berawan Putih Panjang); , ) adalah sebuah negara kepulauan di barat daya Samudera Pasifik; kira-kira 1.500 kilometer di tenggara Australia, di seberang Laut Tasman; dan kira-kira 1.000 kilometer di selatan negara-negara kepulauan Pasifik, yakni Kaledonia Baru, Fiji, dan Tonga. Karena letaknya yang jauh, Selandia Baru merupakan kepulauan terakhir yang didiami oleh manusia. Zona Vulkanik Taupo yang sangat aktif telah membentuk dataran tinggi vulkanik yang besar, yang diselingi oleh gunung tertinggi di Pulau Utara, Gunung Ruapehu (2.797 meter di atas permukaan laut). Negara ini terdiri dari dua pulau besar (Pulau Utara dan Pulau Selatan) dan beberapa pulau lainnya yang lebih kecil. Hasil SQL terverifikasi (indikator Employment in agriculture (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2021): 28.9871998196831",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Selandia_Baru_0",
+          "wikipedia:Selandia_Baru_1850",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in agriculture (% of total employment) (modeled ILO estimate)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "28.9871998196831"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in agriculture (% of total employment) (modeled ILO estimate), Indonesia 2021",
+          "value": "28.9871998196831"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Seni, Bagaimana seni didefinisikan dan jenis karya apa yang diciptakan melalui seni? Lalu berikan Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2021.",
+        "required_claims": [
+          "Seni adalah keahlian membuat karya yang bermutu.",
+          "Seni meliputi kegiatan menciptakan karya visual, audio, atau pertunjukan.",
+          "Nilai Employment in industry (% of total employment) (modeled ILO estimate) Indonesia pada tahun 2021 adalah 21.7614308372694."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Desain_0",
+          "wikipedia:Seni_0",
+          "wikipedia:Sastra_0",
+          "wikipedia:Seni_1480",
+          "wikipedia:Grafiti_0",
+          "wikipedia:Seni_1850",
+          "wikipedia:Seniman_0",
+          "wikipedia:Hak_cipta_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Seni adalah keahlian membuat karya yang bermutu (dilihat dari segi kehalusannya, keindahannya, fungsinya, bentuknya, makna dari bentuknya, dan sebagainya), seperti tari, lukisan, ukiran. Seni meliputi banyak kegiatan manusia dalam menciptakan karya visual, audio, atau pertunjukan yang mengungkapkan imajinasi, gagasan, atau keprigelan teknik pembuatnya, untuk dihargai keindahannya atau kekuatan emosinya. Kegiatan-kegiatan tersebut pada umumnya berupa penciptaan karya seni, kritik seni, kajian sejarah seni dan estetika seni. Hasil SQL terverifikasi (indikator Employment in industry (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2021): 21.7614308372694",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Seni_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in industry (% of total employment) (modeled ILO estimate)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "21.7614308372694"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in industry (% of total employment) (modeled ILO estimate), Indonesia 2021",
+          "value": "21.7614308372694"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-012",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Serangga, Apa nama kelas serangga dan bagaimana bagian tubuhnya terbagi? Lalu berikan Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2021.",
+        "required_claims": [
+          "Serangga membentuk kelas Insekta dan termasuk invertebrata dalam filum Artropoda serta subfilum Heksapoda.",
+          "Tubuh serangga terbagi menjadi kepala, toraks, dan abdomen.",
+          "Nilai Employment in services (% of total employment) (modeled ILO estimate) Indonesia pada tahun 2021 adalah 49.2513693430476."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Serangga_0",
+          "wikipedia:Serangga_1110",
+          "wikipedia:Carolus_Linnaeus_370",
+          "wikipedia:Artropoda_740",
+          "wikipedia:Entomologi_0",
+          "wikipedia:Tubuh_0",
+          "wikipedia:Insektivor_0",
+          "wikipedia:Ular_kawat_biasa_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Serangga merupakan hewan yang membentuk kelas Insekta (berasal dari bahasa Latin: , sebuah kata serapan dari bahasa Yunani [], yang artinya \"terpotong menjadi beberapa bagian\") adalah invertebrata dalam filum Artropoda dan subfilum Heksapoda yang memiliki eksoskeleton berkitin. Kelas Insekta dibagi lagi menjadi 29 ordo, antara lain Coleoptera (kumbang), Lepidoptera (kupu-kupu dan ngengat), Diptera (lalat) dan Hymenoptera (misalnya semut, lebah, dan tawon). Bagian tubuhnya terbagi menjadi tiga bagian, yaitu kepala, toraks, dan abdomen. Hasil SQL terverifikasi (indikator Employment in services (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2021): 49.2513693430476",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Serangga_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in services (% of total employment) (modeled ILO estimate)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "49.2513693430476"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in services (% of total employment) (modeled ILO estimate), Indonesia 2021",
+          "value": "49.2513693430476"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-013",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Tanah, Tersusun dari apa tanah dan bagaimana tanah mendukung tumbuhan? Lalu berikan Energy use (kg of oil equivalent per capita) Indonesia tahun 2021.",
+        "required_claims": [
+          "Tanah adalah bagian kerak Bumi yang tersusun dari mineral dan bahan organik.",
+          "Tanah mendukung kehidupan tumbuhan dengan menyediakan unsur hara, air, dan penopang akar.",
+          "Nilai Energy use (kg of oil equivalent per capita) Indonesia pada tahun 2021 adalah 902.233603991512."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tanah_0",
+          "wikipedia:Ilmu_tanah_0",
+          "wikipedia:Ilmu_kebumian_1480",
+          "wikipedia:Akar_370",
+          "wikipedia:Botani_1480",
+          "wikipedia:Lingkungan_hidup_740",
+          "wikipedia:Gambut_0",
+          "wikipedia:Batang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Tanah (bahasa Yunani: pedon; bahasa Latin: solum; bahasa Inggris: soil) adalah bagian kerak bumi yang tersusun dari mineral dan bahan organik. Tanah sangat vital peranannya bagi semua kehidupan di bumi karena tanah mendukung kehidupan tumbuhan dengan menyediakan unsur hara dan air sekaligus sebagai penopang akar. Tanah juga menjadi habitat hidup berbagai mikroorganisme. Hasil SQL terverifikasi (indikator Energy use (kg of oil equivalent per capita); negara Indonesia; tahun 2021): 902.233603991512",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tanah_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Energy use (kg of oil equivalent per capita)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "902.233603991512"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Energy use (kg of oil equivalent per capita), Indonesia 2021",
+          "value": "902.233603991512"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-014",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Uang, Bagaimana ekonomi tradisional mendefinisikan uang dan bagaimana definisi ekonomi modern? Lalu berikan Exports of goods and services (current US$) Indonesia tahun 2021.",
+        "required_claims": [
+          "Dalam ekonomi tradisional, uang didefinisikan sebagai alat tukar yang dapat diterima secara umum.",
+          "Dalam ekonomi modern, uang adalah sesuatu yang tersedia dan umumnya diterima sebagai alat pembayaran barang, jasa, kekayaan berharga, dan utang.",
+          "Nilai Exports of goods and services (current US$) Indonesia pada tahun 2021 adalah 254109508154.492."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Uang_0",
+          "wikipedia:Uang_740",
+          "wikipedia:Uang_1110",
+          "wikipedia:Pasar_monopoli_370",
+          "wikipedia:Uang_1850",
+          "wikipedia:Persediaan_uang_0",
+          "wikipedia:Uang_1480",
+          "wikipedia:John_Maynard_Keynes_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Uang dalam ilmu ekonomi tradisional didefinisikan sebagai alat tukar yang dapat diterima secara umum dan uang juga merupakan benda terpenting bagi kehidupan karena tanpa uang hidup terasa susah. Dalam ilmu ekonomi modern, uang didefinisikan sebagai sesuatu yang tersedia dan secara umum diterima sebagai alat pembayaran bagi pembelian barang-barang dan jasa-jasa, kekayaan berharga lainnya, serta untuk pembayaran utang. Keberadaan uang menyediakan alternatif transaksi lebih mudah daripada barter yang lebih kompleks, tidak efisien, dan kurang cocok digunakan dalam sistem ekonomi modern karena membutuhkan orang yang memiliki keinginan yang sama untuk melakukan pertukaran dan juga kesulitan dalam penentuan nilai. Uang sebagai alat pendorong kegiatan ekonomi Apabila nilai uang stabil orang lebih bergairah dalam melakukan investasi. Hasil SQL terverifikasi (indikator Exports of goods and services (current US$); negara Indonesia; tahun 2021): 254109508154.492",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Uang_0",
+          "wikipedia:Uang_740",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "254109508154.492"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services (current US$), Indonesia 2021",
+          "value": "254109508154.492"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-015",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Unsur kimia, Apa dua pengertian unsur kimia dan berapa banyak unsur yang telah diketahui? Lalu berikan Fertility rate, total (births per woman) Indonesia tahun 2021.",
+        "required_claims": [
+          "Unsur kimia dapat berarti atom atau zat yang merupakan kumpulan sangat banyak atom.",
+          "Sebanyak 118 unsur kimia telah diketahui.",
+          "Nilai Fertility rate, total (births per woman) Indonesia pada tahun 2021 adalah 2.166."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Unsur_kimia_0",
+          "wikipedia:Unsur_kimia_370",
+          "wikipedia:Unsur_kimia_5550",
+          "wikipedia:Unsur_kimia_5180",
+          "wikipedia:Unsur_kimia_5920",
+          "wikipedia:Atom_2960",
+          "wikipedia:Unsur_kimia_3330",
+          "wikipedia:Unsur_kimia_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Unsur kimia bisa berarti dua hal. Deskripsi Unsur kimia paling ringan adalah hidrogen dan helium, keduanya tercipta melalui nukleosintesis Big Bang selama 20 menit pertama alam semesta, dengan rasio sekitar 3:1 berdasarkan massa (atau 12:1 berdasarkan nomor atom), bersama dengan dua unsur renik berikutnya, litium dan berilium. Alkimiawan dan kimiawan secara berurutan mengidentifikasi lebih banyak lagi; seluruh unsur yang terbentuk secara alami telah diketahui pada tahun 1950.Sifat unsur kimia dirangkum dalam tabel periodik, yang menyusun unsur-unsur menurut kenaikan nomor atom dalam baris (\"periode\") yang merupakan pengulangan (\"secara periodik\") sifat-sifat kimia dan fisika kolom-kolomnya (\"golongan\"). Sebanyak 118 unsur telah diketahui, yang mana 94 di antaranya ada secara alami di bumi. Hasil SQL terverifikasi (indikator Fertility rate, total (births per woman); negara Indonesia; tahun 2021): 2.166",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Unsur_kimia_0",
+          "wikipedia:Unsur_kimia_370",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Fertility rate, total (births per woman)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "2.166"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Fertility rate, total (births per woman), Indonesia 2021",
+          "value": "2.166"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 1 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-hybrid-016",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Garis lintang, Apa itu garis lintang dan bagaimana posisi lintang biasanya dinotasikan? Lalu berikan Food production index (2014-2016 = 100) Indonesia tahun 2021.",
+        "required_claims": [
+          "Garis lintang adalah garis khayal untuk menentukan lokasi di Bumi di utara atau selatan garis khatulistiwa.",
+          "Posisi lintang biasanya dinotasikan dengan simbol huruf Yunani phi.",
+          "Nilai Food production index (2014-2016 = 100) Indonesia pada tahun 2021 adalah 111.75."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Garis_lintang_0",
+          "wikipedia:Garis_bujur_0",
+          "wikipedia:Sistem_koordinat_geografi_0",
+          "wikipedia:Peta_1110",
+          "wikipedia:Geografi_1480",
+          "wikipedia:Iklim_0",
+          "wikipedia:Marga_Minahasa_740",
+          "wikipedia:Tropika_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Garis Khatulistiwa sendiri adalah lintang 0 derajat. Posisi lintang biasanya dinotasikan dengan simbol huruf Yunani φ. Lintang Utara dan Lintang Selatan menyatakan besarnya sudut antara posisi lintang dengan garis Khatulistiwa. Hasil SQL terverifikasi (indikator Food production index (2014-2016 = 100); negara Indonesia; tahun 2021): 111.75",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Garis_lintang_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Food production index (2014-2016 = 100)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "111.75"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Food production index (2014-2016 = 100), Indonesia 2021",
+          "value": "111.75"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Claim 1 absent or incomplete; scored false."
+        }
+      },
+      {
+        "qid": "v8-hybrid-017",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kapas, Serat apa yang menyelubungi biji tanaman kapas dan dari wilayah iklim apa tanaman itu berasal? Lalu berikan Foreign direct investment, net inflows (% of GDP) Indonesia tahun 2021.",
+        "required_claims": [
+          "Kapas adalah serat halus yang menyelubungi biji beberapa jenis Gossypium.",
+          "Tanaman kapas berasal dari daerah tropika dan subtropika.",
+          "Nilai Foreign direct investment, net inflows (% of GDP) Indonesia pada tahun 2021 adalah 1.7878556314554."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kapas_0",
+          "wikipedia:Kapuk_randu_0",
+          "wikipedia:Buah_2220",
+          "wikipedia:Kelapa_0",
+          "wikipedia:Nangka_370",
+          "wikipedia:California_5180",
+          "wikipedia:Biosfer_370",
+          "wikipedia:Makanan_pokok_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kapas (dari bahasa Hindi kapas, sendirinya dari bahasa Sanskerta karpasa) adalah serat halus yang menyelubungi biji beberapa jenis Gossypium (biasa disebut \"pohon\"/tanaman kapas), tumbuhan 'semak' yang berasal dari daerah tropika dan subtropika. Herbaceum, asli dari wilayah Levantia (hulu Sungai Tigris) Produksi Sekarang ini kapas diproduksi di banyak tempat di dunia, termasuk Eropa, Asia, Afrika, Amerika, dan Australia, menggunakan tanaman kapas yang telah dipilih jadi dapat menghasilkan lebih banyak fiber. Kapas berasal dari setidaknya 7.000 tahun yang lalu menjadikannya salah satu serat tertua di dunia. Kain katun yang terbuat dari kapas berasal dari kata Arab , ‘qutun’ atau ‘kutun’, yang digunakan untuk menggambarkan jenis tekstil yang halus. Hasil SQL terverifikasi (indikator Foreign direct investment, net inflows (% of GDP); negara Indonesia; tahun 2021): 1.7878556314554",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kapas_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Foreign direct investment, net inflows (% of GDP)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "1.7878556314554"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Foreign direct investment, net inflows (% of GDP), Indonesia 2021",
+          "value": "1.7878556314554"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-018",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Olahraga, Apa itu olahraga dan tujuan apa yang ingin dicapai melalui olahraga? Lalu berikan Forest area (% of land area) Indonesia tahun 2021.",
+        "required_claims": [
+          "Olahraga adalah aktivitas fisik yang biasanya bersifat kompetitif.",
+          "Olahraga bertujuan meningkatkan kemampuan dan keterampilan fisik serta memberikan hiburan bagi pemain atau penonton.",
+          "Nilai Forest area (% of land area) Indonesia pada tahun 2021 adalah 48.3619448681206."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Olahraga_0",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Kaskus_1850",
+          "wikipedia:Olahraga_370",
+          "wikipedia:Atlet_0",
+          "wikipedia:Suku_Sunda_2590",
+          "wikipedia:Kabupaten_Ogan_Komering_Ilir_1850",
+          "wikipedia:Che_Guevara_5920"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Olahraga (bentuk tidak baku: olah raga) adalah bentuk aktivitas fisik yang biasanya bersifat kompetitif dengan tujuan untuk meningkatkan kemampuan dan keterampilan fisik seseorang seraya memberikan hiburan bagi pemain ataupun penonton. Olahraga merupakan aktivitas fisik yang disengaja dan direncanakan mulai dari arah, tujuan, waktu, dan lokasinya. Hasil SQL terverifikasi (indikator Forest area (% of land area); negara Indonesia; tahun 2021): 48.3619448681206",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Olahraga_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Forest area (% of land area)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "48.3619448681206"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Forest area (% of land area), Indonesia 2021",
+          "value": "48.3619448681206"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-019",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Pangan, Apa arti pangan dan berapa nilai aktivitas air pada sebagian besar pangan segar? Lalu berikan GDP deflator (base year varies by country) Indonesia tahun 2021.",
+        "required_claims": [
+          "Pangan adalah segala jenis makanan yang dapat dimakan manusia.",
+          "Nilai aktivitas air pada sebagian besar pangan segar adalah 0,99.",
+          "Nilai GDP deflator (base year varies by country) Indonesia pada tahun 2021 adalah 152.667808069412."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pangan_0",
+          "wikipedia:Kue_370",
+          "wikipedia:Industri_1110",
+          "wikipedia:Air_1850",
+          "wikipedia:Universitas_Sriwijaya_1110",
+          "wikipedia:Pertanian_3330",
+          "wikipedia:Madu_370",
+          "wikipedia:Sungai_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pangan adalah segala jenis makanan yang dapat dimakan oleh manusia. Nilai aktivitas air pada sebagian besar pangan segar adalah 0,99. Nilai aktivitas air pada pangan segar dapat diperkecil dengan penambahan substnasi terlarut seperti gula dan garam. Hasil SQL terverifikasi (indikator GDP deflator (base year varies by country); negara Indonesia; tahun 2021): 152.667808069412",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pangan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP deflator (base year varies by country)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "152.667808069412"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP deflator (base year varies by country), Indonesia 2021",
+          "value": "152.667808069412"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      },
+      {
+        "qid": "v8-hybrid-020",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Susu, Apa warna dan asal susu serta apa sumber gizi utama bagi bayi sebelum makan padat? Lalu berikan GDP growth (annual %) Indonesia tahun 2021.",
+        "required_claims": [
+          "Susu adalah cairan bergizi berwarna putih yang dihasilkan kelenjar susu mamalia.",
+          "Susu merupakan sumber gizi utama bagi bayi sebelum mereka dapat mencerna makanan padat.",
+          "Nilai GDP growth (annual %) Indonesia pada tahun 2021 adalah 3.70288562827751."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Susu_0",
+          "wikipedia:Susu_370",
+          "wikipedia:Besi_6290",
+          "wikipedia:Nutrisi_370",
+          "wikipedia:Nutrisi_1110",
+          "wikipedia:Makanan_370",
+          "wikipedia:Nutrisi_1480",
+          "wikipedia:Makanan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Adapun syarat susu yang baik meliputi banyak faktor, seperti warna, rasa, bau, berat jenis, kekentalan, titik beku, titik didih, dan tingkat keasaman. Susu adalah cairan bergizi berwarna putih yang dihasilkan oleh kelenjar susu mamalia, salah satunya manusia. Susu adalah sumber gizi utama bagi bayi sebelum mereka dapat mencerna makanan padat. Hasil SQL terverifikasi (indikator GDP growth (annual %); negara Indonesia; tahun 2021): 3.70288562827751",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Susu_370",
+          "wikipedia:Susu_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP growth (annual %)' AND year = 2021 LIMIT 200",
+        "sql_rows": [
+          [
+            "3.70288562827751"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP growth (annual %), Indonesia 2021",
+          "value": "3.70288562827751"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "All required claims supported by cited article or SQL evidence."
+        }
+      }
+    ]
+  },
+  "manual_review": {
+    "method": "Manual claim-by-claim review against the returned answer and its cited evidence; composite claims marked false when any required detail was missing.",
+    "supported_claims": 92,
+    "total_claims": 100,
+    "fact_coverage": 0.92,
+    "complete_answers": 32,
+    "total_answers": 40,
+    "unsupported_claim_answers": 0
+  }
+}

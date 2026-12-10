@@ -62,6 +62,9 @@ class RuleRouter:
             self.countries = [r[0].lower() for r in cur.fetchall()]
             cur.execute("SELECT name_id FROM dim_indicator")
             self.indicators = [r[0].lower() for r in cur.fetchall()]
+            cur.execute("SELECT title FROM documents")
+            self.document_titles = sorted({r[0].lower() for r in cur.fetchall() if r[0]},
+                                           key=len, reverse=True)
 
     def classify(self, question: str) -> str | None:
         """Returns a label if a rule fires, else None (ambiguous, caller should fall back to the LLM)."""
@@ -71,12 +74,32 @@ class RuleRouter:
             return "HYBRID"
 
         q_lower = question.lower()
+        has_country = any(c in q_lower for c in self.countries)
+        has_indicator = any(i in q_lower for i in self.indicators)
+
+        # Natural document questions name an indexed article but do not necessarily follow the
+        # original synthetic "bagaimana ... dijelaskan kaitannya dengan ..." template. Use a
+        # known title to recognize the document half, then combine it with explicit indicator and
+        # country evidence for HYBRID. This keeps realistic DOC/HYBRID questions out of the weaker
+        # LLM routing fallback while requiring a real indexed title to fire the rule.
+        mentions_known_article = (
+            bool(re.search(r"\b(?:artikel|jelaskan|jelasin|ringkas|ringkasan|apa\s+itu|apa\s+arti|gimana|bagaimana|pengertian|maksud|kenapa)\b", q_lower))
+            and any(re.search(rf"(?<!\w){re.escape(title)}(?!\w)", q_lower)
+                    for title in self.document_titles if len(title) >= 2)
+        )
+        asks_country_year_value = (
+            has_country and _YEAR_RE.search(question) is not None
+            and re.search(r"\b(nilai|berikan|sebutkan)\b", q_lower) is not None
+        )
+        if mentions_known_article and has_country and (has_indicator or asks_country_year_value):
+            return "HYBRID"
+        if mentions_known_article:
+            return "DOC"
+
         years = [int(y) for y in _YEAR_RE.findall(question)]
         if any(y < settings.data_min_year or y > settings.data_max_year for y in years):
             return "ABSTAIN"
 
-        has_country = any(c in q_lower for c in self.countries)
-        has_indicator = any(i in q_lower for i in self.indicators)
         if has_indicator and (has_country or _NEGARA_MANA_RE.search(question)):
             return "SQL"
 

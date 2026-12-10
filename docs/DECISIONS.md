@@ -361,3 +361,47 @@ Decision: fixed every match inside authored prose and code (`#` comments, report
 `reports/01_data_inventory.md`'s ingestion timestamps were replaced with manifest-order labels ("run 1, run 2, ... final"), with a pointer to `data/manifest.jsonl` for the exact timestamps, rather than treated as a third exception, since that file is an authored report, not raw captured data.
 
 Consequence: `grep -rnP '\xe2\x80[\x93\x94]' README.md docs/ reports/ src/ prompts/ models/` returns zero matches outside the two documented exception categories above; the date grep returns zero matches outside `reports/raw/`; `grep -rn '"""' src/` returns only single-line function/class docstrings and SQL string literals (which are not docstrings at all, just triple-quoted SQL text, and were left as-is since O5 only governs docstrings).
+
+## Phase 15 decisions
+
+### D32 Evidence-first prompt v5 was not promoted after full-pipeline review
+
+Context: the original 120-item `fact_coverage` score is exact substring overlap against question-derived terms, so it cannot by itself establish answer correctness. Phase 15 built a 12-item manually authored DOC/HYBRID pilot with atomic reference claims, known source chunks, and stored SQL values; every answer was checked against the actual evidence retrieved by the pipeline.
+
+Decision/measured: retain synthesizer v1 as the default. On this end-to-end pilot, v1 and the evidence-first v5 both covered 14/36 required claims (38.9%), produced only 1/12 fully complete grounded answers, and contained unsupported extra claims in 7/12 answers. Routing was 12/12, expected evidence was retrieved for 11/12 items, and SQL values were correct on 5/6 HYBRID cases. The lone SQL failure generated a query for an `Antarctica` indicator instead of maternal mortality; several synthesis failures denied facts present in the rank-1 chunk. Full per-item outputs and the manual rubric are in `reports/raw/15_grounded_v2_e2e.json` and `reports/15_grounded_v2.md`.
+
+Consequence: prompt v5 is not a groundedness fix and does not pass the production gate. Continue to label NusaLens a research prototype. The next attempt should change the synthesis method (for example, evidence-span selection with explicit completeness checks), repair HYBRID query generation, and validate on a larger non-template set before reconsidering the gate.
+
+## Phase 16 decisions
+
+### D33 Extractive v6 improved claim coverage but did not pass the holdout gate
+
+Context: Phase 16 evaluated a deterministic extractive synthesizer on a fresh 12-item holdout (6 DOC, 6 HYBRID) with 31 manually authored atomic claims. The live run covered routing, retrieval, text-to-SQL, and synthesis; annotations checked the returned text against retrieved passages and executed SQL rows. The development items were not reused as holdout questions.
+
+Decision/measured: keep v6 experimental and do not change the default. It supported 24/31 claims (77.4%), below the 80% target; only 6/12 answers were fully complete and grounded without a materially unsupported or misattributed assertion. Route accuracy was 12/12, expected-chunk recall 11/12, and HYBRID SQL accuracy 6/6. The text-to-SQL explicit-indicator alignment fixed the maternal-mortality selection failure from Phase 15. Extractive synthesis still selected unrelated passages and missed requested facts, including the Malta humidity claim; abstain recall was not measured on this positive-only holdout. Details and per-item review are in `reports/16_grounded_v2_holdout.md` and `reports/raw/16_grounded_v2_holdout.json`.
+
+Consequence: v6 remained below the production gate at that phase. This historical status was superseded by D34 after v7 passed the larger frozen holdout; retain the results here as experiment history.
+
+### D34 v7 passes the frozen v8 fact-coverage gate for its evaluated scope
+
+Context: v6 reached 77.4% on a 12-question holdout and remained below the 80% target (D33). After further deterministic synthesis improvements, a new holdout was frozen with 40 questions (20 DOC and 20 HYBRID), 100 manually authored atomic claims, article leads disjoint from prior evaluation files, and 20 new indicator/year pairs. The same run exercised routing, retrieval, SQL, and synthesis end to end. A separate 15-item out-of-scope abstention set was run with the same synthesizer version.
+
+Decision/measured: promote synthesizer v7 as the configured active version. Manual review supports 92/100 required claims (92%), with no unsupported claims identified; route accuracy and exact gold lead retrieval are each 40/40; HYBRID SQL query and value accuracy are each 20/20; the out-of-scope abstention gate is 15/15. The defined gate passes for this evaluated scope. Only 32/40 answers are fully complete. One incomplete response abstained, but seven other incomplete answers were returned without a partial-answer signal.
+
+Consequence: the current measured production gate is PASS, superseding the historical NOT MET status in D33 and the Phase 9 baseline. This is not a claim of universal readiness across live traffic: the holdout is curated and source/title-disjoint, and completeness signaling remains an open release-hardening task before widening deployment scope. Full methodology and per-item evidence are in `reports/17_grounded_v8.md`, `reports/raw/34_grounded_v8_holdout_v7.json`, and `reports/raw/35_abstain_gate_v7_final.json`.
+
+### D35 v8 preserves explanatory context and discloses uncertain completeness
+
+Decision: activate v8 after resolving all seven previously silent incomplete cases (8/8 complete including the already flagged case). Preserve up to five complete opening sentences from the requested article and retain supplemental selected evidence. List uncertain aspects explicitly, mark the response partial, and cap its confidence at 0.4. The UI displays this state as Parsial.
+
+Evidence: after an initial development run exposed definition false warnings, freeze a separate five-topic, ten-question holdout. Manual review scores 25/25 supported claims, 10/10 complete answers, zero unsupported claims, routing and gold retrieval 10/10, and HYBRID SQL 5/5. Controlled incomplete evidence is disclosed in 16/16 synthesis cases; out-of-scope abstention remains 15/15. Six focused contract checks pass.
+
+Limit: 4/10 manually complete final answers still receive conservative partial warnings. The measured gate passes but unrestricted production readiness is not established. The small paired-topic benchmark and repeated SQL query do not demonstrate generalization to broad traffic. Current evidence and reproduction are in `reports/18_completeness_v8.md`.
+
+### D36 v11 corrects false warnings; public readiness requires deployment evidence
+
+The user selected public internet deployment and confirmed there is no hosting/staging domain. Introduce bearer authentication, bounded request bodies, single-worker concurrency rejection, secure public-mode startup checks, and loopback defaults for the private demo. Provide service and HTTPS proxy templates without claiming those templates have been deployed or externally verified.
+
+v9's broader development evaluation exposed excess warnings. A full 90-question v10 run passed 214/232 reference phrase checks but cited Bahasa for six Bank/Saham questions and failed the expected-topic gate. v11 prioritizes explicit article names and substantive topic mentions, normalizes common request wording, and preserves partial warnings for missing facts. The complete 90-question evaluation was rerun: 232/232 source-linked phrase checks, 90/90 routes, 60/60 expected topics cited, 40/40 SQL query/value checks, zero false partial warnings, and 10/10 out-of-scope abstentions. Separate controlled missing-evidence cases score 40/40, the four historical false warnings are resolved, and 27 focused contract checks pass.
+
+Activate v11 for bounded local/pilot use. Keep the public gate NOT MET until staging HTTPS/external behavior, target-host load and recovery, backup/rollback/monitoring, and actual-user semantic validation are verified. The new phrase metric is not a manual semantic fact-coverage score; v11 was repaired using failures on the exposed benchmark, so its rerun is regression validation, not a blind holdout. Evidence and scope are in `reports/19_public_readiness.md` and `reports/raw/52_public_v2_v11_summary.json`.

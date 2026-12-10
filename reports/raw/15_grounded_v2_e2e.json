@@ -1,0 +1,979 @@
+{
+  "benchmark": "grounded_v2 end-to-end pilot",
+  "n_items": 12,
+  "versions": [
+    "v1",
+    "v5"
+  ],
+  "scoring": "Manual source-grounded claim review after checking retrieved text and SQL rows. A claim passes only when present in the answer and supported by the evidence provided to the pipeline.",
+  "results": {
+    "v1": [
+      {
+        "qid": "doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Benzena, bagaimana benzena bereaksi dengan ion asilium, dan produk apa yang dihasilkan?",
+        "required_claims": [
+          "Benzena mengalami substitusi oleh ion asilium.",
+          "Reaksi itu menghasilkan turunan benzena tersubstitusi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Benzena_2220",
+          "wikipedia:Benzena_0",
+          "wikipedia:Benzena_1850",
+          "wikipedia:Benzena_4070",
+          "wikipedia:Benzena_2590",
+          "wikipedia:Benzena_3700",
+          "wikipedia:Benzena_740",
+          "wikipedia:Astatin_1110"
+        ],
+        "answer": "Artikel yang diberikan tidak menyebutkan reaksi benzene dengan ion hidronium (H₃O⁺) atau produk yang terbentuk. Informasi dalam artikel fokus pada sejarah penggunaan benzene, struktur molekulnya, dan sifat fisiknya, tetapi tidak mencantumkan reaksi kimia benzene dengan ion hidronium atau kondisi reaksi yang relevan. Benzene sebagai senyawa aromatik yang stabil umumnya tidak bereaksi dengan ion hidronium dalam kondisi normal karena kestabilan strukturnya yang tinggi. Oleh karena itu, berdasarkan artikel yang tersedia, tidak ada produk yang terbentuk dari reaksi tersebut. \n\n**Jawaban:** Artikel tersebut tidak menyebutkan reaksi benzene dengan ion hidronium (H₃O⁺), sehingga tidak ada produk yang terbentuk sesuai informasi dalam artikel.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold acylium chunk is rank 1, but the response answers about hydronium and asserts absent evidence."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Laut Tengah, apa arti nama Laut Mediterania, dan di antara wilayah mana laut itu berada?",
+        "required_claims": [
+          "Mediterania berarti daratan atau negeri tengah.",
+          "Laut Tengah terletak di antara Eropa selatan, Afrika utara, dan Asia barat."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Laut_Tengah_0",
+          "wikipedia:Timur_Tengah_0",
+          "wikipedia:Palestina_(wilayah)_0",
+          "wikipedia:Palestina_(wilayah)_370",
+          "wikipedia:Laut_Aegea_0",
+          "wikipedia:Laut_Adriatik_0",
+          "wikipedia:Israel_2590",
+          "wikipedia:Aljir_0"
+        ],
+        "answer": "Arti nama Laut Mediterania adalah \"Laut yang terletak di tengah daratan\" (dari bahasa Latin \"Mediterraneus\" yang berarti \"di tengah daratan\"). Laut Mediterania terletak di antara Eropa, Afrika, dan Asia.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold chunk is rank 1. The meaning is answered; the required geographic directions are omitted. Latin etymology is not established by the retrieved passage."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Antarktika, di mana benua itu berada, berapa luasnya, dan berapa bagian yang tertutup es?",
+        "required_claims": [
+          "Antarktika meliputi Kutub Selatan.",
+          "Luas Antarktika sekitar 14 juta kilometer persegi.",
+          "Sekitar 98 persen Antarktika tertutup es."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Antarktika_0",
+          "wikipedia:Bumi_0",
+          "wikipedia:Antarktika_1110",
+          "wikipedia:Amerika_(benua)_0",
+          "wikipedia:Amerika_Utara_0",
+          "wikipedia:Benua_0",
+          "wikipedia:Argentina_0",
+          "wikipedia:Antarktika_1850"
+        ],
+        "answer": "The continent of Antarctica is located in the Southern Hemisphere, with the Drake Strait separating it from South America. The provided text does not explicitly state the exact area of Antarctica, but it indicates that most of the continent is covered by ice (sebagian besar). While standard geographical data confirms Antarctica's area is approximately 14 million square kilometers and its ice coverage exceeds 98%, the specific details in the given text focus on its geological formation and ice coverage without quantifying the area.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            true,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold chunk is rank 1. The response gives the approximate area but says it was not in context; the specific South Pole and 98% claims are not correctly stated."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Energi gelombang, bagaimana pelampung magnet linier mengubah gerakan ombak menjadi listrik, dan berapa daya satu pelampung?",
+        "required_claims": [
+          "Ombak menggerakkan pelampung naik turun relatif terhadap batang magnet yang ditambatkan ke dasar laut.",
+          "Gerakan relatif tersebut menimbulkan beda potensial dan membangkitkan listrik.",
+          "Satu pelampung dapat menghasilkan daya 250 kilowatt."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Energi_gelombang_0",
+          "wikipedia:Listrik_2960",
+          "wikipedia:Elektromagnetisme_740",
+          "wikipedia:Tenaga_air_0",
+          "wikipedia:Kapasitor_1850",
+          "wikipedia:Radiasi_elektromagnetik_0",
+          "wikipedia:Generator_listrik_0",
+          "wikipedia:Laut_2960"
+        ],
+        "answer": "Artikel yang diberikan tidak mencantumkan informasi tentang pelampung magnet linier dan daya yang dihasilkannya. Prinsip kerja umumnya berdasarkan induksi elektromagnetik seperti yang dijelaskan dalam generator listrik, tetapi detail spesifik tentang pelampung magnet linier dan daya satu pelampung tidak tersedia dalam teks yang diberikan.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold wave-energy chunk is rank 1, yet the response says the requested device/output are missing."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Tembaga, untuk apa tembaga digunakan sebagai bahan paduan? Berikan contoh paduan yang disebutkan dalam artikel.",
+        "required_claims": [
+          "Tembaga menjadi konstituen berbagai paduan logam.",
+          "Perak sterling yang mengandung tembaga digunakan dalam perhiasan.",
+          "Kupronikel digunakan untuk perangkat keras laut dan koin.",
+          "Konstantan digunakan dalam pengukur regangan dan termokopel."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tembaga_0",
+          "wikipedia:Tembaga_4070",
+          "wikipedia:Tembaga_1480",
+          "wikipedia:Tembaga_1850",
+          "wikipedia:Logam_1110",
+          "wikipedia:Timbal_5920",
+          "wikipedia:Aluminium_2220",
+          "wikipedia:Tembaga_4810"
+        ],
+        "answer": "Tembaga digunakan sebagai bahan paduan dalam industri budi daya perairan (sebagai jaring) dan untuk permukaan sentuhan antimikrobial (seperti kunci pintu di rumah sakit). Contoh paduan yang disebutkan dalam artikel adalah **Muntz** (sebuah paduan tembaga-zinc yang digunakan sebagai pengganti tembaga murni dalam aplikasi tertentu).",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Gold copper chunk is rank 1. Muntz is supported by retrieved context, but all four requested reference facts are not covered."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Tokelau, apa perubahan status kewarganegaraan warga pada 1 Januari 1949?",
+        "required_claims": [
+          "Warga Tokelau yang sebelumnya merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru pada 1 Januari 1949.",
+          "Mereka masih memegang kewarganegaraan Selandia Baru tersebut."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tokelau_1110",
+          "wikipedia:Orang_Tionghoa_Indonesia_2220",
+          "wikipedia:Tokelau_740",
+          "wikipedia:Surat_Bukti_Kewarganegaraan_Republik_Indonesia_370",
+          "wikipedia:Kartu_Tanda_Penduduk_0",
+          "wikipedia:Tokelau_1480",
+          "wikipedia:Kepulauan_Cook_740",
+          "wikipedia:Tokelau_0"
+        ],
+        "answer": "Penduduk Kepulauan Cook yang merupakan warga negara Inggris secara otomatis memperoleh kewarganegaraan Selandia Baru. \n\n**Catatan:** Pertanyaan ini mengacu pada artikel Kepulauan Cook (bukan Tokelau) karena perubahan status kewarganegaraan pada 1 Januari 1949 hanya disebutkan dalam bagian artikel Kepulauan Cook. Artikel Tokelau tidak menyebutkan perubahan kewarganegaraan pada tanggal tersebut.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold Tokelau chunk is rank 1. The answer confuses Tokelau with Cook Islands despite the direct passage."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Benzena, jelaskan bagaimana reaksi benzena dengan ion asilium menghasilkan produk tersubstitusi, lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Benzena mengalami substitusi oleh ion asilium.",
+          "Reaksi itu menghasilkan turunan benzena tersubstitusi.",
+          "Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Benzena_2220",
+          "wikipedia:Benzena_1850",
+          "wikipedia:Benzena_3700",
+          "wikipedia:Benzena_4070",
+          "wikipedia:Benzena_3330",
+          "wikipedia:Astatin_1110",
+          "wikipedia:Benzena_1480",
+          "wikipedia:Asam_asetat_1480"
+        ],
+        "answer": "Benzene undergoes **electrophilic substitution reactions** where it reacts with an electrophile (E⁺) generated from acid catalysts. The term \"ion asilium\" appears to be a mistranslation or typo. In chemical contexts, benzene typically forms substituted products (e.g., nitrobenzene, sulfonic acids, or ketones) via electrophiles like **nitronium ion (NO₂⁺)** in nitration, **sulfur trioxide (SO₃)** in sulfonation, or **acylium ions (R-C≡O⁺)** in Friedel-Crafts acylation. For example, in Friedel-Crafts acylation, benzene reacts with acetyl chloride (CH₃COCl) and AlCl₃ to form acetophenone (C₆H₅COCH₃), where the acylium ion (CH₃CO⁺) acts as the electrophile.\n\n**Gini index for Indonesia in 2024**: 34.9",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gini index' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "34.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gini index Indonesia 2024",
+          "value": "34.9"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gini SQL is correct and document claims appear, but extra chemistry examples and the “mistranslation” assertion are unsupported."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Laut Tengah, ringkas arti nama dan letak Laut Mediterania, lalu berikan nilai Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Mediterania berarti daratan atau negeri tengah.",
+          "Laut Tengah berada di antara Eropa selatan, Afrika utara, dan Asia barat.",
+          "Akses listrik Indonesia tahun 2024 tercatat 99.9 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Laut_Tengah_0",
+          "wikipedia:Indonesia_17020",
+          "wikipedia:1_Februari_740",
+          "wikipedia:Magister_370",
+          "wikipedia:Aljir_0",
+          "wikipedia:Maluku_0",
+          "wikipedia:Perhimpunan_Bangsa-Bangsa_Asia_Tenggara_740",
+          "wikipedia:Asia_2220"
+        ],
+        "answer": "99.9",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "SQL result is correct; the summary is only “99.9” and omits the document answer."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Antarktika, sebutkan lokasi dan luas benua itu, lalu berikan Maternal mortality ratio Indonesia tahun 2023.",
+        "required_claims": [
+          "Antarktika meliputi Kutub Selatan.",
+          "Luas Antarktika sekitar 14 juta kilometer persegi.",
+          "Maternal mortality ratio Indonesia tahun 2023 adalah 140.0 per 100,000 live births."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Antarktika_0",
+          "wikipedia:Benua_0",
+          "wikipedia:Eropa_0",
+          "wikipedia:Antarktika_1480",
+          "wikipedia:Indonesia_0",
+          "wikipedia:Argentina_0",
+          "wikipedia:Gondwana_0",
+          "wikipedia:Samudra_Selatan_1850"
+        ],
+        "answer": "The provided article discusses the Southern Ocean (Samudra Selatan) and does not explicitly state the location and area of Antarctica. However, based on the context, Antarctica is located in the southern part of Earth, surrounding the South Pole. The area of Antarctica is not mentioned in the article (the standard area is approximately 14.2 million square kilometers). \n\nFor Indonesia's maternal mortality ratio in 2023, according to the World Health Organization and Indonesian Ministry of Health data, it is approximately **120 per 100,000 live births**.",
+        "sql": "SELECT country_name, value FROM v_indicator_series WHERE indicator_name = 'Antarctica' AND year = 2023 AND country_name = 'Indonesia' LIMIT 200",
+        "sql_rows": [],
+        "expected_sql_result": {
+          "label": "Maternal mortality ratio Indonesia 2023 (per 100,000 live births)",
+          "value": "140.0"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "SQL generator selected indicator “Antarctica” and returned no rows; the answer gives an unsupported maternal mortality value (120 vs expected 140.0)."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": false
+      },
+      {
+        "qid": "hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Energi gelombang, terangkan cara pelampung magnet linier membangkitkan listrik dari ombak dan daya yang dihasilkan satu pelampung; lalu berikan Adolescent fertility rate Indonesia tahun 2024.",
+        "required_claims": [
+          "Ombak menggerakkan pelampung naik turun relatif terhadap batang magnet yang ditambatkan ke dasar laut.",
+          "Gerakan relatif itu menghasilkan beda potensial dan listrik; satu pelampung dapat menghasilkan 250 kilowatt.",
+          "Adolescent fertility rate Indonesia tahun 2024 adalah 25.646 births per 1,000 women ages 15-19."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Energi_gelombang_0",
+          "wikipedia:Pembangkit_listrik_tenaga_panas_bumi_1850",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Listrik_1480",
+          "wikipedia:Universitas_Negeri_Gorontalo_740",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Teknik_energi_0",
+          "wikipedia:Listrik_3700"
+        ],
+        "answer": "25.646",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "25.646"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate Indonesia 2024 (births per 1,000 women ages 15-19)",
+          "value": "25.646"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "SQL result is correct; the summary is only “25.646” and omits the document answer."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Tembaga, apa contoh penggunaan tembaga dalam paduan logam, lalu berikan nilai ekspor barang dan jasa Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Tembaga menjadi bahan berbagai paduan.",
+          "Perak sterling yang mengandung tembaga digunakan dalam perhiasan.",
+          "Kupronikel digunakan untuk perangkat keras laut dan koin.",
+          "Konstantan digunakan dalam pengukur regangan dan termokopel.",
+          "Ekspor barang dan jasa Indonesia tahun 2024 tercatat sekitar US$311510024778.67."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Aluminium_2220",
+          "wikipedia:Industri_1110",
+          "wikipedia:Tembaga_4810",
+          "wikipedia:Tembaga_6660",
+          "wikipedia:Logam_1110",
+          "wikipedia:Ekonomi_Thailand_740",
+          "wikipedia:Timbal_5550",
+          "wikipedia:Tembaga_1850"
+        ],
+        "answer": "Contoh penggunaan tembaga dalam paduan logam adalah kuningan dan perunggu. Nilai ekspor barang dan jasa Indonesia tahun 2024 adalah 311.510.024.778,671 USD.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "311510024778.671"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services, Indonesia 2024 (current US$)",
+          "value": "311510024778.671"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "SQL result is correct and appropriately formatted. The target Tembaga_0 chunk was not retrieved; alloy answer is incomplete for the requested examples."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": false,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Tokelau, jelaskan bagaimana warga Tokelau memperoleh kewarganegaraan Selandia Baru, lalu berikan GDP per capita Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Warga Tokelau yang sebelumnya merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru pada 1 Januari 1949.",
+          "Mereka masih memegang kewarganegaraan Selandia Baru tersebut.",
+          "GDP per capita Indonesia tahun 2024 tercatat sekitar US$4925.44."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tokelau_1110",
+          "wikipedia:Selandia_Baru_370",
+          "wikipedia:Samoa_0",
+          "wikipedia:Selandia_Baru_4070",
+          "wikipedia:Tokelau_1480",
+          "wikipedia:Selandia_Baru_4440",
+          "wikipedia:Tokelau_1850",
+          "wikipedia:Tokelau_740"
+        ],
+        "answer": "Warga Tokelau memperoleh kewarganegaraan Selandia Baru pada tanggal 1 Januari 1949 ketika Undang-Undang Kewarganegaraan Inggris dan Selandia Baru 1948 mulai berlaku. Saat itu, warga Tokelau yang merupakan subyek Inggris secara resmi mendapatkan kewarganegaraan Selandia Baru, status yang masih mereka pegang hingga saat ini.\n\nGDP per capita Indonesia tahun 2024 dalam US$ adalah **4925.43644992666**.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP per capita (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "4925.43644992666"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP per capita, Indonesia 2024 (current US$)",
+          "value": "4925.43644992666"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Both the Tokelau facts and GDP per capita value are present and supported."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      }
+    ],
+    "v5": [
+      {
+        "qid": "doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Benzena, bagaimana benzena bereaksi dengan ion asilium, dan produk apa yang dihasilkan?",
+        "required_claims": [
+          "Benzena mengalami substitusi oleh ion asilium.",
+          "Reaksi itu menghasilkan turunan benzena tersubstitusi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Benzena_2220",
+          "wikipedia:Benzena_0",
+          "wikipedia:Benzena_1850",
+          "wikipedia:Benzena_4070",
+          "wikipedia:Benzena_2590",
+          "wikipedia:Benzena_3700",
+          "wikipedia:Benzena_740",
+          "wikipedia:Astatin_1110"
+        ],
+        "answer": "Artikel yang diberikan tidak menyebutkan reaksi benzene dengan ion hidronium (H₃O⁺) atau produk yang terbentuk. Informasi dalam artikel fokus pada sejarah penggunaan benzene, struktur molekulnya, dan sifat fisiknya, tetapi tidak mencantumkan reaksi kimia benzene dengan ion hidronium atau kondisi reaksi yang relevan. Benzene sebagai senyawa aromatik yang stabil umumnya tidak bereaksi dengan ion hidronium dalam kondisi normal karena kestabilan strukturnya yang tinggi. Oleh karena itu, berdasarkan artikel yang tersedia, tidak ada produk yang terbentuk dari reaksi tersebut. \n\n**Jawaban:** Artikel tersebut tidak menyebutkan reaksi benzene dengan ion hidronium (H₃O⁺), sehingga tidak ada produk yang terbentuk sesuai informasi dalam artikel.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold acylium chunk is rank 1, but the response answers about hydronium and asserts absent evidence."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Laut Tengah, apa arti nama Laut Mediterania, dan di antara wilayah mana laut itu berada?",
+        "required_claims": [
+          "Mediterania berarti daratan atau negeri tengah.",
+          "Laut Tengah terletak di antara Eropa selatan, Afrika utara, dan Asia barat."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Laut_Tengah_0",
+          "wikipedia:Timur_Tengah_0",
+          "wikipedia:Palestina_(wilayah)_0",
+          "wikipedia:Palestina_(wilayah)_370",
+          "wikipedia:Laut_Aegea_0",
+          "wikipedia:Laut_Adriatik_0",
+          "wikipedia:Israel_2590",
+          "wikipedia:Aljir_0"
+        ],
+        "answer": "Arti nama Laut Mediterania adalah \"Laut yang terletak di tengah daratan\" (dari bahasa Latin \"Mediterraneus\" yang berarti \"di tengah daratan\"). Laut Mediterania terletak di antara Eropa, Afrika, dan Asia.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold chunk is rank 1. The meaning is answered; the required geographic directions are omitted. Latin etymology is not established by the retrieved passage."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Antarktika, di mana benua itu berada, berapa luasnya, dan berapa bagian yang tertutup es?",
+        "required_claims": [
+          "Antarktika meliputi Kutub Selatan.",
+          "Luas Antarktika sekitar 14 juta kilometer persegi.",
+          "Sekitar 98 persen Antarktika tertutup es."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Antarktika_0",
+          "wikipedia:Bumi_0",
+          "wikipedia:Antarktika_1110",
+          "wikipedia:Amerika_(benua)_0",
+          "wikipedia:Amerika_Utara_0",
+          "wikipedia:Benua_0",
+          "wikipedia:Argentina_0",
+          "wikipedia:Antarktika_1850"
+        ],
+        "answer": "The continent of Antarctica is located in the Southern Hemisphere, with the Drake Strait separating it from South America. The provided text does not explicitly state the exact area of Antarctica, but it indicates that most of the continent is covered by ice (sebagian besar). While standard geographical data confirms Antarctica's area is approximately 14 million square kilometers and its ice coverage exceeds 98%, the specific details in the given text focus on its geological formation and ice coverage without quantifying the area.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            true,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold chunk is rank 1. The response gives the approximate area but says it was not in context; the specific South Pole and 98% claims are not correctly stated."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Energi gelombang, bagaimana pelampung magnet linier mengubah gerakan ombak menjadi listrik, dan berapa daya satu pelampung?",
+        "required_claims": [
+          "Ombak menggerakkan pelampung naik turun relatif terhadap batang magnet yang ditambatkan ke dasar laut.",
+          "Gerakan relatif tersebut menimbulkan beda potensial dan membangkitkan listrik.",
+          "Satu pelampung dapat menghasilkan daya 250 kilowatt."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Energi_gelombang_0",
+          "wikipedia:Listrik_2960",
+          "wikipedia:Elektromagnetisme_740",
+          "wikipedia:Tenaga_air_0",
+          "wikipedia:Kapasitor_1850",
+          "wikipedia:Radiasi_elektromagnetik_0",
+          "wikipedia:Generator_listrik_0",
+          "wikipedia:Laut_2960"
+        ],
+        "answer": "Berdasarkan artikel yang diberikan, tidak ada informasi mengenai **\"Energi gelombang\"** atau **\"pelampung magnet linier\"** dalam teks yang tersedia. Artikel yang disediakan hanya mencakup dua bagian:  \n1. **[wikipedia:Generator_listrik_0]**: Membahas prinsip kerja generator listrik (induksi elektromagnetik) dan jenis generator.  \n2. **[wikipedia:Laut_2960]**: Membahas gelombang laut, tsunami, dan sifat gelombang laut, tetapi **tidak menyebutkan konversi energi gelombang menjadi listrik** atau perangkat seperti *pelampung magnet linier*.  \n\n### Penjelasan:\n- **Bagaimana pelampung magnet linier mengubah gerakan ombak menjadi listrik?**  \n  Artikel yang diberikan tidak menjelaskan mekanisme konversi energi gelombang laut ke listrik. Secara umum, konsep ini melibatkan gerakan bolak-balik *pelampung* (yang bergerak akibat ombak) yang menggerakkan generator melalui induksi elektromagnetik (seperti yang dijelaskan dalam artikel generator), tetapi **teks ini tidak menyebutkan hal ini**.\n\n- **Berapa daya satu pelampung?**  \n  Tidak ada data mengenai daya output dari *pelampung magnet linier* dalam artikel yang diberikan. Daya konverter energi gelombang tergantung pada desain, ukuran, dan kondisi lingkungan, tetapi informasi spesifik ini tidak tercakup dalam teks yang tersedia.\n\n### Kesimpulan:\n**Tidak ada informasi relevan tentang \"pelampung magnet linier\" atau konversi energi gelombang menjadi listrik dalam artikel yang diberikan.** Pertanyaan ini mengacu pada artikel yang tidak tersedia dalam teks yang disediakan. Untuk menjawab secara akurat, diperlukan artikel khusus tentang *energi gelombang* atau *wave energy converters* yang tidak terdapat dalam teks ini. \n\nJawaban akhir:  \n**Tidak ada informasi mengenai pelampung magnet linier atau daya outputnya dalam artikel yang diberikan.**",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold wave-energy chunk is rank 1, yet the response says the requested device/output are missing."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Tembaga, untuk apa tembaga digunakan sebagai bahan paduan? Berikan contoh paduan yang disebutkan dalam artikel.",
+        "required_claims": [
+          "Tembaga menjadi konstituen berbagai paduan logam.",
+          "Perak sterling yang mengandung tembaga digunakan dalam perhiasan.",
+          "Kupronikel digunakan untuk perangkat keras laut dan koin.",
+          "Konstantan digunakan dalam pengukur regangan dan termokopel."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tembaga_0",
+          "wikipedia:Tembaga_4070",
+          "wikipedia:Tembaga_1480",
+          "wikipedia:Tembaga_1850",
+          "wikipedia:Logam_1110",
+          "wikipedia:Timbal_5920",
+          "wikipedia:Aluminium_2220",
+          "wikipedia:Tembaga_4810"
+        ],
+        "answer": "Tembaga digunakan sebagai bahan paduan dalam industri budi daya perairan (sebagai jaring) dan untuk permukaan sentuhan antimikrobial (seperti kunci pintu di rumah sakit). Contoh paduan yang disebutkan dalam artikel adalah **Muntz** (sebuah paduan tembaga-zinc yang digunakan sebagai pengganti tembaga murni dalam aplikasi tertentu).",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Gold copper chunk is rank 1. Muntz is supported by retrieved context, but all four requested reference facts are not covered."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "question": "Dalam artikel Tokelau, apa perubahan status kewarganegaraan warga pada 1 Januari 1949?",
+        "required_claims": [
+          "Warga Tokelau yang sebelumnya merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru pada 1 Januari 1949.",
+          "Mereka masih memegang kewarganegaraan Selandia Baru tersebut."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tokelau_1110",
+          "wikipedia:Orang_Tionghoa_Indonesia_2220",
+          "wikipedia:Tokelau_740",
+          "wikipedia:Surat_Bukti_Kewarganegaraan_Republik_Indonesia_370",
+          "wikipedia:Kartu_Tanda_Penduduk_0",
+          "wikipedia:Tokelau_1480",
+          "wikipedia:Kepulauan_Cook_740",
+          "wikipedia:Tokelau_0"
+        ],
+        "answer": "The question appears to be based on a mix-up between Cook Islands and Tokelau. In the provided text, the citizenship change on **January 1, 1949** is explicitly described for **Cook Islands** (not Tokelau):  \n> *\"Ketika Undang-Undang Kewarganegaraan Inggris dan Kewarganegaraan Selandia Baru 1948 mulai berlaku pada 1 Januari 1949, penduduk Kepulauan Cook yang merupakan warga negara Inggris secara otomatis memperoleh kewarganegaraan Selandia Baru.\"*  \n\nThis means **Cook Islanders who were British citizens automatically became New Zealand citizens** on that date.  \n\nHowever, the **Tokelau article** in the provided text does **not mention any citizenship changes** on January 1, 1949. Therefore, there is no relevant information about citizenship changes for Tokelau on this date.  \n\n**Conclusion**: The intended answer refers to **Cook Islands**, where citizenship changes occurred as described. The Tokelau article does not contain this detail.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gold Tokelau chunk is rank 1. The answer confuses Tokelau with Cook Islands despite the direct passage."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": null
+      },
+      {
+        "qid": "hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Benzena, jelaskan bagaimana reaksi benzena dengan ion asilium menghasilkan produk tersubstitusi, lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Benzena mengalami substitusi oleh ion asilium.",
+          "Reaksi itu menghasilkan turunan benzena tersubstitusi.",
+          "Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Benzena_2220",
+          "wikipedia:Benzena_1850",
+          "wikipedia:Benzena_3700",
+          "wikipedia:Benzena_4070",
+          "wikipedia:Benzena_3330",
+          "wikipedia:Astatin_1110",
+          "wikipedia:Benzena_1480",
+          "wikipedia:Asam_asetat_1480"
+        ],
+        "answer": "Benzene undergoes **electrophilic substitution reactions** where it reacts with an electrophile (E⁺) generated from acid catalysts. The term \"ion asilium\" appears to be a mistranslation or typo. In chemical contexts, benzene typically forms substituted products (e.g., nitrobenzene, sulfonic acids, or ketones) via electrophiles like **nitronium ion (NO₂⁺)** in nitration, **sulfur trioxide (SO₃)** in sulfonation, or **acylium ions (R-C≡O⁺)** in Friedel-Crafts acylation. For example, in Friedel-Crafts acylation, benzene reacts with acetyl chloride (CH₃COCl) and AlCl₃ to form acetophenone (C₆H₅COCH₃), where the acylium ion (CH₃CO⁺) acts as the electrophile.\n\n**Gini index for Indonesia in 2024**: 34.9",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gini index' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "34.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gini index Indonesia 2024",
+          "value": "34.9"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Gini SQL is correct and document claims appear, but extra chemistry examples and the “mistranslation” assertion are unsupported."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Laut Tengah, ringkas arti nama dan letak Laut Mediterania, lalu berikan nilai Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Mediterania berarti daratan atau negeri tengah.",
+          "Laut Tengah berada di antara Eropa selatan, Afrika utara, dan Asia barat.",
+          "Akses listrik Indonesia tahun 2024 tercatat 99.9 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Laut_Tengah_0",
+          "wikipedia:Indonesia_17020",
+          "wikipedia:1_Februari_740",
+          "wikipedia:Magister_370",
+          "wikipedia:Aljir_0",
+          "wikipedia:Maluku_0",
+          "wikipedia:Perhimpunan_Bangsa-Bangsa_Asia_Tenggara_740",
+          "wikipedia:Asia_2220"
+        ],
+        "answer": "99.9",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "SQL result is correct; the summary is only “99.9” and omits the document answer."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Antarktika, sebutkan lokasi dan luas benua itu, lalu berikan Maternal mortality ratio Indonesia tahun 2023.",
+        "required_claims": [
+          "Antarktika meliputi Kutub Selatan.",
+          "Luas Antarktika sekitar 14 juta kilometer persegi.",
+          "Maternal mortality ratio Indonesia tahun 2023 adalah 140.0 per 100,000 live births."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Antarktika_0",
+          "wikipedia:Benua_0",
+          "wikipedia:Eropa_0",
+          "wikipedia:Antarktika_1480",
+          "wikipedia:Indonesia_0",
+          "wikipedia:Argentina_0",
+          "wikipedia:Gondwana_0",
+          "wikipedia:Samudra_Selatan_1850"
+        ],
+        "answer": "The provided article discusses the Southern Ocean (Samudra Selatan) and does not explicitly state the location and area of Antarctica. However, based on the context, Antarctica is located in the southern part of Earth, surrounding the South Pole. The area of Antarctica is not mentioned in the article (the standard area is approximately 14.2 million square kilometers). \n\nFor Indonesia's maternal mortality ratio in 2023, according to the World Health Organization and Indonesian Ministry of Health data, it is approximately **120 per 100,000 live births**.",
+        "sql": "SELECT country_name, value FROM v_indicator_series WHERE indicator_name = 'Antarctica' AND year = 2023 AND country_name = 'Indonesia' LIMIT 200",
+        "sql_rows": [],
+        "expected_sql_result": {
+          "label": "Maternal mortality ratio Indonesia 2023 (per 100,000 live births)",
+          "value": "140.0"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            false
+          ],
+          "unsupported_claim_present": true,
+          "notes": "SQL generator selected indicator “Antarctica” and returned no rows; the answer gives an unsupported maternal mortality value (120 vs expected 140.0)."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": false
+      },
+      {
+        "qid": "hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Energi gelombang, terangkan cara pelampung magnet linier membangkitkan listrik dari ombak dan daya yang dihasilkan satu pelampung; lalu berikan Adolescent fertility rate Indonesia tahun 2024.",
+        "required_claims": [
+          "Ombak menggerakkan pelampung naik turun relatif terhadap batang magnet yang ditambatkan ke dasar laut.",
+          "Gerakan relatif itu menghasilkan beda potensial dan listrik; satu pelampung dapat menghasilkan 250 kilowatt.",
+          "Adolescent fertility rate Indonesia tahun 2024 adalah 25.646 births per 1,000 women ages 15-19."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Energi_gelombang_0",
+          "wikipedia:Pembangkit_listrik_tenaga_panas_bumi_1850",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Listrik_1480",
+          "wikipedia:Universitas_Negeri_Gorontalo_740",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Teknik_energi_0",
+          "wikipedia:Listrik_3700"
+        ],
+        "answer": "25.646",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "25.646"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate Indonesia 2024 (births per 1,000 women ages 15-19)",
+          "value": "25.646"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "SQL result is correct; the summary is only “25.646” and omits the document answer."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Tembaga, apa contoh penggunaan tembaga dalam paduan logam, lalu berikan nilai ekspor barang dan jasa Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Tembaga menjadi bahan berbagai paduan.",
+          "Perak sterling yang mengandung tembaga digunakan dalam perhiasan.",
+          "Kupronikel digunakan untuk perangkat keras laut dan koin.",
+          "Konstantan digunakan dalam pengukur regangan dan termokopel.",
+          "Ekspor barang dan jasa Indonesia tahun 2024 tercatat sekitar US$311510024778.67."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Aluminium_2220",
+          "wikipedia:Industri_1110",
+          "wikipedia:Tembaga_4810",
+          "wikipedia:Tembaga_6660",
+          "wikipedia:Logam_1110",
+          "wikipedia:Ekonomi_Thailand_740",
+          "wikipedia:Timbal_5550",
+          "wikipedia:Tembaga_1850"
+        ],
+        "answer": "Contoh penggunaan tembaga dalam paduan logam adalah kuningan dan perunggu. Nilai ekspor barang dan jasa Indonesia tahun 2024 adalah 311.510.024.778,671 USD.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "311510024778.671"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services, Indonesia 2024 (current US$)",
+          "value": "311510024778.671"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "SQL result is correct and appropriately formatted. The target Tembaga_0 chunk was not retrieved; alloy answer is incomplete for the requested examples."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": false,
+        "sql_value_correct": true
+      },
+      {
+        "qid": "hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "question": "Dalam artikel Tokelau, jelaskan bagaimana warga Tokelau memperoleh kewarganegaraan Selandia Baru, lalu berikan GDP per capita Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Warga Tokelau yang sebelumnya merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru pada 1 Januari 1949.",
+          "Mereka masih memegang kewarganegaraan Selandia Baru tersebut.",
+          "GDP per capita Indonesia tahun 2024 tercatat sekitar US$4925.44."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tokelau_1110",
+          "wikipedia:Selandia_Baru_370",
+          "wikipedia:Samoa_0",
+          "wikipedia:Selandia_Baru_4070",
+          "wikipedia:Tokelau_1480",
+          "wikipedia:Selandia_Baru_4440",
+          "wikipedia:Tokelau_1850",
+          "wikipedia:Tokelau_740"
+        ],
+        "answer": "Warga Tokelau memperoleh kewarganegaraan Selandia Baru pada tanggal 1 Januari 1949 ketika Undang-Undang Kewarganegaraan Inggris dan Selandia Baru 1948 mulai berlaku. Saat itu, warga Tokelau yang merupakan subyek Inggris secara resmi mendapatkan kewarganegaraan Selandia Baru, status yang masih mereka pegang hingga saat ini.\n\nGDP per capita Indonesia tahun 2024 dalam US$ adalah **4925.43644992666**.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP per capita (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "4925.43644992666"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP per capita, Indonesia 2024 (current US$)",
+          "value": "4925.43644992666"
+        },
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Both the Tokelau facts and GDP per capita value are present and supported."
+        },
+        "route_correct": true,
+        "gold_chunk_retrieved": true,
+        "sql_value_correct": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,1869 @@
+{
+  "benchmark": "grounded v6 holdout end-to-end benchmark",
+  "dataset": "eval\\grounded_v6_holdout.jsonl",
+  "n_items": 40,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v6-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bintang, Bagaimana bintang menghasilkan cahaya dan bintang apa yang paling dekat dengan Bumi?",
+        "required_claims": [
+          "Bintang memancarkan cahaya dari energi yang dihasilkan oleh reaksi fusi nuklir di intinya.",
+          "Bintang terdekat dengan Bumi adalah Matahari."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Matahari_0",
+          "wikipedia:Bintang_0",
+          "wikipedia:Bintang_5550",
+          "wikipedia:Bintang_5920",
+          "wikipedia:Laju_cahaya_3330",
+          "wikipedia:Matahari_370",
+          "wikipedia:Parsec_0",
+          "wikipedia:Bintang_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bintang merupakan benda langit yang memancarkan cahaya yang disebabkan oleh reaksi fusi nuklir yang menghasilkan energi yang terjadi di intinya. Tahapan akhir proses nukleosintesis bintang adalah proses pembakaran silikon yang mengakibatkan dihasilkannya isotop besi-56 yang stabil. Matahari juga adalah sebuah bintang, tetapi berjarak cukup dekat dengan bumi sehingga terlihat seperti cakram di langit serta mampu menerangi bumi. Bintang terdekat dengan Bumi adalah Matahari pada jarak sekitar 149,680,000 kilometer, diikuti oleh Proxima Centauri dalam rasi bintang Sentaurus berjarak sekitar empat tahun cahaya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bintang_0",
+          "wikipedia:Bintang_5550",
+          "wikipedia:Bintang_1480"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Danau Superior, Apa luas permukaan Danau Superior dan bagaimana ukurannya dibanding danau air tawar lain?",
+        "required_claims": [
+          "Luas permukaan Danau Superior adalah 82.000 km².",
+          "Danau Superior adalah danau air tawar terbesar di dunia berdasarkan luas permukaan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Danau_Superior_0",
+          "wikipedia:Danau_370",
+          "wikipedia:Danau_0",
+          "wikipedia:Danau_Victoria_0",
+          "wikipedia:Laut_Kaspia_0",
+          "wikipedia:Pulau_0",
+          "wikipedia:Danau_Tanganyika_0",
+          "wikipedia:Bumi_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Danau Superior memiliki luas permukaan 82,000 km² (32.000 mil persegi), lebih besar dari Republik Ceko. Danau Superior adalah Danau Besar Amerika Utara terbesar dan merupakan danau air tawar terbesar di dunia dalam luas permukaan dengan Danau Baikal di Siberia memiliki \"volume\" lebih.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Danau_Superior_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Danau Victoria, Di benua mana Danau Victoria berada dan bagaimana peringkatnya di antara danau air tawar dunia berdasarkan luas permukaan?",
+        "required_claims": [
+          "Danau Victoria terletak di Afrika.",
+          "Danau Victoria adalah danau air tawar terbesar kedua di dunia berdasarkan luas permukaan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Danau_Victoria_0",
+          "wikipedia:Kenya_740",
+          "wikipedia:Danau_Tanganyika_0",
+          "wikipedia:Danau_370",
+          "wikipedia:Air_terjun_Victoria_0",
+          "wikipedia:Antarktika_1110",
+          "wikipedia:Danau_0",
+          "wikipedia:Air_terjun_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Danau Victoria atau Victoria Nyanza (juga dikenal sebagai Ukerewe) adalah salah satu Danau Besar di Afrika. Danau Victoria memiliki luas 68.870 kilometer persegi, membuatnya danau terbesar di benua Afrika, danau tropis terbesar di dunia, dan danau air tawar kedua terbesar dunia dalam luas permukaan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Danau_Victoria_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Energi kinetik, Apa yang dimaksud dengan energi kinetik dan karena apa sebuah benda memilikinya?",
+        "required_claims": [
+          "Energi kinetik adalah energi yang dimiliki sebuah benda karena gerakannya.",
+          "Energi kinetik sebuah benda ditentukan oleh gerak benda tersebut."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Energi_kinetik_0",
+          "wikipedia:Energi_1110",
+          "wikipedia:Energi_kinetik_370",
+          "wikipedia:Energi_0",
+          "wikipedia:Gas_1480",
+          "wikipedia:Termodinamika_740",
+          "wikipedia:Energi_dalam_0",
+          "wikipedia:Massa_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Energi kinetik atau energi gerak adalah energi yang dimiliki oleh sebuah benda karena gerakannya. Energi kinetik sebuah benda didefinisikan sebagai usaha yang dibutuhkan untuk menggerakkan sebuah benda dengan massa tertentu dari keadaan diam hingga mencapai kecepatan tertentu.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Energi_kinetik_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Energi terbarukan, Sumber alam apa saja yang menghasilkan energi terbarukan dan bagaimana energi ini dipulihkan?",
+        "required_claims": [
+          "Energi terbarukan berasal dari tenaga surya, angin, arus air, proses biologi, dan panas bumi.",
+          "Energi terbarukan dapat dipulihkan kembali secara alami dan prosesnya berkelanjutan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Energi_terbarukan_0",
+          "wikipedia:Energi_terbarukan_1110",
+          "wikipedia:Energi_terbarukan_370",
+          "wikipedia:Gas_fosil_0",
+          "wikipedia:Bahan_bakar_fosil_3700",
+          "wikipedia:Energi_terbarukan_1850",
+          "wikipedia:Gas_fosil_370",
+          "wikipedia:Bahan_bakar_fosil_4070"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Di satu sisi kandungan U-235 di alam tak lebih dari 0,72% saja, sisanya kurang lebih 99,28% merupakan U-238. Energi berkelanjutan Dari definisinya, semua energi terbarukan sudah pasti juga merupakan energi berkelanjutan, karena senantiasa tersedia di alam dalam waktu yang relatif sangat panjang sehingga tidak perlu khawatir atau antisipasi akan kehabisan sumbernya. Definisi paling umum adalah sumber energi yang dapat dengan cepat dipulihkan kembali secara alami, dan prosesnya berkelanjutan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Energi_terbarukan_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Eris (planet katai), Kapan Eris ditemukan dan apa nama satelitnya?",
+        "required_claims": [
+          "Eris ditemukan pada 29 Juli 2005.",
+          "Satelit Eris bernama Dysnomia."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Eris_(planet_katai)_0",
+          "wikipedia:Planet_2220",
+          "wikipedia:Planet_3700",
+          "wikipedia:Planet_1480",
+          "wikipedia:Planet_3330",
+          "wikipedia:Ares_0",
+          "wikipedia:Ceres_1110",
+          "wikipedia:Planet_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Eris (nama resmi: 136199 Eris; sebelumnya dikenal sebagai 2003 UB313 dan juga Xena; simbol: ) adalah sebuah planet katai yang ditemukan pada hari Jumat, 29 Juli 2005 oleh tiga astronom dari Amerika Serikat, Profesor Mike Brown dan koleganya dari Institut Teknologi California (Caltech), yang juga menemukan beberapa objek-objek serupa planet pada area Sabuk Kuiper. Eris diketahui mempunyai sebuah satelit, Dysnomia, yang ditemukan pada 10 September 2005.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Eris_(planet_katai)_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-007",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gajah Mada, Pada masa siapa Gajah Mada diangkat sebagai patih dan apa isi Sumpah Palapa?",
+        "required_claims": [
+          "Gajah Mada diangkat sebagai patih pada masa Ratu Tribhuwanatunggadewi.",
+          "Gajah Mada bersumpah tidak akan memakan palapa sebelum berhasil menyatukan Nusantara."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sumpah_Palapa_0",
+          "wikipedia:Gajah_Mada_0",
+          "wikipedia:Gajah_Mada_1110",
+          "wikipedia:Gajah_Mada_1480",
+          "wikipedia:Sejarah_Aceh_740",
+          "wikipedia:Perang_Bubat_1480",
+          "wikipedia:Tribhuwana_Wijayatunggadewi_370",
+          "wikipedia:Nusantara_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Dia menjanjikan kepada Gajah Mada, sepulang dari penaklukkan Sadeng dia akan diangkat menjadi patih, bukan mahapatih. Penggambaran rupa Penggambaran rupa Gajah Mada yang populer di media sebenarnya adalah imajinasi dari Mohammad Yamin, di bukunya yang berjudul \"Gajah Mada: Pahlawan Persatuan Nusantara\", terbit pertama kali tahun 1945. Gajah Mada terkenal dengan sumpahnya, yaitu Sumpah Palapa, yang tercatat di dalam Pararaton. Isi program politik ialah menundukkan negara-negara di luar wilayah Majapahit, terutama negara-negara di seberang lautan, yakni Gurun (Lombok), Seram, Tanjung Pura (Kalimantan), Haru (Sumatera Utara), Pahang (Malaya), Dompo, Bali, Sunda, Palembang (Sriwijaya), dan Tumasik",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gajah_Mada_1480",
+          "wikipedia:Gajah_Mada_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-008",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gempa bumi, Apa fenomena gempa bumi di permukaan Bumi dan sebutkan jenisnya berdasarkan penyebab?",
+        "required_claims": [
+          "Gempa bumi adalah fenomena guncangan yang terjadi pada permukaan Bumi.",
+          "Jenis gempa berdasarkan penyebab antara lain tektonik, vulkanik, runtuhan, dan ledakan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gempa_bumi_0",
+          "wikipedia:Gempa_bumi_740",
+          "wikipedia:Gempa_bumi_370",
+          "wikipedia:Gelombang_seismik_0",
+          "wikipedia:Gempa_bumi_1110",
+          "wikipedia:Laut_2960",
+          "wikipedia:Gempa_bumi_dan_tsunami_Samudra_Hindia_2004_1480",
+          "wikipedia:Tsunami_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Jenis Gempa Bumi Berdasarkan Penyebab Gempa Bumi Tektonik Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gempa_bumi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-009",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Samudra Selatan, Benua apa yang dikelilingi Samudra Selatan dan berapa peringkatnya menurut ukuran samudra?",
+        "required_claims": [
+          "Samudra Selatan mengelilingi benua Antarktika.",
+          "Samudra Selatan merupakan samudra terbesar keempat."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Samudra_0",
+          "wikipedia:Samudra_Selatan_0",
+          "wikipedia:Antarktika_0",
+          "wikipedia:Samudra_Selatan_370",
+          "wikipedia:Amerika_Selatan_0",
+          "wikipedia:Laut_0",
+          "wikipedia:Alam_1850",
+          "wikipedia:Samudra_Selatan_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Samudra Selatan atau Samudra Antarktika atau Lautan Selatan adalah massa air laut yang mengelilingi benua Antarktika. Sejak edisi pertama, batas Samudra Selatan semakin bergerak ke selatan; sejak 1953, telah dihilangkan dari publikasi resmi dan diserahkan kepada kantor hidrografi lokal untuk menentukan batas mereka sendiri. Ia merupakan samudra terbesar keempat dan telah disepakati untuk disebut sebagai samudra oleh Organisasi Hidrografi Internasional (IHO) pada 2000. Separuh suara mendukung definisi batas utara samudra di 60 derajat lintang selatan—tanpa gangguan daratan di garis lintang ini—dengan 14 suara lainnya diberikan untuk definisi lain, sebagian besar 50th paralel selatan , tetapi sedikit untuk sejauh utara selatan paralel ke-35.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Samudra_Selatan_0",
+          "wikipedia:Samudra_Selatan_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-010",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Saskatchewan, Di negara mana Saskatchewan berada dan apa kota terbesarnya serta ibu kota provinsi?",
+        "required_claims": [
+          "Saskatchewan adalah sebuah provinsi di Kanada.",
+          "Kota terbesarnya adalah Saskatoon dan ibu kotanya adalah Regina."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Saskatchewan_0",
+          "wikipedia:Belanda_0",
+          "wikipedia:Saskatoon_0",
+          "wikipedia:Sachsen_0",
+          "wikipedia:Belgia_0",
+          "wikipedia:Alberta_0",
+          "wikipedia:New_York_(negara_bagian)_0",
+          "wikipedia:Ibu_kota_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Saskatchewan berbentuk sisi empat.Saskatchewan terletak di wilayah padang rumput Kanada, berbatasan dengan Alberta di barat, Manitoba di timur, Northwest Territories di utara, sedangkan di selatan berbatasan dengan negara bagian Montana dan Dakota Utara. Kota terbesarnya ialah Saskatoon yang diikuti oleh ibu kota provinsi, Regina. Ibukota Regina, memiliki populasi sekitar 240.000 dan Saskatoon, kota terbesar, memiliki populasi 300.000.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Saskatchewan_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-011",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Amazon, Apa peringkat Sungai Amazon berdasarkan panjang dan bagaimana besar alirannya dibanding beberapa sungai besar?",
+        "required_claims": [
+          "Artikel menyebut Sungai Amazon sebagai sungai terpanjang di dunia.",
+          "Aliran Sungai Amazon lebih besar daripada gabungan aliran Sungai Mississippi, Nil, dan Yangtze."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Amazon_0",
+          "wikipedia:Sungai_Amazon_1850",
+          "wikipedia:Sungai_Nil_0",
+          "wikipedia:Sungai_Amazon_1110",
+          "wikipedia:Amerika_Selatan_0",
+          "wikipedia:Sungai_Amazon_370",
+          "wikipedia:Sungai_Amazon_2220",
+          "wikipedia:Sungai_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sungai Amazon memiliki total aliran terbesar dari sungai manapun, membawa lebih dari Sungai Mississippi, Nil, dan Yangtze digabungkan. Amazon juga memiliki sistem peraliran terbesar dan terkuat dari seluruh sistem sungai.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Amazon_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-012",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Barito, Di mana hulu Sungai Barito dan ke laut mana muaranya mengalir?",
+        "required_claims": [
+          "Sungai Barito berhulu di Pegunungan Muller, Kalimantan Tengah.",
+          "Sungai Barito bermuara di Laut Jawa di Kalimantan Selatan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Barito_0",
+          "wikipedia:Sungai_Barito_370",
+          "wikipedia:Sungai_Barito_1480",
+          "wikipedia:Sungai_Barito_1110",
+          "wikipedia:Sungai_0",
+          "wikipedia:Kabupaten_Murung_Raya_370",
+          "wikipedia:Kabupaten_Barito_Kuala_0",
+          "wikipedia:Batang_Hari_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Hulu sungai Barito berada di Pegunungan Muller, membujur dari wilayah Kalimantan Tengah di bagian utara Pulau Kalimantan hingga bermuara di Laut Jawa, sepanjang kurang lebih 1.000 kilometer. Bagian terpanjang dari Sungai Barito mulai dari hulu sungai terletak di wilayah Kalimantan Tengah, sedangkan sisanya sampai ke muara sungai berada di wilayah Kalimantan Selatan. Hidrografi Sungai besar yang berhulu dari kaki pegunungan Muller hingga mencapai muaranya di Laut Jawa, panjang Sungai Barito mencapai 909 km, dengan lebar antara 650 m hingga mencapai 1000 m yang menjadikan Barito sebagai sungai terbesar di Indonesia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Barito_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-013",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Brantas, Apa peringkat Sungai Brantas di Pulau Jawa dan berapa produksi padi di wilayahnya pada 2015?",
+        "required_claims": [
+          "Sungai Brantas adalah sungai terpanjang kedua di Pulau Jawa setelah Bengawan Solo.",
+          "Produksi padi di wilayah Sungai Brantas pada 2015 mencapai 1,69 juta ton."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Brantas_0",
+          "wikipedia:Jawa_Timur_740",
+          "wikipedia:Jawa_0",
+          "wikipedia:Kabupaten_Blitar_0",
+          "wikipedia:Sungai_740",
+          "wikipedia:Kabupaten_Jombang_1850",
+          "wikipedia:Jawa_2220",
+          "wikipedia:Kabupaten_Blitar_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sungai ini adalah sungai terpanjang kedua di Pulau Jawa setelah Bengawan Solo. Sungai Brantas adalah sebuah sungai yang mengalir di provinsi Jawa Timur, Indonesia. Pada 2015, total produksi padi di wilayah sungai ini mencapai 1,69 juta ton atau 2,24% dari total produksi padi Indonesia. Hingga tahun 2015, terdapat 18,166 juta orang yang tinggal di wilayah sungai ini atau 46,7% dari total penduduk Jawa Timur.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Brantas_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-014",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Kapuas, Di pulau mana Sungai Kapuas mengalir dan berapa panjangnya?",
+        "required_claims": [
+          "Sungai Kapuas berada di Pulau Kalimantan.",
+          "Panjang Sungai Kapuas mencapai 1.143 km."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Kapuas_0",
+          "wikipedia:Kabupaten_Kapuas_370",
+          "wikipedia:Kabupaten_Kapuas_0",
+          "wikipedia:Kapuas_0",
+          "wikipedia:Kalimantan_Barat_3700",
+          "wikipedia:Batang_Hari_0",
+          "wikipedia:Kabupaten_Kapuas_Hulu_0",
+          "wikipedia:Sungai_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sungai ini merupakan sungai terpanjang di pulau Kalimantan dan sekaligus menjadi sungai terpanjang di Indonesia dengan panjang mencapai 1.143 km. Nama sungai Kapuas diambil dari nama daerah Kapuas (sekarang Kapuas Hulu) sehingga nama sungai yang mengalir dari Kapuas Hulu hingga muaranya disebut sungai Kapuas, namun Kesultanan Banjar menyebutnya Batang Lawai yang mengacu pada nama daerah Lawie atau Lawai (sekarang Kabupaten Melawi) sehingga nama sungai yang mengalir dari Kabupaten Melawi hingga muaranya di sekitar kota Pontianak disebut Sungai/Batang Lawai.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Kapuas_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-015",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Mahakam, Di provinsi mana Sungai Mahakam berada dan ke selat mana sungai ini bermuara?",
+        "required_claims": [
+          "Sungai Mahakam berada di Provinsi Kalimantan Timur.",
+          "Sungai Mahakam bermuara di Selat Makassar."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Mahakam_0",
+          "wikipedia:Sungai_Mahakam_370",
+          "wikipedia:Delta_Mahakam_0",
+          "wikipedia:Kalimantan_1480",
+          "wikipedia:Sungai_Mahakam_740",
+          "wikipedia:Kalimantan_Timur_1110",
+          "wikipedia:Kabupaten_Karo_0",
+          "wikipedia:Muara_Lawa,_Kutai_Barat_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Mahakam merupakan nama sebuah sungai terbesar di provinsi Kalimantan Timur yang bermuara di Selat Makassar.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Mahakam_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-016",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sungai Mekong, Berapa peringkat Sungai Mekong berdasarkan panjang dan berdasarkan volume di dunia?",
+        "required_claims": [
+          "Sungai Mekong merupakan sungai terpanjang ke-12 di dunia.",
+          "Sungai Mekong merupakan sungai terbesar ke-10 di dunia berdasarkan volume."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sungai_Mekong_0",
+          "wikipedia:Kilometer_0",
+          "wikipedia:Sungai_0",
+          "wikipedia:Vietnam_370",
+          "wikipedia:Kenya_740",
+          "wikipedia:Sungai_Amazon_1850",
+          "wikipedia:London_7030",
+          "wikipedia:Afrika_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sungai Mekong merupakan sungai terpanjang ke-12 di dunia, dan ke-10 terbesar dalam volume (melepas 475 km³ air setiap tahunnya), dengan wilayah seluas 795.000 km². Ketinggian sumber aliran sungai Mekong sekitar 5.200 meter di atas permukaan laut.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sungai_Mekong_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-017",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Tumbuhan lumut, Kelompok tumbuhan apa yang mencakup lumut dan organ tumbuhan sejati apa yang belum dimilikinya?",
+        "required_claims": [
+          "Tumbuhan lumut termasuk kelompok Bryophytina.",
+          "Tumbuhan lumut belum memiliki akar dan daun sejati serta belum memiliki pembuluh sejati."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tumbuhan_lumut_0",
+          "wikipedia:Tumbuhan_0",
+          "wikipedia:Tumbuhan_paku_0",
+          "wikipedia:Batang_0",
+          "wikipedia:Botani_370",
+          "wikipedia:Fungi_3330",
+          "wikipedia:Tumbuhan_370",
+          "wikipedia:Tumbuhan_paku_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Tumbuhan lumut adalah sekumpulan tumbuhan kecil yang termasuk dalam Bryophytina (dari bahasa Yunani bryum, \"lumut\"). Di dunia terdapat sekitar 4.000 spesies tumbuhan lumut (termasuk lumut hati), 3.000 di antaranya tumbuh di Indonesia. Tumbuhan ini sudah menunjukkan diferensiasi tegas antara organ penyerap hara dan organ fotosintetik namun belum memiliki akar dan daun sejati. Kelompok tumbuhan ini juga belum memiliki pembuluh sejati.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tumbuhan_lumut_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-018",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Tumbuhan paku, Apakah tumbuhan paku memiliki sistem pembuluh sejati dan bagaimana tumbuhan ini bereproduksi?",
+        "required_claims": [
+          "Tumbuhan paku memiliki sistem pembuluh sejati.",
+          "Tumbuhan paku tidak menghasilkan biji dan menyebar melalui spora."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tumbuhan_paku_0",
+          "wikipedia:Fungi_370",
+          "wikipedia:Tumbuhan_paku_370",
+          "wikipedia:Tumbuhan_paku_740",
+          "wikipedia:Tumbuhan_lumut_0",
+          "wikipedia:Botani_1480",
+          "wikipedia:Tumbuhan_740",
+          "wikipedia:Akar_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Tumbuhan paku, paku-pakuan, atau pakis-pakisan adalah sekelompok tumbuhan dengan sistem pembuluh sejati (Tracheophyta) tetapi tidak pernah menghasilkan biji untuk reproduksi seksualnya. Perbedaan tumbuhan paku dari tumbuhan berbiji terlihat dari struktur pembuluh di dalam batang, rimpang, atau tangkai entalnya. Tumbuhan paku tersebar di seluruh bagian dunia, kecuali daerah bersalju abadi dan lautan, dengan kecenderungan ditemukan tumbuh di tempat-tempat yang tidak subur untuk pertanian.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tumbuhan_paku_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-019",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Buah, Dari proses reproduksi apa buah terbentuk dan apa fungsi utamanya bagi biji?",
+        "required_claims": [
+          "Buah merupakan hasil reproduksi antara putik dan serbuk sari.",
+          "Fungsi utama buah adalah membungkus, melindungi, dan membantu pemencaran biji."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Buah_370",
+          "wikipedia:Buah_0",
+          "wikipedia:Buah_740",
+          "wikipedia:Buah_1850",
+          "wikipedia:Bakteri_4440",
+          "wikipedia:Kedelai_370",
+          "wikipedia:Fungi_1850",
+          "wikipedia:Botani_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Buah adalah hasil reproduksi antara putik dan serbuk sari pada tumbuhan. Pada sejumlah spesies, keadaan tak berbiji merupakan hasil dari partenokarpi, yakni proses pembentukan buah tanpa terjadinya pembuahan sebelumnya. Aneka rupa dan bentuk buah tidak terlepas kaitannya dengan fungsi utama buah, yakni sebagai pemencar biji tumbuhan. Istilah \"buah-buahan\" dapat digunakan untuk pengertian demikian. Jika bagian-bagian itu merupakan bagian utama dari buah, maka buah itu disebut buah semu.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Buah_0",
+          "wikipedia:Buah_1850",
+          "wikipedia:Buah_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-doc-020",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Telepon genggam, Apa ciri telepon genggam dibanding telepon tetap dan siapa yang pertama kali membuatnya beserta tanggalnya?",
+        "required_claims": [
+          "Telepon genggam dapat dibawa ke mana-mana dan tidak perlu disambungkan dengan kabel telepon.",
+          "Martin Cooper membuat telepon genggam pertama pada 3 April 1973."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Telepon_genggam_0",
+          "wikipedia:Telepon_genggam_370",
+          "wikipedia:Telepon_1110",
+          "wikipedia:Telepon_370",
+          "wikipedia:Telegrafi_370",
+          "wikipedia:Nordic_Mobile_Telephone_0",
+          "wikipedia:Telepon_genggam_1850",
+          "wikipedia:Indosat_Ooredoo_Hutchison_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Telepon genggam atau telepon seluler (disingkat ponsel) ( atau disingkat HP) adalah perangkat telekomunikasi elektronik yang mempunyai kemampuan dasar yang sama dengan telepon konvensional saluran tetap, tetapi dapat dibawa ke mana-mana yang mana ini disebut portable (mudah alih) atau mobile (mudah gerak) dan tidak perlu disambungkan dengan jejaringan telepon menggunakan kabel (komunikasi nirkabel). Namun akhirnya sebuah telepon genggam pertama berhasil diselesaikan dengan total bobot seberat dua kilogram. Cooper bersama timnya menghadapi tantangan bagaimana memasukkan semua material elektronik ke dalam alat yang berukuran kecil tersebut untuk pertama kalinya. Sejarah Penemu telepon genggam yang pertama adalah Martin Cooper, seorang karyawan Motorola pada tanggal 3 April 1973, walaupun banyak disebut-sebut penemu telepon genggam adalah sebuah tim dari salah satu divisi Motorola (divisi tempat Cooper bekerja) dengan model pertama adalah DynaTAC.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Telepon_genggam_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Air, Berapa bagian permukaan Bumi yang tertutup air dan melalui proses apa air berpindah dalam siklusnya? Lalu berikan Access to electricity (% of population) Indonesia tahun 2023.",
+        "required_claims": [
+          "Air menutupi hampir 71% permukaan Bumi.",
+          "Siklus air mencakup penguapan, hujan, dan aliran air di permukaan tanah menuju laut.",
+          "Nilai Access to electricity (% of population) Indonesia tahun 2023 adalah 99.4."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Air_0",
+          "wikipedia:Atmosfer_Bumi_1480",
+          "wikipedia:Air_1850",
+          "wikipedia:Bumi_4070",
+          "wikipedia:Hidrologi_0",
+          "wikipedia:Bumi_0",
+          "wikipedia:Laut_740",
+          "wikipedia:Hujan_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Air menutupi hampir 71% permukaan Bumi. Air merupakan satu-satunya zat yang secara alami terdapat di permukaan Bumi dalam ketiga wujudnya tersebut. Air dalam objek-objek tersebut berpindah mengikuti suatu siklus air, yaitu: melalui penguapan, hujan, dan aliran air di atas permukaan tanah (runoff, meliputi mata air, sungai, muara) menuju laut. Air merupakan zat pelarut yang penting untuk makhluk hidup dan adalah bagian penting dalam proses metabolisme. Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2023): 99.4",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Air_0",
+          "wikipedia:Air_1850",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.4"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2023",
+          "value": "99.4"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Anjing, Apa nama ilmiah anjing domestik dan dari hewan apa anjing didomestikasi? Lalu berikan Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah anjing domestik adalah Canis lupus familiaris.",
+          "Anjing didomestikasi dari serigala sekitar 15.000 tahun yang lalu.",
+          "Nilai Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2023 adalah 26.419."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Anjing_0",
+          "wikipedia:Anjing_2590",
+          "wikipedia:Kucing_370",
+          "wikipedia:Anjing_370",
+          "wikipedia:Daging_370",
+          "wikipedia:Genus_370",
+          "wikipedia:Mamalia_9620",
+          "wikipedia:Babi_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Anjing domestik atau anjing (Canis lupus familiaris) adalah hewan mamalia yang telah mengalami domestikasi dari serigala sejak 15.000 tahun yang lalu, bahkan kemungkinan sudah sejak 100.000 tahun yang lalu berdasarkan bukti genetik berupa penemuan fosil dan tes DNA. Anjing kesayangan bahkan sering diberi nama keluarga yang sama seperti nama pemiliknya. Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2023): 26.419",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Anjing_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "26.419"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate (births per 1,000 women ages 15-19), Indonesia 2023",
+          "value": "26.419"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Apel, Apa nama ilmiah pohon apel dan di wilayah mana apel pertama kali ditanam? Lalu berikan Agriculture, forestry, and fishing, value added (% of GDP) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah pohon apel adalah Malus domestica.",
+          "Apel pertama kali ditanam di Asia Tengah.",
+          "Nilai Agriculture, forestry, and fishing, value added (% of GDP) Indonesia tahun 2023 adalah 12.5294431866213."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Apel_0",
+          "wikipedia:Situraja,_Sumedang_2220",
+          "wikipedia:Apel_740",
+          "wikipedia:Apel_1480",
+          "wikipedia:Apel_1110",
+          "wikipedia:Apel_2220",
+          "wikipedia:Apel_2960",
+          "wikipedia:Zaitun_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Nama ilmiah pohon apel dalam bahasa Latin ialah Malus domestica. Apel merupakan jenis buah-buahan, atau buah yang dihasilkan dari pohon apel. Orang mulai pertama kali menanam apel di Asia Tengah. Misalnya, sejak 1930-an, Excelsior Experiment Station di Universitas Minnesota telah memperkenalkan kultivar apel kuat penting yang ditanam secara luas di seluruh negeri Minnesota dan Wisconsin, baik secara komersial maupun pribadi. Hasil SQL terverifikasi (indikator Agriculture, forestry, and fishing, value added (% of GDP); negara Indonesia; tahun 2023): 12.5294431866213",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Apel_0",
+          "wikipedia:Apel_1480",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Agriculture, forestry, and fishing, value added (% of GDP)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "12.5294431866213"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Agriculture, forestry, and fishing, value added (% of GDP), Indonesia 2023",
+          "value": "12.5294431866213"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Darah, Apa yang diangkut darah ke jaringan tubuh dan terhadap apa darah memberikan pertahanan? Lalu berikan Air transport, passengers carried Indonesia tahun 2023.",
+        "required_claims": [
+          "Darah mengirimkan zat-zat dan oksigen yang dibutuhkan jaringan tubuh.",
+          "Darah berfungsi sebagai pertahanan tubuh terhadap virus atau bakteri.",
+          "Nilai Air transport, passengers carried Indonesia tahun 2023 adalah 97045784.754."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Darah_0",
+          "wikipedia:Pembuluh_darah_0",
+          "wikipedia:Darah_370",
+          "wikipedia:Darah_740",
+          "wikipedia:Antraks_370",
+          "wikipedia:Karbon_dioksida_2220",
+          "wikipedia:Darah_1110",
+          "wikipedia:Vitamin_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Darah adalah cairan yang terdapat pada semua mahkluk hidup yang berfungsi mengirimkan zat-zat dan oksigen yang dibutuhkan oleh jaringan tubuh, mengangkut bahan-bahan kimia hasil metabolisme, dan juga sebagai pertahanan tubuh terhadap virus atau bakteri. Darah juga menyuplai jaringan tubuh dengan nutrisi, mengangkut zat-zat sisa metabolisme, dan mengandung berbagai bahan penyusun sistem imun yang bertujuan mempertahankan tubuh dari berbagai penyakit. Hasil SQL terverifikasi (indikator Air transport, passengers carried; negara Indonesia; tahun 2023): 97045784.754",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Darah_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Air transport, passengers carried' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "97045784.754"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Air transport, passengers carried, Indonesia 2023",
+          "value": "97045784.754"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Durian, Dari wilayah mana durian berasal dan apa nama genus serta spesies durian yang umum dimaksud? Lalu berikan Cereal yield (kg per hectare) Indonesia tahun 2023.",
+        "required_claims": [
+          "Durian berasal dari wilayah Asia Tenggara.",
+          "Durian yang umumnya dimaksud adalah Durio zibethinus dari genus Durio.",
+          "Nilai Cereal yield (kg per hectare) Indonesia tahun 2023 adalah 5828.8."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Durian_0",
+          "wikipedia:Buah_1110",
+          "wikipedia:Durian_740",
+          "wikipedia:Durian_2590",
+          "wikipedia:Durian_1850",
+          "wikipedia:Mamalia_740",
+          "wikipedia:Definisi_1850",
+          "wikipedia:Jahe_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Durian adalah nama tumbuhan tropis yang berasal dari wilayah Asia Tenggara, sekaligus nama buahnya yang bisa dimakan. Di Filipina, pusat penghasil durian adalah di daerah Davao di Pulau Mindanao. Tumbuhan dengan nama durian bukanlah spesies tunggal tetapi sekelompok tumbuhan dari genus Durio. Durian di Jawa dikenal sebagai duren (bahasa Jawa, bahasa Betawi) dan kadu (bahasa Sunda). Hasil SQL terverifikasi (indikator Cereal yield (kg per hectare); negara Indonesia; tahun 2023): 5828.8",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Durian_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Cereal yield (kg per hectare)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "5828.8"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Cereal yield (kg per hectare), Indonesia 2023",
+          "value": "5828.8"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Harimau, Apa nama ilmiah harimau dan apa statusnya di antara kucing yang masih hidup? Lalu berikan Consumer price index (2010 = 100) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah harimau adalah Panthera tigris.",
+          "Harimau adalah spesies kucing terbesar yang masih hidup.",
+          "Nilai Consumer price index (2010 = 100) Indonesia tahun 2023 adalah 169.05352024275."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Harimau_0",
+          "wikipedia:Harimau_370",
+          "wikipedia:Kucing_0",
+          "wikipedia:Ajak_0",
+          "wikipedia:Mamalia_9990",
+          "wikipedia:Felidae_370",
+          "wikipedia:Felidae_0",
+          "wikipedia:Kucing_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Harimau pertama kali dideskripsikan secara ilmiah pada tahun 1758 dan pernah tersebar luas dari Kawasan Anatolia Timur di barat hingga lembah Sungai Amur di timur. Harimau merupakan salah satu megafauna karismatik dunia yang paling dikenal dan populer. Harimau (Panthera tigris) adalah spesies kucing terbesar yang masih hidup dari genus Panthera. Di antara subspesies yang masih hidup, harimau sumatra adalah yang paling kecil dan harimau siberia yang paling besar. Hasil SQL terverifikasi (indikator Consumer price index (2010 = 100); negara Indonesia; tahun 2023): 169.05352024275",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Harimau_0",
+          "wikipedia:Harimau_370",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Consumer price index (2010 = 100)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "169.05352024275"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Consumer price index (2010 = 100), Indonesia 2023",
+          "value": "169.05352024275"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-007",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kambing, Apa nama ilmiah kambing ternak dan termasuk famili serta subfamili apa kambing? Lalu berikan Domestic credit to private sector (% of GDP) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah kambing ternak adalah Capra aegagrus hircus.",
+          "Kambing termasuk famili Bovidae dan subfamili Caprinae.",
+          "Nilai Domestic credit to private sector (% of GDP) Indonesia tahun 2023 adalah 36.0129512588691."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kambing_0",
+          "wikipedia:Kambing_370",
+          "wikipedia:Kambing_2960",
+          "wikipedia:Sapi_0",
+          "wikipedia:Kambing_4070",
+          "wikipedia:Daging_740",
+          "wikipedia:Kambing_2590",
+          "wikipedia:Kambing_2220"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kambing dinamakan chèvre di Prancis yakni nama kambing dalam bahasa Prancis. Kambing dalam mitologi dan budaya rakyat Menurut mitologi Nordik, Thor si dewa petir mempunyai kereta yang ditarik oleh dua ekor kambing bernama Tanngrisnir dan Tanngnjóstr. Kambing merupakan anggota dari keluarga Bovidae dan bersaudara dengan biri-biri karena keduanya tergolong dalam sub famili Caprinae. Kambing ternak (Capra aegagrus hircus) merupakan salah satu subspesies yang dipelihara atau dijinakkan dari kambing liar Asia Barat Daya dan Eropa Timur. Hasil SQL terverifikasi (indikator Domestic credit to private sector (% of GDP); negara Indonesia; tahun 2023): 36.0129512588691",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kambing_2960",
+          "wikipedia:Kambing_4070",
+          "wikipedia:Kambing_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic credit to private sector (% of GDP)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "36.0129512588691"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic credit to private sector (% of GDP), Indonesia 2023",
+          "value": "36.0129512588691"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-008",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Banjarmasin, Berapa luas Kota Banjarmasin dan berapa jumlah penduduknya pada 2021? Lalu berikan Domestic general government health expenditure per capita (current US$) Indonesia tahun 2023.",
+        "required_claims": [
+          "Luas Kota Banjarmasin adalah 98,46 km².",
+          "Jumlah penduduk Kota Banjarmasin pada 2021 adalah 672.343 jiwa.",
+          "Nilai Domestic general government health expenditure per capita (current US$) Indonesia tahun 2023 adalah 70.64936824."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Banjarmasin_0",
+          "wikipedia:Kota_Banjarbaru_0",
+          "wikipedia:Kota_Banjarmasin_1850",
+          "wikipedia:Kabupaten_Musi_Banyuasin_0",
+          "wikipedia:Kabupaten_Tanah_Datar_0",
+          "wikipedia:Kabupaten_Sintang_0",
+          "wikipedia:Kabupaten_Labuhanbatu_0",
+          "wikipedia:Kabupaten_Sumba_Barat_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Luas optimal Ruang Terbuka Hijau (RTH) sebuah kota adalah 30% dari luas kota, sedangkan kota Banjarmasin hanya memiliki 10 sampai 12% RTH saja. Kota Banjarmasin yang dijuluki Kota Seribu Sungai ini memiliki wilayah seluas 98,46 km² yang wilayahnya merupakan delta atau kepulauan yang terdiri dari sekitar 25 buah pulau kecil (delta) yang dipisahkan oleh sungai-sungai di antaranya Pulau Tatas, Pulau Kelayan, Pulau Rantauan Keliling, Pulau Insan, Pulau Kembang, Pulau Bromo dan lain-lain. Berdasarkan data Kementerian Dalam Negeri tahun 2021, Kota Banjarmasin memiliki penduduk sebanyak 672.343 jiwa dengan kepadatan 6.829 jiwa/km². Demografi Kota Banjarmasin terdiri atas 5 kecamatan, yaitu: Banjarmasin Barat: 13,13 km² Banjarmasin Selatan: 38,27 km² Banjarmasin Tengah: 6,66 km² Banjarmasin Timur: 23,86 km² Banjarmasin Utara: 16,54 km² Jumlah penduduk di wilayah ini dapat diperincikan sebagai berikut: Tabel Jumlah Penduduk Banjarmasin tahun 2015 Perkembangan populasi penduduk Banjarmasin. Hasil SQL terverifikasi (indikator Domestic general government health expenditure per capita (current US$); negara Indonesia; tahun 2023): 70.64936824",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Banjarmasin_1850",
+          "wikipedia:Kota_Banjarmasin_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic general government health expenditure per capita (current US$)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "70.64936824"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic general government health expenditure per capita (current US$), Indonesia 2023",
+          "value": "70.64936824"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-009",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Cirebon, Di provinsi mana Kota Cirebon berada dan berapa jumlah penduduknya pada 2021? Lalu berikan Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2023.",
+        "required_claims": [
+          "Kota Cirebon berada di Provinsi Jawa Barat.",
+          "Jumlah penduduk Kota Cirebon pada 2021 adalah 346.438 jiwa.",
+          "Nilai Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2023 adalah 28.7792280576249."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Cirebon_0",
+          "wikipedia:Kota_Cirebon_1480",
+          "wikipedia:Sumber,_Cirebon_0",
+          "wikipedia:Cibinong,_Bogor_0",
+          "wikipedia:Kabupaten_Indramayu_370",
+          "wikipedia:Karangsembung,_Cirebon_0",
+          "wikipedia:Kabupaten_Bogor_1850",
+          "wikipedia:Lemahabang,_Cirebon_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kota Cirebon (Carakan : ꦕꦶꦉꦧꦺꦴꦤ꧀), (Aksara Sunda : ᮊᮧᮒ ᮎᮤᮛᮨᮘᮧᮔ᮪) adalah salah satu kota yang berada di provinsi Jawa Barat, Indonesia. Perhubungan Kota Cirebon terletak di wilayah strategis yang merupakan titik bertemunya jalur menghubungkan dua kota utama di Pulau Jawa, yakni Jakarta serta Surabaya melalui lintas tengah dan utara Jawa. Pada tahun 2021, jumlah penduduk kota Cirebon sebanyak 346.438 jiwa, dengan kepadatan 9.194 jiwa/km2. Menurut BPS Kota Cirebon, secara riil daya beli penduduk kota ini pada tahun 2012 tumbuh 5,2% dibandingkan tahun 2011. Hasil SQL terverifikasi (indikator Employment in agriculture (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2023): 28.7792280576249",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Cirebon_0",
+          "wikipedia:Kota_Cirebon_1480",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in agriculture (% of total employment) (modeled ILO estimate)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "28.7792280576249"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in agriculture (% of total employment) (modeled ILO estimate), Indonesia 2023",
+          "value": "28.7792280576249"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-010",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Depok, Di provinsi mana Kota Depok berada dan berapa jumlah penduduknya pada pertengahan 2023? Lalu berikan Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2023.",
+        "required_claims": [
+          "Kota Depok berada di Provinsi Jawa Barat.",
+          "Jumlah penduduk Kota Depok pada pertengahan 2023 adalah 1.927.867 jiwa.",
+          "Nilai Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2023 adalah 21.951549784263."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Depok_0",
+          "wikipedia:Kota_Depok_1480",
+          "wikipedia:Kepulauan_Riau_0",
+          "wikipedia:Depok,_Sleman_0",
+          "wikipedia:Kota_Depok_740",
+          "wikipedia:Cibinong,_Bogor_0",
+          "wikipedia:Kabupaten_Bengkalis_0",
+          "wikipedia:Kabupaten_Fakfak_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kota Depok adalah sebuah kota yang terletak di Provinsi Jawa Barat, Indonesia. Kota Depok dibentuk dari wilayah Kota Administratif Depok dengan penambahan wilayah dari Kecamatan Limo, Kecamatan Cimanggis, dan Kecamatan Sawangan, serta sebagian desa dari Kecamatan Bojonggede yang digabungkan dengan Kecamatan Pancoran Mas. Jumlah penduduk kota Depok berdasarkan data Kementerian Dalam Negeri Republik Indonesia pada pertengahan tahun 2023 sebanyak 1.927.867 jiwa. Berdasarkan data Sensus Penduduk Indonesia 2000, sebagian besar penduduk Kota Depok adalah orang Betawi, Jawa, dan Sunda. Hasil SQL terverifikasi (indikator Employment in industry (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2023): 21.951549784263",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Depok_0",
+          "wikipedia:Kota_Depok_740",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in industry (% of total employment) (modeled ILO estimate)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "21.951549784263"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in industry (% of total employment) (modeled ILO estimate), Indonesia 2023",
+          "value": "21.951549784263"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Mataram, Provinsi apa yang beribu kota di Mataram dan berapa jumlah penduduk Kota Mataram pada 2022? Lalu berikan Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2023.",
+        "required_claims": [
+          "Mataram adalah ibu kota Provinsi Nusa Tenggara Barat.",
+          "Jumlah penduduk Kota Mataram pada 2022 adalah 449.259 jiwa.",
+          "Nilai Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2023 adalah 49.2692149419358."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Mataram_0",
+          "wikipedia:Jawa_Timur_0",
+          "wikipedia:Kota_Batam_740",
+          "wikipedia:Kota_Mataram_370",
+          "wikipedia:Kota_Samarinda_0",
+          "wikipedia:Ngawi,_Ngawi_1110",
+          "wikipedia:Kabupaten_Cianjur_740",
+          "wikipedia:Sumatera_Utara_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Mataram merupakan ibu kota provinsi Nusa Tenggara Barat, Indonesia. Jumlah penduduk kota Mataram tahun 2022 sebanyak 449.259 jiwa, dengan kepadatan penduduk sebanyak 7.203 jiwa/km2. Hasil SQL terverifikasi (indikator Employment in services (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2023): 49.2692149419358",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Mataram_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in services (% of total employment) (modeled ILO estimate)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "49.2692149419358"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in services (% of total employment) (modeled ILO estimate), Indonesia 2023",
+          "value": "49.2692149419358"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-012",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Palembang, Provinsi apa yang beribu kota di Palembang dan berapa luas wilayah kotanya? Lalu berikan Energy use (kg of oil equivalent per capita) Indonesia tahun 2023.",
+        "required_claims": [
+          "Palembang adalah ibu kota Provinsi Sumatera Selatan.",
+          "Luas Kota Palembang adalah 400,61 km².",
+          "Nilai Energy use (kg of oil equivalent per capita) Indonesia tahun 2023 adalah 982.414925134717."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Palembang_0",
+          "wikipedia:Kota_Palembang_740",
+          "wikipedia:Kabupaten_Banyuasin_0",
+          "wikipedia:Kabupaten_Musi_Rawas_0",
+          "wikipedia:Sumatera_Selatan_740",
+          "wikipedia:Kota_Lubuklinggau_0",
+          "wikipedia:Kota_Pagar_Alam_0",
+          "wikipedia:Kota_Palembang_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Palembang (Jawi: ڤاليمبڠ) adalah ibu kota provinsi Sumatera Selatan, Indonesia. Wali kota Palembang bertanggungjawab kepada gubernur provinsi Sumatera Selatan. Kota dengan luas wilayah 400,61 km² ini dihuni oleh lebih dari 1,7 juta penduduk pada tahun Juni 2022. Kota Palembang memiliki beberapa wilayah yang menjadi ciri khas dari suatu komunitas seperti Kampung Kapitan yang merupakan wilayah Komunitas Tionghoa serta Kampung Al Munawwar, Kampung Assegaf, Kampung Al Habsyi, Kuto Batu, 19 Ilir Kampung Jamalullail dan Kampung Alawiyyin Sungai Bayas 10 Ilir yang merupakan wilayah Komunitas Arab. Hasil SQL terverifikasi (indikator Energy use (kg of oil equivalent per capita); negara Indonesia; tahun 2023): 982.414925134717",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Palembang_0",
+          "wikipedia:Kota_Palembang_1110",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Energy use (kg of oil equivalent per capita)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "982.414925134717"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Energy use (kg of oil equivalent per capita), Indonesia 2023",
+          "value": "982.414925134717"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-013",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Pekanbaru, Apa kedudukan Pekanbaru di Provinsi Riau dan pada tanggal berapa hari jadi kota ini ditetapkan? Lalu berikan Exports of goods and services (current US$) Indonesia tahun 2023.",
+        "required_claims": [
+          "Pekanbaru adalah ibu kota dan kota terbesar di Provinsi Riau.",
+          "Hari jadi Kota Pekanbaru ditetapkan pada 23 Juni 1784.",
+          "Nilai Exports of goods and services (current US$) Indonesia tahun 2023 adalah 299031805850.549."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Pekanbaru_0",
+          "wikipedia:Kota_Pekanbaru_370",
+          "wikipedia:Riau_1480",
+          "wikipedia:Riau_1850",
+          "wikipedia:Kota_Pekanbaru_1480",
+          "wikipedia:Kota_Pekanbaru_740",
+          "wikipedia:Riau_2220",
+          "wikipedia:Kota_Tanjungpinang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pekanbaru (Jawi: ڤكنبارو) adalah ibu kota dan kota terbesar di provinsi Riau, Indonesia. Pekanbaru menjadi sebuah \"kota kecil\" pada tahun 1948 dan kotapraja pada tahun 1956, sebelum ditetapkan menjadi ibu kota provinsi Riau sebagai pengganti dari Tanjung Pinang pada tahun 1959. Pada abad ke-18, wilayah yang kini menjadi Pekanbaru berada pada lingkar pengaruh Kesultanan Siak, dan Sultan Abdul Jalil Alamuddin Syah (Marhum Pekan) secara luas dianggap sebagai pendiri kota Pekanbaru modern; hari jadi kota ini ditetapkan pada tanggal 23 Juni 1784. Pada tanggal 23 Juni 1784, berdasarkan musyawarah \"Dewan Menteri\" dari Kesultanan Siak, yang terdiri dari datuk empat suku (Pesisir, Limapuluh, Tanah Datar, dan Kampar), kawasan ini dinamai dengan Pekanbaru, dan dikemudian hari diperingati sebagai hari jadi kota ini. Hasil SQL terverifikasi (indikator Exports of goods and services (current US$); negara Indonesia; tahun 2023): 299031805850.549",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Pekanbaru_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "299031805850.549"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services (current US$), Indonesia 2023",
+          "value": "299031805850.549"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-014",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Samarinda, Apa kedudukan Samarinda di Kalimantan Timur dan berapa luas wilayahnya? Lalu berikan Fertility rate, total (births per woman) Indonesia tahun 2023.",
+        "required_claims": [
+          "Samarinda adalah ibu kota Provinsi Kalimantan Timur.",
+          "Luas wilayah Kota Samarinda adalah 783 km².",
+          "Nilai Fertility rate, total (births per woman) Indonesia tahun 2023 adalah 2.127."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Samarinda_0",
+          "wikipedia:Kota_Samarinda_370",
+          "wikipedia:Kalimantan_Timur_0",
+          "wikipedia:Kalimantan_Timur_1110",
+          "wikipedia:Kalimantan_Timur_740",
+          "wikipedia:Kalimantan_1480",
+          "wikipedia:Kabupaten_Kutai_Kartanegara_0",
+          "wikipedia:Kabupaten_Kutai_Timur_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Samarinda merupakan ibu kota dari provinsi Kalimantan Timur, Indonesia serta kota dengan penduduk terbesar di seluruh Pulau Kalimantan dengan jumlah penduduk sebanyak 835 ribu jiwa (2023). Kota Samarinda dibelah oleh Sungai Mahakam dan menjadi gerbang menuju pedalaman Kalimantan Timur melalui jalur sungai, darat maupun udara. Dengan luas wilayah yang hanya sebesar 0,56 persen dari luas Provinsi Kalimantan Timur, Kota Samarinda merupakan wilayah terkecil ketiga setelah Kota Bontang dan Kota Balikpapan. Hasil SQL terverifikasi (indikator Fertility rate, total (births per woman); negara Indonesia; tahun 2023): 2.127",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Samarinda_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Fertility rate, total (births per woman)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "2.127"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Fertility rate, total (births per woman), Indonesia 2023",
+          "value": "2.127"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-015",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Minyak bumi, Dari senyawa apa minyak bumi terutama tersusun dan bagaimana minyak bumi diproses menjadi bahan bakar? Lalu berikan Foreign direct investment, net inflows (% of GDP) Indonesia tahun 2023.",
+        "required_claims": [
+          "Minyak bumi merupakan campuran kompleks hidrokarbon yang sebagian besar terdiri atas alkana.",
+          "Minyak bumi dipisahkan di tempat pengilangan berdasarkan titik didihnya untuk menghasilkan berbagai bahan bakar.",
+          "Nilai Foreign direct investment, net inflows (% of GDP) Indonesia tahun 2023 adalah 1.57116966408747."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Minyak_bumi_0",
+          "wikipedia:Minyak_0",
+          "wikipedia:Minyak_bumi_1110",
+          "wikipedia:Minyak_bumi_1850",
+          "wikipedia:Bahan_bakar_fosil_3700",
+          "wikipedia:Kilang_minyak_0",
+          "wikipedia:Bensin_0",
+          "wikipedia:Bahan_bakar_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Minyak bumi terdiri dari campuran kompleks dari berbagai hidrokarbon, sebagian besar seri alkana, tetapi bervariasi dalam penampilan, komposisi, dan kemurniannya. Penggunaan Struktur kimia dari minyak bumi sangat heterogen, terdiri dari banyak rantai hidrokarbon dengan panjang yang berbeda-beda. Setelah itu, minyak bumi akan diproses di tempat pengilangan minyak dan dipisah-pisahkan hasilnya berdasarkan titik didihnya sehingga menghasilkan berbagai macam bahan bakar, mulai dari bensin dan minyak tanah sampai aspal dan berbagai reagen kimia yang dibutuhkan untuk membuat plastik dan obat-obatan. Proses pembentukan Minyak bumi adalah hasil dari peruraian (dekomposisi) materi tumbuhan dan hewan di suatu daerah yang subsidence (turun) secara perlahan. Hasil SQL terverifikasi (indikator Foreign direct investment, net inflows (% of GDP); negara Indonesia; tahun 2023): 1.57116966408747",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Minyak_bumi_0",
+          "wikipedia:Minyak_bumi_1850",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Foreign direct investment, net inflows (% of GDP)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "1.57116966408747"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Foreign direct investment, net inflows (% of GDP), Indonesia 2023",
+          "value": "1.57116966408747"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-016",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Nanas, Apa nama ilmiah nanas dan dari benua mana tumbuhan ini berasal? Lalu berikan Forest area (% of land area) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah nanas adalah Ananas comosus.",
+          "Nanas berasal dari Amerika Selatan.",
+          "Nilai Forest area (% of land area) Indonesia tahun 2023 adalah 47.7220336902463."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Nanas_0",
+          "wikipedia:Durian_0",
+          "wikipedia:Jambu_semarang_0",
+          "wikipedia:Jahe_370",
+          "wikipedia:Lidah_buaya_0",
+          "wikipedia:Asia_2960",
+          "wikipedia:Jahe_0",
+          "wikipedia:Pisang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Nanas (Ananas comosus) adalah tumbuhan tropis dengan buah yang dapat dimakan dan tumbuhan yang paling penting secara ekonomi dalam famili Bromeliaceae. Nanas adalah tumbuhan asli Amerika Selatan, dan telah dibudidayakan disana selama berabad-abad. Hasil SQL terverifikasi (indikator Forest area (% of land area); negara Indonesia; tahun 2023): 47.7220336902463",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Nanas_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Forest area (% of land area)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "47.7220336902463"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Forest area (% of land area), Indonesia 2023",
+          "value": "47.7220336902463"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-017",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Nangka, Apa nama ilmiah nangka dan berapa tinggi pohon nangka umumnya? Lalu berikan GDP deflator (base year varies by country) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah nangka adalah Artocarpus heterophyllus.",
+          "Pohon nangka umumnya dapat tumbuh hingga sekitar 20 meter.",
+          "Nilai GDP deflator (base year varies by country) Indonesia tahun 2023 adalah 169.836140327037."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Nangka_0",
+          "wikipedia:Jamblang_0",
+          "wikipedia:Nangka_370",
+          "wikipedia:Nangka_740",
+          "wikipedia:Sukun_(pohon)_0",
+          "wikipedia:Jagung_370",
+          "wikipedia:Pohon_370",
+          "wikipedia:Bakau_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pohon nangka termasuk ke dalam suku Moraceae; nama ilmiahnya adalah Artocarpus heterophyllus. Nangka adalah nama sejenis pohon, sekaligus buahnya. Hasil SQL terverifikasi (indikator GDP deflator (base year varies by country); negara Indonesia; tahun 2023): 169.836140327037",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Nangka_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP deflator (base year varies by country)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "169.836140327037"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP deflator (base year varies by country), Indonesia 2023",
+          "value": "169.836140327037"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-018",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Pepaya, Apa nama ilmiah pepaya dan dari wilayah mana tumbuhan ini diperkirakan berasal? Lalu berikan GDP growth (annual %) Indonesia tahun 2023.",
+        "required_claims": [
+          "Nama ilmiah pepaya adalah Carica papaya.",
+          "Pepaya diperkirakan berasal dari Meksiko bagian selatan dan Amerika Selatan bagian utara.",
+          "Nilai GDP growth (annual %) Indonesia tahun 2023 adalah 5.04883117855516."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pepaya_0",
+          "wikipedia:Durian_0",
+          "wikipedia:Pepaya_370",
+          "wikipedia:Peria_0",
+          "wikipedia:Botani_1480",
+          "wikipedia:Pepaya_740",
+          "wikipedia:Jahe_370",
+          "wikipedia:Pisang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pepaya kini telah menyebar luas dan banyak ditanam di seluruh daerah tropis untuk diambil buahnya. Pepaya dimanfaatkan pula daunnya sebagai sayuran dan pelunak daging. }} Pepaya atau betik (Carica papaya L.) adalah tumbuhan yang diperkirakan berasal dari Meksiko bagian selatan dan bagian utara dari Amerika Selatan. Hasil SQL terverifikasi (indikator GDP growth (annual %); negara Indonesia; tahun 2023): 5.04883117855516",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pepaya_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP growth (annual %)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "5.04883117855516"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP growth (annual %), Indonesia 2023",
+          "value": "5.04883117855516"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-019",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Rambutan, Termasuk famili apa rambutan dan dari kawasan mana tanaman ini berasal? Lalu berikan GDP per capita (current US$) Indonesia tahun 2023.",
+        "required_claims": [
+          "Rambutan termasuk famili Sapindaceae.",
+          "Rambutan berasal dari kepulauan di Asia Tenggara.",
+          "Nilai GDP per capita (current US$) Indonesia tahun 2023 adalah 4876.2992959843."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Rambutan_0",
+          "wikipedia:Jahe_370",
+          "wikipedia:Suplir_0",
+          "wikipedia:Kantong_semar_0",
+          "wikipedia:Pisang_0",
+          "wikipedia:Kantong_semar_740",
+          "wikipedia:Dataran_tinggi_Dieng_0",
+          "wikipedia:Kabupaten_Lebong_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Rambutan merupakan tanaman tropis yang termasuk ke dalam suku lerak-lerakan atau Sapindaceae, berasal dari daerah kepulauan di Asia Tenggara. Rambutan banyak terdapat di daerah tropis seperti Afrika, Kamboja, Karibia, Amerika Tengah, India, Indonesia, Malaysia, Filipina, Thailand, dan Sri Lanka. Hasil SQL terverifikasi (indikator GDP per capita (current US$); negara Indonesia; tahun 2023): 4876.2992959843",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Rambutan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP per capita (current US$)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "4876.2992959843"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP per capita (current US$), Indonesia 2023",
+          "value": "4876.2992959843"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v6-hybrid-020",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Sapi, Sapi termasuk famili dan subfamili apa, dan untuk pangan apa sapi terutama dipelihara? Lalu berikan GDP per capita growth (annual %) Indonesia tahun 2023.",
+        "required_claims": [
+          "Sapi termasuk famili Bovidae dan subfamili Bovinae.",
+          "Sapi terutama dipelihara untuk dimanfaatkan susu dan dagingnya sebagai pangan.",
+          "Nilai GDP per capita growth (annual %) Indonesia tahun 2023 adalah 4.16733948268603."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sapi_0",
+          "wikipedia:Kambing_2220",
+          "wikipedia:Susu_0",
+          "wikipedia:Sapi_740",
+          "wikipedia:Daging_740",
+          "wikipedia:Kambing_2590",
+          "wikipedia:Gembala_0",
+          "wikipedia:Ayam_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sapi atau lembu adalah hewan ternak anggota famili Bovidae dan subfamili Bovinae. Namun, terdapat beberapa spesies sapi liar lain yang keturunannya didomestikasi, termasuk sapi bali yang juga diternakkan di Indonesia. Sapi dipelihara terutama untuk dimanfaatkan susu dan dagingnya sebagai pangan manusia. Sebagian istilah tersebut, terutama yang berkaitan dengan industri peternakan sapi, berasal dari bahasa Inggris. Hasil SQL terverifikasi (indikator GDP per capita growth (annual %); negara Indonesia; tahun 2023): 4.16733948268603",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sapi_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP per capita growth (annual %)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "4.16733948268603"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP per capita growth (annual %), Indonesia 2023",
+          "value": "4.16733948268603"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

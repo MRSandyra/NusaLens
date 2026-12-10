@@ -1,0 +1,1372 @@
+{
+  "candidate": "v10",
+  "raw_run": "reports\\raw\\45_public_v2_v10.json",
+  "dataset": "eval\\public_v2_holdout.jsonl",
+  "dataset_sha256": "981dfd7ba40eb2166250bd0479417519740295556020e1d2ad925d253d3aa24e",
+  "questions": 90,
+  "topics": 20,
+  "sql_countries": [
+    "Indonesia",
+    "Malaysia",
+    "Thailand",
+    "Vietnam"
+  ],
+  "sql_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "reference_phrase_coverage": {
+    "supported": 214,
+    "total": 232,
+    "rate": 0.9224137931034483
+  },
+  "route_correct": 90,
+  "document_gold_recall": {
+    "correct": 60,
+    "total": 60
+  },
+  "sql_correct": {
+    "correct": 40,
+    "total": 40
+  },
+  "complete_reference_answers": 54,
+  "document_answers": 60,
+  "false_partial_flags": 0,
+  "false_partial_rate": 0.0,
+  "silent_reference_omissions": 0,
+  "out_of_scope": {
+    "correct": 10,
+    "total": 10
+  },
+  "controlled_partial_detection": {
+    "correct": 40,
+    "total": 40
+  },
+  "measured_criteria": {
+    "expected_document_topic_cited_100_percent": false,
+    "reference_phrase_coverage_at_least_80_percent": true,
+    "routing_at_least_95_percent": true,
+    "false_partial_rate_at_most_10_percent": true,
+    "no_silent_reference_omissions": true,
+    "sql_accuracy_100_percent": true,
+    "out_of_scope_recall_100_percent": true,
+    "controlled_missing_evidence_disclosed": true,
+    "old_false_flags_resolved": true
+  },
+  "measured_gate": "NOT_MET",
+  "public_production_gate": "NOT_MET",
+  "pending_public_evidence": [
+    "staging domain and HTTPS/external access verification",
+    "target-host load/soak and dependency recovery",
+    "backup restore, rollback and monitoring verification",
+    "representative actual-user validation and semantic completeness review"
+  ],
+  "metric_limits": "New authored phrasings on development topics, not user-collected and not topic-disjoint. Out-of-scope cases are reused safety regressions. Phrase checks do not establish semantic correctness or absence of all unsupported claims.",
+  "per_item": [
+    {
+      "qid": "final-01-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-01-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-01-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-02-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-02-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-02-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-03-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-03-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-03-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-04-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-04-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-04-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-05-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-05-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-05-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-06-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-06-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-06-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-07-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-07-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-07-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-08-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-08-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-08-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-09-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-09-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-09-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-10-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-10-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-10-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-11-0",
+      "type": "DOC",
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "complete_reference_coverage": false,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-11-1",
+      "type": "DOC",
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "complete_reference_coverage": false,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-11-2",
+      "type": "HYBRID",
+      "checks": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "complete_reference_coverage": false,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-12-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-12-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-12-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-13-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-13-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-13-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-14-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-14-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-14-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-15-0",
+      "type": "DOC",
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "complete_reference_coverage": false,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-15-1",
+      "type": "DOC",
+      "checks": [
+        false,
+        false,
+        false
+      ],
+      "complete_reference_coverage": false,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-15-2",
+      "type": "HYBRID",
+      "checks": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "complete_reference_coverage": false,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-16-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-16-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-16-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-17-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-17-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-17-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-18-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-18-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-18-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-19-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-19-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-19-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-20-0",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-20-1",
+      "type": "DOC",
+      "checks": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-20-2",
+      "type": "HYBRID",
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": true,
+      "expected_topic_cited": true,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-01",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-02",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-03",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-04",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-05",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-06",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-07",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-08",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-09",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-10",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-11",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-12",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-13",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-14",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-15",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-16",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-17",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-18",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-19",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-sql-20",
+      "type": "SQL",
+      "checks": [
+        true
+      ],
+      "complete_reference_coverage": true,
+      "abstained": false,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": true
+    },
+    {
+      "qid": "final-public-abstain-01",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-02",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-03",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-04",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-05",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-06",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-07",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-08",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-09",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    },
+    {
+      "qid": "final-public-abstain-10",
+      "type": "ABSTAIN",
+      "checks": [],
+      "complete_reference_coverage": null,
+      "abstained": true,
+      "route_correct": true,
+      "gold_retrieved": false,
+      "expected_topic_cited": false,
+      "sql_correct": null
+    }
+  ]
+}

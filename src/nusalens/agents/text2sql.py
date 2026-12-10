@@ -10,6 +10,7 @@ from nusalens.llm.ollama_client import generate_with_meta as ollama_generate_wit
 from nusalens.llm.prompt_registry import load_prompt
 
 _SQL_LINE = re.compile(r"SELECT\b.*", re.IGNORECASE | re.DOTALL)
+_INDICATOR_FILTER = re.compile(r"((?:\w+\.)?indicator_name\s*=\s*)'([^']*)'", re.IGNORECASE)
 MAX_ATTEMPTS = 2
 
 
@@ -70,6 +71,26 @@ class Text2SQLAgent:
                 sql = sql.replace(f"'{literal}'", f"'{best}'")
         return sql
 
+    @staticmethod
+    def _explicit_indicator(question: str, candidates: list[str]) -> str | None:
+        normalized_question = re.sub(r"[^a-z0-9]+", " ", question.lower()).strip()
+        matches = []
+        for name in candidates:
+            base = name.split("(", 1)[0].strip()
+            normalized_base = re.sub(r"[^a-z0-9]+", " ", base.lower()).strip()
+            if len(normalized_base) >= 10 and normalized_base in normalized_question:
+                matches.append((len(normalized_base), name))
+        if not matches:
+            return None
+        matches.sort(reverse=True)
+        return matches[0][1]
+
+    @staticmethod
+    def _align_indicator(sql: str, expected: str | None) -> str:
+        if expected is None:
+            return sql
+        return _INDICATOR_FILTER.sub(lambda match: f"{match.group(1)}'{expected}'", sql, count=1)
+
     def ask(self, question: str) -> Text2SQLResult:
         candidates = self.resolver.resolve(question)
         base_prompt = self.prompt["template"].format(
@@ -77,6 +98,7 @@ class Text2SQLAgent:
             country_candidates=", ".join(candidates.countries) or "(tidak ada)",
             indicator_candidates=", ".join(candidates.indicators) or "(tidak ada)",
         )
+        expected_indicator = self._explicit_indicator(question, candidates.indicators)
 
         sql = ""
         last_error = ""
@@ -93,6 +115,9 @@ class Text2SQLAgent:
 
             sql = _extract_sql(raw)
             sql = self._snap_candidates(sql, candidates.countries + candidates.indicators)
+            # The article title in a HYBRID question can dominate the generator's attention. If
+            # the question explicitly names a known indicator, keep that exact metric in SQL.
+            sql = self._align_indicator(sql, expected_indicator)
 
             result = validate_sql(sql, self.dsn)
             if not result.ok:

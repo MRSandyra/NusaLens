@@ -1,6 +1,7 @@
 from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
+from pydantic import SecretStr
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
@@ -44,6 +45,10 @@ class Settings(BaseSettings):
     abstain_rerank_threshold: float = 0.01
 
     log_level: str = "INFO"
+    api_public_mode: bool = False
+    api_key: SecretStr = SecretStr('')
+    api_max_concurrent: int = 1
+    api_max_body_bytes: int = 16384
 
     # Applied via the DSN itself (a libpq connection parameter) rather than passed to every one
     # of the ~25 call sites that do `psycopg.connect(settings.db_dsn)`: without it, an unreachable

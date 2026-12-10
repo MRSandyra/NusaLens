@@ -3,6 +3,9 @@
 import collections
 import statistics
 import time
+import hmac
+import threading
+from contextlib import asynccontextmanager
 from decimal import Decimal
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
@@ -20,10 +23,25 @@ if TYPE_CHECKING:
     from nusalens.pipeline import Pipeline
     from nusalens.retrieval.hybrid_search import HybridSearcher
 
-app = FastAPI(title="NusaLens API", version="0.1.0")
+@asynccontextmanager
+async def lifespan(app):
+    if settings.api_public_mode and len(settings.api_key.get_secret_value()) < 32:
+        raise RuntimeError('Public mode requires API_KEY with at least 32 characters')
+    if settings.api_public_mode and (settings.db_password == 'nusalens'
+                                    or settings.db_ro_password == 'readonly_pass'):
+        raise RuntimeError('Public mode requires replacing development database credentials')
+    if settings.api_max_concurrent < 1:
+        raise RuntimeError('API_MAX_CONCURRENT must be positive')
+    yield
+
+
+app = FastAPI(title="NusaLens API", version="0.1.0", lifespan=lifespan,
+              docs_url=None if settings.api_public_mode else '/docs',
+              redoc_url=None if settings.api_public_mode else '/redoc')
 
 _pipeline: Any | None = None
 _searcher: Any | None = None
+_initialization_lock = threading.Lock()
 
 
 def get_pipeline() -> "Pipeline":
@@ -32,7 +50,9 @@ def get_pipeline() -> "Pipeline":
         # Keep model-backed imports out of startup/readiness checks.  This lets the API surface
         # report missing Docker/Ollama/index dependencies without importing ML packages/models.
         from nusalens.pipeline import Pipeline
-        _pipeline = Pipeline()
+        with _initialization_lock:
+            if _pipeline is None:
+                _pipeline = Pipeline()
     return _pipeline
 
 
@@ -123,6 +143,61 @@ class RateLimitMiddleware:
 
 
 app.add_middleware(RateLimitMiddleware)
+
+
+class PublicAccessMiddleware:
+    """Reject unauthenticated, oversized, and excess work before model execution."""
+
+    def __init__(self, app):
+        self.app = app
+        self.slots = threading.BoundedSemaphore(max(1, settings.api_max_concurrent))
+
+    async def __call__(self, scope, receive, send):
+        if scope['type'] != 'http':
+            return await self.app(scope, receive, send)
+        headers = dict(scope.get('headers', []))
+        async def reject(status, detail, retry=False):
+            response = JSONResponse(status_code=status, content={'detail':detail},
+                                    headers={'Retry-After':'5'} if retry else None)
+            await response(scope, receive, send)
+        if settings.api_public_mode:
+            secret = settings.api_key.get_secret_value()
+            if len(secret) < 32:
+                return await reject(503, 'public access is not configured')
+            supplied = headers.get(b'authorization', b'')
+            if not hmac.compare_digest(supplied, b'Bearer ' + secret.encode('utf-8')):
+                return await reject(401, 'authentication required')
+        try:
+            length = int(headers.get(b'content-length', b'0'))
+        except ValueError:
+            return await reject(400, 'invalid content length')
+        if length < 0 or length > settings.api_max_body_bytes:
+            return await reject(413, 'request body too large')
+        # Buffer within the bound, including chunked requests without Content-Length.
+        messages = []
+        size = 0
+        while True:
+            message = await receive()
+            messages.append(message)
+            size += len(message.get('body', b''))
+            if size > settings.api_max_body_bytes:
+                return await reject(413, 'request body too large')
+            if message['type'] == 'http.disconnect' or not message.get('more_body', False):
+                break
+        async def replay():
+            return messages.pop(0) if messages else await receive()
+        guarded = scope.get('path') in {'/ask','/search','/sql'}
+        acquired = self.slots.acquire(blocking=False) if guarded else False
+        if guarded and not acquired:
+            return await reject(503, 'service busy; retry later', retry=True)
+        try:
+            await self.app(scope, replay, send)
+        finally:
+            if acquired:
+                self.slots.release()
+
+
+app.add_middleware(PublicAccessMiddleware)
 
 
 @app.exception_handler(Exception)

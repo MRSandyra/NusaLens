@@ -1,0 +1,28 @@
+{
+  "questions": 90,
+  "topics": 20,
+  "unique_sql_indicators": 40,
+  "sql_countries": [
+    "Indonesia",
+    "Malaysia",
+    "Thailand",
+    "Vietnam"
+  ],
+  "sql_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "dataset_sha256": "981dfd7ba40eb2166250bd0479417519740295556020e1d2ad925d253d3aa24e",
+  "origin": "New authored phrasings on development topics, not user-collected and not topic-disjoint. Out-of-scope cases are reused safety regressions.",
+  "criteria": {
+    "fact_coverage_min": 0.8,
+    "route_accuracy_min": 0.95,
+    "false_partial_rate_max": 0.1,
+    "silent_incomplete_max": 0,
+    "sql_accuracy": 1.0,
+    "abstain_recall": 1.0
+  }
+}

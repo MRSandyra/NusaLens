@@ -5,6 +5,7 @@
 # low-confidence: never fabricates a number or citation.
 import asyncio
 import json
+import re
 import time
 from dataclasses import dataclass, field
 
@@ -12,11 +13,12 @@ from psycopg_pool import ConnectionPool
 
 from nusalens.observability import log as obs_log
 from nusalens.agents.router import RuleRouter, route as route_question
+from nusalens.agents.query_parts import document_question, sql_question, anchor_document_question
 from nusalens.agents.synthesizer import synthesize
 from nusalens.agents.text2sql import Text2SQLAgent
 from nusalens.config import settings
 from nusalens.llm.prompt_registry import active_version
-from nusalens.retrieval.hybrid_search import HybridSearcher
+from nusalens.retrieval.hybrid_search import FusedHit, HybridSearcher
 
 ABSTAIN_MESSAGE = (
     "Informasi ini tidak tersedia di sumber yang terindeks (indikator Bank Dunia dan artikel "
@@ -66,6 +68,26 @@ def _strip_sql_suffix(answer: str) -> str:
     return answer.split("\n\nSQL:")[0]
 
 
+def _sql_evidence_text(sql_result) -> str:
+    if not sql_result.rows:
+        return ""
+    labels = []
+    for column, pattern in (
+        ("indikator", r"\bindicator_name\s*=\s*'([^']+)'"),
+        ("negara", r"\bcountry_name\s*=\s*'([^']+)'"),
+        ("tahun", r"\byear\s*=\s*(\d{4})\b"),
+    ):
+        match = re.search(pattern, sql_result.sql or "", re.IGNORECASE)
+        if match:
+            labels.append(f"{column} {match.group(1)}")
+    value_index = (sql_result.columns.index("value")
+                   if "value" in sql_result.columns else None)
+    if len(sql_result.rows) == 1 and value_index is not None:
+        value = sql_result.rows[0][value_index]
+        return f"Hasil SQL terverifikasi ({'; '.join(labels)}): {value}"
+    return _strip_sql_suffix(sql_result.answer)
+
+
 class Pipeline:
     def __init__(self, dsn: str | None = None, ro_dsn: str | None = None, device: str = "cpu"):
         self.dsn = dsn or settings.db_dsn
@@ -88,7 +110,34 @@ class Pipeline:
         return [Source(title=rows[d][0], url=rows[d][1]) for d in unique_ids if d in rows]
 
     def _retrieve(self, question: str, k: int = 8):
-        return self.searcher.search_rrf_rerank_exp_timed(question, k=k)
+        scored_hits, retrieve_ms, rerank_ms = self.searcher.search_rrf_rerank_exp_timed(
+            question, k=k
+        )
+
+        # Article-prefixed questions provide an exact corpus anchor. Keep its lead chunk in
+        # the context even when dense/sparse search misses it, which also protects against
+        # spelling noise inside a page (for example, "Kekelawar" in the Kelelawar article).
+        match = re.search(r"\bdalam\s+artikel\s+([^,;?!\.]+)", question, re.IGNORECASE)
+        if match:
+            title = match.group(1).strip()
+            t0 = time.perf_counter()
+            with self._pool.connection() as conn, conn.cursor() as cur:
+                cur.execute(
+                    "SELECT c.chunk_id, c.doc_id, c.text "
+                    "FROM documents d JOIN chunks c USING (doc_id) "
+                    "WHERE lower(d.title) = lower(%s) AND c.chunk_id = d.doc_id || '_0' "
+                    "LIMIT 1",
+                    (title,),
+                )
+                lead = cur.fetchone()
+            retrieve_ms += (time.perf_counter() - t0) * 1000
+            if lead and all(hit.chunk_id != lead[0] for hit, _ in scored_hits):
+                lead_hit = FusedHit(lead[0], lead[1], lead[2], 0.0)
+                if len(scored_hits) >= k:
+                    scored_hits[-1] = (lead_hit, 0.0)
+                else:
+                    scored_hits.append((lead_hit, 0.0))
+        return scored_hits, retrieve_ms, rerank_ms
 
     def _abstain_result(self, question: str, route: str, route_source: str, latency: dict,
                          tokens: dict, prompt_versions: dict, sql: str | None = None,
@@ -137,7 +186,8 @@ class Pipeline:
             return result
 
         if route_type == "DOC":
-            scored_hits, retrieve_ms, rerank_ms = self._retrieve(question)
+            synthesis_question = anchor_document_question(question, self.rule_router.document_titles)
+            scored_hits, retrieve_ms, rerank_ms = self._retrieve(synthesis_question)
             latency["retrieve_ms"] = retrieve_ms
             latency["rerank_ms"] = rerank_ms
             chunk_ids = [h.chunk_id for h, _ in scored_hits]
@@ -149,14 +199,15 @@ class Pipeline:
 
             chunks = [{"chunk_id": h.chunk_id, "text": h.text} for h, _ in scored_hits]
             t2 = time.perf_counter()
-            synth = synthesize(question, chunks)
+            synth = synthesize(synthesis_question, chunks)
             latency["generate_ms"] = (time.perf_counter() - t2) * 1000
             tokens["synthesizer"] = synth.prompt_tokens + synth.completion_tokens
             prompt_versions["synthesizer"] = active_version("synthesizer")
 
             sources = self._sources_for([h.doc_id for h, _ in scored_hits])
             result = AnswerResult(question=question, route="DOC", route_source=route_result.source,
-                                   summary=synth.answer, sources=sources, confidence=top_score,
+                                   summary=synth.answer, sources=sources,
+                                   confidence=min(top_score, 0.4) if synth.abstained else top_score,
                                    abstained=synth.abstained, per_stage_latency_ms=latency,
                                    token_counts=tokens, prompt_versions=prompt_versions,
                                    retrieved_chunk_ids=chunk_ids)
@@ -164,10 +215,15 @@ class Pipeline:
             return result
 
         if route_type == "HYBRID":
+            doc_question = document_question(question, hybrid=True)
+            anchored_doc_question = anchor_document_question(doc_question, self.rule_router.document_titles)
+            synthesis_question = question.replace(doc_question, anchored_doc_question, 1)
+            numeric_question = sql_question(question, hybrid=True)
+
             async def _run_both():
                 return await asyncio.gather(
-                    asyncio.to_thread(self.text2sql.ask, question),
-                    asyncio.to_thread(self._retrieve, question),
+                    asyncio.to_thread(self.text2sql.ask, numeric_question),
+                    asyncio.to_thread(self._retrieve, anchored_doc_question),
                 )
 
             t1 = time.perf_counter()
@@ -182,20 +238,22 @@ class Pipeline:
             top_score = scored_hits[0][1] if scored_hits else 0.0
             chunks = [{"chunk_id": h.chunk_id, "text": h.text} for h, _ in scored_hits]
             if sql_result.rows:
-                chunks.append({"chunk_id": "sql_result", "text": sql_result.answer})
+                chunks.append({"chunk_id": "sql_result", "text": _sql_evidence_text(sql_result)})
 
             if not chunks:
                 return self._abstain_result(question, "HYBRID", route_result.source, latency, tokens,
                                              prompt_versions, sql=sql_result.sql, chunk_ids=chunk_ids)
 
             t2 = time.perf_counter()
-            synth = synthesize(question, chunks)
+            synth = synthesize(synthesis_question, chunks)
             latency["generate_ms"] = (time.perf_counter() - t2) * 1000
             tokens["synthesizer"] = synth.prompt_tokens + synth.completion_tokens
             prompt_versions["synthesizer"] = active_version("synthesizer")
 
             sources = self._sources_for([h.doc_id for h, _ in scored_hits])
             confidence = (top_score + (0.9 if sql_result.rows else 0.1)) / 2
+            if synth.abstained:
+                confidence = min(confidence, 0.4)
             result = AnswerResult(question=question, route="HYBRID", route_source=route_result.source,
                                    summary=synth.answer, sources=sources, sql=sql_result.sql,
                                    confidence=confidence, abstained=synth.abstained,

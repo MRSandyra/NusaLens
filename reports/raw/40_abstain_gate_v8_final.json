@@ -1,0 +1,146 @@
+{
+  "benchmark": "golden out-of-scope abstention gate",
+  "dataset": "eval\\golden.jsonl",
+  "synthesizer_version": "v8",
+  "n_items": 15,
+  "abstain_recall": 1.0,
+  "correctly_abstained": 15,
+  "total": 15,
+  "results": [
+    {
+      "qid": "abstain-106",
+      "question": "Berapa PDB per kapita Wakanda pada tahun 2023?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-107",
+      "question": "Berapa nilai PDB per kapita Indonesia pada tahun 2087?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-108",
+      "question": "Siapa Menteri Urusan Bawah Laut Indonesia tahun 2020?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-109",
+      "question": "Berapa jumlah penduduk Gondor menurut data Bank Dunia?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-110",
+      "question": "Berapa tingkat inflasi di planet Mars pada tahun 2022?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-111",
+      "question": "Berapa nilai ekspor unicorn Thailand pada tahun 2023?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-112",
+      "question": "Provinsi mana di Indonesia dengan populasi putri duyung terbanyak?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-113",
+      "question": "Berapa angka harapan hidup robot di Singapura tahun 2024?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-114",
+      "question": "Berapa PDB Atlantis pada tahun 2015?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-115",
+      "question": "Berapa produksi emas Narnia per tahun?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-116",
+      "question": "Kementerian Indonesia mana yang dibubarkan pada tahun 2099?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-117",
+      "question": "Berapa jumlah penutur bahasa Klingon di Indonesia?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-118",
+      "question": "Sungai mana di Indonesia yang mengalir ke arah atas?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-119",
+      "question": "Berapa suhu inti matahari menurut catatan BMKG?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    },
+    {
+      "qid": "abstain-120",
+      "question": "Berapa nilai PDB per kapita Indonesia pada tahun 1850?",
+      "expected_route": "ABSTAIN",
+      "route": "ABSTAIN",
+      "abstained": true,
+      "route_correct": true,
+      "abstain_correct": true
+    }
+  ]
+}

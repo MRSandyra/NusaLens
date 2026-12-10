@@ -1,0 +1,1860 @@
+{
+  "benchmark": "grounded v4 holdout end-to-end benchmark",
+  "dataset": "eval\\grounded_v4_holdout.jsonl",
+  "n_items": 40,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v4-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Lubang hitam, bagaimana kuat gravitasinya dan apa nama permukaan di sekelilingnya?",
+        "required_claims": [
+          "Gravitasi lubang hitam sangat kuat sehingga cahaya pun tidak dapat lolos.",
+          "Permukaan yang ada di sekitar lubang hitam disebut horizon peristiwa."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Lubang_hitam_0",
+          "wikipedia:Gravitasi_0",
+          "wikipedia:Elektron_5180",
+          "wikipedia:Astronomi_3700",
+          "wikipedia:Relativitas_umum_0",
+          "wikipedia:Supernova_1110",
+          "wikipedia:Relativitas_umum_370",
+          "wikipedia:Bima_Sakti_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Lubang hitam () adalah bagian dari ruang waktu yang merupakan gravitasi paling kuat, bahkan cahaya tidak bisa kabur. Di sekitar lubang hitam ada permukaan yang disebut horizon peristiwa.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Lubang_hitam_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gunung Bromo, di provinsi mana gunung ini berada dan berapa ketinggiannya?",
+        "required_claims": [
+          "Gunung Bromo adalah gunung berapi aktif di Jawa Timur.",
+          "Ketinggian Gunung Bromo adalah 2.329 meter di atas permukaan laut."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gunung_Bromo_0",
+          "wikipedia:Gunung_Semeru_0",
+          "wikipedia:Kabupaten_Probolinggo_370",
+          "wikipedia:Kabupaten_Lumajang_0",
+          "wikipedia:Geografi_Indonesia_740",
+          "wikipedia:Kabupaten_Probolinggo_0",
+          "wikipedia:Kabupaten_Pasuruan_0",
+          "wikipedia:Kabupaten_Probolinggo_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Gunung Bromo termasuk dalam kawasan Taman Nasional Bromo Tengger Semeru. Gunung ini memiliki ketinggian 2.329 meter di atas permukaan laut dan berada dalam empat wilayah kabupaten, yakni Kabupaten Probolinggo, Kabupaten Pasuruan, Kabupaten Lumajang, dan Kabupaten Malang.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gunung_Bromo_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Tari Saman, sebagai media apa tarian ini digunakan dan siapa yang membawakannya menurut artikel?",
+        "required_claims": [
+          "Tari Saman merupakan media untuk menyampaikan pesan atau dakwah.",
+          "Pemain Tari Saman terdiri dari pria muda yang mengenakan pakaian adat."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tari_Saman_0",
+          "wikipedia:Kabupaten_Aceh_Barat_Daya_1110",
+          "wikipedia:Kalimantan_Barat_2590",
+          "wikipedia:Tari_Seudati_0",
+          "wikipedia:Kabupaten_Sekadau_740",
+          "wikipedia:Kalimantan_Barat_2960",
+          "wikipedia:Kecak_0",
+          "wikipedia:Kabupaten_Ogan_Komering_Ilir_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Dalamam konteks kekinian, tarian ritual yang bersifat religius ini masih digunakan sebagai media untuk menyampaikan pesan-pesan dakwah melalui pertunjukan-pertunjukan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tari_Saman_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Wayang kulit, dalam budaya mana kesenian ini ditemukan dan tema apa yang sering muncul dalam narasinya?",
+        "required_claims": [
+          "Wayang kulit ditemukan dalam budaya Jawa dan Bali di Indonesia.",
+          "Narasi wayang kulit sering berkaitan dengan tema kebaikan melawan kejahatan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Wayang_kulit_0",
+          "wikipedia:Budaya_Indonesia_1850",
+          "wikipedia:Wayang_1110",
+          "wikipedia:Orang_Banyumasan_370",
+          "wikipedia:Jawa_Timur_2220",
+          "wikipedia:Jatibarang,_Indramayu_1480",
+          "wikipedia:Wayang_740",
+          "wikipedia:Wayang_krucil_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Wayang kulit () adalah bentuk tradisional dari kesenian wayang yang aslinya ditemukan dalam budaya Jawa dan Bali di Indonesia. Narasi wayang kulit seringkali berkaitan dengan tema utama kebaikan melawan kejahatan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Wayang_kulit_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Pancasila, apa kedudukannya bagi Indonesia dan berapa sila yang menyusunnya?",
+        "required_claims": [
+          "Pancasila adalah dasar negara Indonesia.",
+          "Pancasila tersusun atas lima sila."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pancasila_370",
+          "wikipedia:Pancasila_740",
+          "wikipedia:Badan_Penyelidik_Usaha-Usaha_Persiapan_Kemerdekaan_740",
+          "wikipedia:Soekarno_2590",
+          "wikipedia:Pancasila_0",
+          "wikipedia:Pancasila_(Buddha)_0",
+          "wikipedia:Sejarah_Tentara_Nasional_Indonesia_Angkatan_Laut_12580",
+          "wikipedia:Pancasila_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Fungsi dan kedudukan Pancasila Berikut ini adalah beberapa fungsi dan kedudukan Pancasila bagi negara kesatuan Republik Indonesia. I/MPR/2003 Sila pertama Bangsa Indonesia menyatakan kepercayaannya",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pancasila_370",
+          "wikipedia:Pancasila_740"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa Indonesia, apa status bahasa ini di Indonesia dan di mana bahasa ini diajarkan serta digunakan?",
+        "required_claims": [
+          "Bahasa Indonesia merupakan bahasa nasional dan resmi di seluruh wilayah Indonesia.",
+          "Bahasa Indonesia diajarkan di sekolah dan digunakan untuk penyiaran di media elektronik dan digital."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bahasa_Indonesia_0",
+          "wikipedia:Demografi_Indonesia_740",
+          "wikipedia:Indonesia_17390",
+          "wikipedia:Bahasa_Indonesia_2220",
+          "wikipedia:Bahasa_Melayu_2960",
+          "wikipedia:Suku_Jawa_1110",
+          "wikipedia:Bahasa_Indonesia_3700",
+          "wikipedia:Bahasa_Melayu_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bahasa Indonesia adalah bahasa nasional dan resmi di seluruh wilayah Indonesia. Ini merupakan bahasa komunikasi resmi, diajarkan di sekolah-sekolah, dan digunakan untuk penyiaran di media elektronik dan digital.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bahasa_Indonesia_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-007",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Danau Toba, danau ini memegang rekor apa di Indonesia dan dunia, serta terbentuk akibat peristiwa apa sekitar 74.000 tahun lalu?",
+        "required_claims": [
+          "Danau Toba adalah danau terbesar di Indonesia sekaligus danau vulkanik terbesar di dunia.",
+          "Danau Toba terbentuk akibat letusan gunung berapi supermasif sekitar 74.000 tahun lalu."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Danau_Toba_0",
+          "wikipedia:Indonesia_740",
+          "wikipedia:Zaman_es_0",
+          "wikipedia:Indonesia_14800",
+          "wikipedia:Krakatau_0",
+          "wikipedia:Danau_370",
+          "wikipedia:Krakatau_740",
+          "wikipedia:Danau_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Danau Toba merupakan adalah danau terbesar di Indonesia sekaligus danau vulkanik terbesar di dunia. Danau Toba terbentuk sebagai akibat dari letusan gunung berapi super masif berkekuatan VEI 8 sekitar 69.000 sampai 77.000 tahun yang lalu yang memicu perubahan iklim global.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Danau_Toba_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-008",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Keris, apa fungsi keris pada masa lalu dan sejak tahun berapa keris diakui UNESCO sebagai warisan budaya takbenda dari Indonesia?",
+        "required_claims": [
+          "Pada masa lalu keris berfungsi sebagai senjata dalam duel atau peperangan dan sebagai pelengkap sesajian.",
+          "Keris diakui UNESCO sebagai Warisan Budaya Dunia Non-Bendawi Manusia dari Indonesia sejak 2005."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Keris_0",
+          "wikipedia:Keris_740",
+          "wikipedia:Keris_370",
+          "wikipedia:Keris_3700",
+          "wikipedia:Angklung_0",
+          "wikipedia:Budaya_4070",
+          "wikipedia:Keris_1110",
+          "wikipedia:Taman_Nasional_Gunung_Leuser_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pada penggunaan masa kini, keris lebih merupakan benda aksesori (ageman) dalam berbusana, memiliki sejumlah simbol budaya, atau menjadi benda koleksi yang dinilai dari segi estetikanya. Asal usul dan fungsi Asal usul keris belum sepenuhnya terjelaskan karena tidak ada sumber tertulis yang deskriptif mengenainya dari masa sebelum abad ke-15, meskipun penyebutan istilah \"keris\" telah tercantum pada prasasti dari abad ke-9 Masehi. Perkembangan fungsi keris Pada masa kini, keris memiliki fungsi yang beragam dan hal ini ditunjukkan oleh beragamnya bentuk keris yang ada. Keris telah terdaftar dan diakui oleh UNESCO sebagai Warisan Budaya Dunia Non-Bendawi Manusia yang berasal dari Indonesia sejak 2005.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Keris_0",
+          "wikipedia:Keris_740"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-009",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Tari Pendet, apa fungsi awal tarian ini dan bagaimana para seniman Bali mengubahnya?",
+        "required_claims": [
+          "Tari Pendet pada awalnya merupakan tari pemujaan yang ditampilkan di pura umat Hindu di Bali.",
+          "Para seniman Bali mengubah Tari Pendet menjadi ucapan selamat datang, tetapi tarian itu tetap mengandung unsur sakral-religius."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tari_Pendet_0",
+          "wikipedia:Suku_Bali_0",
+          "wikipedia:Tari_Seudati_0",
+          "wikipedia:Bali_2960",
+          "wikipedia:Bali_1110",
+          "wikipedia:Balet_370",
+          "wikipedia:Kecak_0",
+          "wikipedia:Tari_Saman_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Lambat-laun, seiring perkembangan zaman, para seniman Bali mengubah Pendet menjadi \"ucapan selamat datang\", meski tetap mengandung anasir yang sakral-religius.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tari_Pendet_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-010",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sambal, dari mana sambal berasal dan dari bahan apa sambal dibuat serta biasanya dimakan bersama apa?",
+        "required_claims": [
+          "Sambal merupakan kondimen khas Indonesia yang berasal dari Pulau Jawa.",
+          "Sambal dibuat dari cabai yang ditumbuk atau dihaluskan, biasanya ditambah bawang dan terasi, dan umumnya dimakan bersama nasi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sambal_0",
+          "wikipedia:Sambal_1110",
+          "wikipedia:Sambal_370",
+          "wikipedia:Sambal_740",
+          "wikipedia:Sambal_1480",
+          "wikipedia:Sate_1850",
+          "wikipedia:Spätzle_0",
+          "wikipedia:Nasi_goreng_(Indonesia)_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sambal adalah makanan penyedap ataupun kondimen khas Indonesia asal Pulau Jawa yang sudah dikonsumsi masyarakat Jawa Kuno sejak abad ke-10 masehi, sebelum cabai yang dikenal saat ini masuk ke Nusantara, nenek moyang orang Jawa menggunakan cabai jawa atau cabai puyang (piper retrofractum), lada (piper nigrum), dan jahe (zingiber officinale) sebagai bahan membuat sambal. Hidangan ini memiliki rasa pedas, dibuat dari cabai yang ditumbuk, dihaluskan, dan sebagainya, biasanya ditambahkan dengan bahan lain seperti bawang dan terasi, dan biasanya dimakan bersama nasi.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sambal_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-011",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Mohammad Hatta, jabatan apa yang pernah dipegang Hatta dan bersama siapa ia memproklamasikan kemerdekaan Indonesia pada 17 Agustus 1945?",
+        "required_claims": [
+          "Mohammad Hatta menjabat sebagai Wakil Presiden pertama Indonesia.",
+          "Mohammad Hatta bersama Soekarno memproklamasikan kemerdekaan Indonesia pada 17 Agustus 1945."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Mohammad_Hatta_0",
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_370",
+          "wikipedia:Soekarno_3700",
+          "wikipedia:Soekarno_4070",
+          "wikipedia:Mohammad_Hatta_2590",
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_0",
+          "wikipedia:Mohammad_Hatta_2220",
+          "wikipedia:Mohammad_Hatta_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Akhirnya, pada sidang DPR pada 30 November 1956, DPR akhirnya menyetujui permintaan Mohammad Hatta untuk mengundurkan diri dari jabatan sebagai Wakil Presiden, jabatan yang telah dipegangnya selama 11 tahun. 1945–1956: Menjadi Wakil Presiden pertama Indonesia Pada 17 Agustus 1945, hari yang sangat ditunggu-tunggu oleh seluruh rakyat Indonesia dia bersama Soekarno resmi memproklamasikan kemerdekaan di Jalan Pegangsaan Timur 56 Jakarta pukul 10.00 WIB.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Mohammad_Hatta_2590",
+          "wikipedia:Mohammad_Hatta_1850"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-012",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sulawesi, apa peringkat Sulawesi di dunia berdasarkan ukuran pulau dan di sebelah mana pulau itu berada relatif terhadap Kalimantan serta Kepulauan Maluku?",
+        "required_claims": [
+          "Sulawesi adalah pulau terbesar kesebelas di dunia.",
+          "Sulawesi terletak di sebelah timur Pulau Kalimantan dan di sebelah barat Kepulauan Maluku."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sulawesi_0",
+          "wikipedia:Kepulauan_Maluku_0",
+          "wikipedia:Kalimantan_0",
+          "wikipedia:Geografi_Indonesia_1110",
+          "wikipedia:Geografi_Indonesia_370",
+          "wikipedia:Maluku_Utara_1850",
+          "wikipedia:Kalimantan_1480",
+          "wikipedia:Sulawesi_Utara_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sulawesi merupakan salah satu dari empat Kepulauan Sunda Besar dan merupakan pulau terbesar kesebelas di dunia. Pulau Sulawesi terletak di sebelah timur Pulau Kalimantan, sebelah barat Kepulauan Maluku, dan sebelah selatan Mindanao dan Kepulauan Sulu, Filipina.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sulawesi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-013",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Jagung, apa nama ilmiah jagung dan apa dua kegunaan penting bulirnya?",
+        "required_claims": [
+          "Nama ilmiah jagung adalah Zea mays ssp. mays.",
+          "Bulir jagung menjadi pangan pokok bagi penduduk Amerika Tengah dan Selatan serta menjadi komponen penting pakan ternak."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Jagung_0",
+          "wikipedia:Jagung_1110",
+          "wikipedia:Jagung_740",
+          "wikipedia:Jagung_370",
+          "wikipedia:Jagung_2590",
+          "wikipedia:Keris_1850",
+          "wikipedia:Jambu_bol_0",
+          "wikipedia:Bratislava_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sejarah asal-usul dan persebaran Jagung budidaya dianggap sebagai keturunan langsung sejenis tanaman rerumputan mirip jagung yang bernama teosinte (Zea mays ssp.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Jagung_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-014",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Padi, dari wilayah mana padi diduga berasal dan apa nama hasil pengolahannya?",
+        "required_claims": [
+          "Padi diduga berasal dari India atau Indocina.",
+          "Hasil pengolahan padi dinamakan beras."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Padi_0",
+          "wikipedia:Padi_1110",
+          "wikipedia:Kabupaten_Sumenep_0",
+          "wikipedia:Kabupaten_Pati_0",
+          "wikipedia:Sawah_0",
+          "wikipedia:Orang_India_Indonesia_740",
+          "wikipedia:Padi_740",
+          "wikipedia:Padi_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Padi diduga berasal dari India atau Indocina dan masuk ke Indonesia dibawa oleh nenek moyang yang migrasi dari daratan Asia sekitar 1500 SM. Hasil dari pengolahan padi dinamakan beras.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Padi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-015",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Hujan, dalam bentuk apa hujan turun dan melalui proses apa butir hujan terbentuk?",
+        "required_claims": [
+          "Hujan adalah presipitasi berwujud cairan.",
+          "Hujan terbentuk melalui kondensasi uap air di atmosfer menjadi butir air yang cukup berat untuk jatuh."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Hujan_0",
+          "wikipedia:Hujan_740",
+          "wikipedia:Cuaca_370",
+          "wikipedia:Cuaca_740",
+          "wikipedia:Hujan_1110",
+          "wikipedia:Hujan_asam_0",
+          "wikipedia:Hujan_370",
+          "wikipedia:Bumi_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Berbeda dengan kepercayaan masyarakat, bentuk butir hujan yang asli justru tidak mirip air mata. Presipitasi terbentuk melalui tabrakan antara butir air atau kristal es dengan awan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Hujan_740",
+          "wikipedia:Hujan_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-016",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Komet, bentuk orbit apa yang dapat dilalui komet dan dari bahan apa komet tersusun?",
+        "required_claims": [
+          "Komet mengelilingi Matahari dengan garis edar berbentuk elips, parabolis, atau hiperbolis.",
+          "Komet terbentuk dari es dan debu."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Komet_0",
+          "wikipedia:Komet_1110",
+          "wikipedia:Komet_2220",
+          "wikipedia:Komet_2590",
+          "wikipedia:Komet_1480",
+          "wikipedia:Orbit_0",
+          "wikipedia:Komet_740",
+          "wikipedia:Komet_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Komet juga menghasilkan buangan di belakang orbitnya, dalam bentuk jutaan meteoroid. Ketika mendekati Matahari, sebagian bahan penyusun komet menguap membentuk kepala gas dan ekor.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Komet_740",
+          "wikipedia:Komet_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-017",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Awan, apa yang membentuk awan di atmosfer dan pada ketinggian berbeda partikel apa yang terbentuk?",
+        "required_claims": [
+          "Awan di atmosfer berupa tetesan air atau kristal es yang menggantung di atas permukaan Bumi atau planet lain.",
+          "Dengan bantuan partikel higroskopis, tetesan air kecil terbentuk pada ketinggian rendah dan kristal es pada ketinggian tinggi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Awan_0",
+          "wikipedia:Awan_370",
+          "wikipedia:Uap_0",
+          "wikipedia:Cuaca_370",
+          "wikipedia:Cuaca_740",
+          "wikipedia:Atmosfer_Bumi_0",
+          "wikipedia:Hujan_0",
+          "wikipedia:Bumi_5550"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "",
+        "synthesis_evidence_chunk_ids": [],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-018",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bakteri, bagaimana bakteri diklasifikasikan bersama Arkea dan bentuk sel apa yang dapat dimilikinya?",
+        "required_claims": [
+          "Bakteri digolongkan sebagai prokariota bersama domain Arkea.",
+          "Sel bakteri dapat berbentuk bola, batang, atau spiral."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bakteri_0",
+          "wikipedia:Bakteri_5920",
+          "wikipedia:Makhluk_hidup_0",
+          "wikipedia:Bakteri_2960",
+          "wikipedia:Bakteri_740",
+          "wikipedia:Bakteri_6660",
+          "wikipedia:Bakteri_1850",
+          "wikipedia:Kromosom_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bersama dengan domain Arkea, bakteri digolongkan sebagai prokariota. Sel bakteri memiliki bentuk tertentu, misalnya menyerupai bola, batang, atau spiral, yang biasanya berukuran beberapa mikrometer.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bakteri_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-019",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Lumba-lumba, termasuk jenis mamalia apa lumba-lumba dan sistem apa yang digunakannya untuk berkomunikasi serta menghindari benturan?",
+        "required_claims": [
+          "Lumba-lumba adalah mamalia laut.",
+          "Lumba-lumba menggunakan sistem sonar untuk berkomunikasi dan menerima rangsang serta menghindari benda di depannya."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Lumba-lumba_0",
+          "wikipedia:Lumba-lumba_370",
+          "wikipedia:Mamalia_7770",
+          "wikipedia:Platipus_1110",
+          "wikipedia:Lumba-lumba_740",
+          "wikipedia:Mamalia_370",
+          "wikipedia:Mamalia_3700",
+          "wikipedia:Mamalia_4070"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Ada lebih dari 40 jenis lumba-lumba. Lumba-lumba memiliki sebuah sistem yang digunakan untuk berkomunikasi dan menerima rangsang yang dinamakan sistem sonar, sistem ini dapat menghindari benda-benda yang ada di depan lumba-lumba, sehingga terhindar dari benturan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Lumba-lumba_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-doc-020",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Hidrogen, apa simbol dan nomor atom hidrogen serta bagaimana sifatnya pada suhu dan tekanan standar?",
+        "required_claims": [
+          "Hidrogen memiliki simbol H dan nomor atom 1.",
+          "Pada suhu dan tekanan standar, hidrogen tidak berwarna, tidak berbau, merupakan nonlogam, dan berupa gas diatomik yang sangat mudah terbakar."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Hidrogen_0",
+          "wikipedia:Hidrogen_2220",
+          "wikipedia:Es_370",
+          "wikipedia:Unsur_kimia_4070",
+          "wikipedia:Reaksi_nuklir_0",
+          "wikipedia:Unsur_kimia_1110",
+          "wikipedia:Kimia_370",
+          "wikipedia:Nomor_atom_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Hidrogen (, dari bahasa Yunani: hydro: air, genes: membentuk), atau kadang disebut zat air, adalah unsur kimia pada tabel periodik yang memiliki simbol H dan nomor atom 1. Pada suhu dan tekanan standar, hidrogen tidak berwarna, tidak berbau, bersifat non-logam, bervalensi tunggal, dan merupakan gas diatomik yang sangat mudah terbakar.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Hidrogen_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kupu-kupu, dari ordo apa kupu-kupu dan ngengat, dan kapan kupu-kupu serta ngengat umumnya aktif?, lalu berikan Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kupu-kupu dan ngengat tergolong dalam ordo Lepidoptera.",
+          "Kupu-kupu umumnya aktif pada siang hari, sedangkan ngengat kebanyakan aktif pada malam hari.",
+          "Nilai Access to electricity Indonesia tahun 2024 adalah 99.9 persen dari populasi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kupu-kupu_0",
+          "wikipedia:Ngengat_0",
+          "wikipedia:Kupu-kupu_740",
+          "wikipedia:Partai_Komunis_Indonesia_4440",
+          "wikipedia:Kupu-kupu_370",
+          "wikipedia:Ngengat_sutra_0",
+          "wikipedia:Tarekat_religius_Katolik_370",
+          "wikipedia:Serangga_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kupu-kupu dan ngengat (rama-rama) merupakan serangga yang tergolong ke dalam ordo Lepidoptera, atau 'serangga bersayap sisik' (lepis, sisik dan pteron, sayap). Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2024): 99.9",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kupu-kupu_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Bali, apa ibu kota provinsi Bali dan berapa jumlah penduduk provinsi itu pada 2020?, lalu berikan Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2024.",
+        "required_claims": [
+          "Ibu kota provinsi Bali adalah Denpasar.",
+          "Jumlah penduduk provinsi Bali pada 2020 adalah 4.317.404 jiwa.",
+          "Adolescent fertility rate Indonesia tahun 2024 adalah 25.646 kelahiran per 1.000 perempuan usia 15–19 tahun."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bali_0",
+          "wikipedia:Demografi_Indonesia_370",
+          "wikipedia:Bali_740",
+          "wikipedia:Kabupaten_Bangli_0",
+          "wikipedia:Negara,_Jembrana_0",
+          "wikipedia:Gorontalo_0",
+          "wikipedia:Kabupaten_Ogan_Komering_Ulu_0",
+          "wikipedia:Jawa_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Ibu kota Bali adalah Denpasar. Pada tahun 2020, penduduk provinsi Bali berjumlah 4.317.404 jiwa, dengan kepadatan 747 jiwa/km2. Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2024): 25.646",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bali_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "25.646"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate (births per 1,000 women ages 15-19), Indonesia 2024",
+          "value": "25.646"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Nusa Tenggara Barat, di kota mana pusat pemerintahan provinsi ini berada dan berapa jumlah kabupaten serta kotanya?, lalu berikan Consumer price index (2010 = 100) Indonesia tahun 2024.",
+        "required_claims": [
+          "Pusat pemerintahan dan ibu kota Nusa Tenggara Barat berada di Kota Mataram.",
+          "Nusa Tenggara Barat memiliki 8 kabupaten dan 2 kota.",
+          "Consumer price index Indonesia tahun 2024 bernilai 172.741444317759 dengan basis 2010 = 100."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Nusa_Tenggara_Barat_0",
+          "wikipedia:Indonesia_15910",
+          "wikipedia:Nusa_Tenggara_Timur_0",
+          "wikipedia:Kota_Mataram_0",
+          "wikipedia:Sulawesi_1110",
+          "wikipedia:Sumatera_Utara_370",
+          "wikipedia:Medang_740",
+          "wikipedia:Pulau_Sumbawa_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pusat pemerintahan dan ibu kota provinsi ini berada di Kota Mataram. Nusa Tenggara Barat memiliki 8 Kabupaten dan 2 Kota, termasuk kota Mataram. Hasil SQL terverifikasi (indikator Consumer price index (2010 = 100); negara Indonesia; tahun 2024): 172.741444317759",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Nusa_Tenggara_Barat_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Consumer price index (2010 = 100)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "172.741444317759"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Consumer price index (2010 = 100), Indonesia 2024",
+          "value": "172.741444317759"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Yogyakarta, apa peran Kota Yogyakarta bagi Daerah Istimewa Yogyakarta dan pada kurun kapan Kotagede menjadi pusat Kesultanan Mataram?, lalu berikan Domestic credit to private sector (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kota Yogyakarta adalah ibu kota Daerah Istimewa Yogyakarta sekaligus pusat pemerintahan dan perekonomiannya.",
+          "Kotagede pernah menjadi pusat Kesultanan Mataram pada kurun 1575–1640.",
+          "Domestic credit to private sector Indonesia tahun 2024 adalah 36.3924067095141 persen dari PDB."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Yogyakarta_0",
+          "wikipedia:Daerah_Istimewa_Yogyakarta_370",
+          "wikipedia:Kotagede,_Yogyakarta_0",
+          "wikipedia:Daerah_Istimewa_Yogyakarta_0",
+          "wikipedia:Kota_Yogyakarta_2960",
+          "wikipedia:Kota_Yogyakarta_1480",
+          "wikipedia:Kota_Yogyakarta_1110",
+          "wikipedia:Kota_Yogyakarta_4070"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kota Yogyakarta (, , atau dikenal oleh masyarakat setempat dengan sebutan nama Yogya atau Jogja) adalah ibu kota daerah istimewa sekaligus pusat pemerintahan dan perekonomian dari Daerah Istimewa Yogyakarta, Indonesia. Salah satu kemantren di Yogyakarta, yaitu Kotagede pernah menjadi pusat Kesultanan Mataram antara kurun tahun 1575–1640. Hasil SQL terverifikasi (indikator Domestic credit to private sector (% of GDP); negara Indonesia; tahun 2024): 36.3924067095141",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Yogyakarta_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic credit to private sector (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "36.3924067095141"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic credit to private sector (% of GDP), Indonesia 2024",
+          "value": "36.3924067095141"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Proklamasi Kemerdekaan Indonesia, kapan proklamasi dilaksanakan dan siapa yang membacakannya dengan didampingi siapa?, lalu berikan Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2024.",
+        "required_claims": [
+          "Proklamasi Kemerdekaan Indonesia dilaksanakan pada 17 Agustus 1945.",
+          "Teks proklamasi dibacakan oleh Soekarno dengan didampingi Mohammad Hatta.",
+          "Employment in agriculture Indonesia tahun 2024 adalah 27.9600749776458 persen dari total pekerjaan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_0",
+          "wikipedia:Peristiwa_Rengasdengklok_0",
+          "wikipedia:Pendudukan_Jepang_di_wilayah_Hindia_Belanda_5180",
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_370",
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_2960",
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_2590",
+          "wikipedia:Sejarah_Tentara_Nasional_Indonesia_Angkatan_Laut_23310",
+          "wikipedia:Sejarah_Tentara_Nasional_Indonesia_Angkatan_Laut_21830"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Proklamasi Kemerdekaan Indonesia dilaksanakan pada hari tahun Masehi, atau tanggal 17 Agustus 2605 menurut tahun Jepang (kōki) (17 Agustus Shōwa 20 dalam penanggalan Jepang itu sendiri), yang dibacakan oleh Soekarno dengan didampingi oleh Mohammad Hatta di sebuah rumah di Jalan Pegangsaan Timur No. Hasil SQL terverifikasi (indikator Employment in agriculture (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2024): 27.9600749776458",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Proklamasi_Kemerdekaan_Indonesia_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in agriculture (% of total employment) (modeled ILO estimate)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "27.9600749776458"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in agriculture (% of total employment) (modeled ILO estimate), Indonesia 2024",
+          "value": "27.9600749776458"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Majapahit, pada tahun berapa Majapahit berdiri dan siapa pendirinya, serta pada masa siapa dan periode kapan kerajaan ini mencapai puncak kejayaan?, lalu berikan Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2024.",
+        "required_claims": [
+          "Majapahit berdiri pada 1293 M dan didirikan oleh Raden Wijaya.",
+          "Majapahit mencapai puncak kejayaan di bawah Hayam Wuruk yang berkuasa pada 1350–1389.",
+          "Employment in industry Indonesia tahun 2024 adalah 22.2861723546005 persen dari total pekerjaan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Indonesia_1480",
+          "wikipedia:Sejarah_Nusantara_pada_era_kerajaan_Hindu-Buddha_1110",
+          "wikipedia:Majapahit_0",
+          "wikipedia:Sejarah_dunia_9620",
+          "wikipedia:Majapahit_1850",
+          "wikipedia:Jawa_1110",
+          "wikipedia:Kerajaan_Singasari_1110",
+          "wikipedia:Majapahit_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Majapahit (; ; Sanskerta: Wilwatikta) adalah sebuah kemaharajaan yang berpusat di Provinsi Jawa Timur, Indonesia, yang pernah berdiri tahun 1293–1527 M. Pararaton menceritakan Ken Arok (pendiri Kerajaan Singhasari) namun juga memuat beberapa bagian pendek mengenai terbentuknya Majapahit. Sementara itu, Nagarakertagama adalah puisi Jawa Kuno yang ditulis pada masa keemasan Majapahit di bawah pemerintahan Hayam Wuruk. Kemaharajaan ini didirikan oleh Raden Wijaya menantu Kertanagara, maharaja Singhasari terakhir, dan mencapai puncak kejayaannya menjadi kemaharajaan raya yang menguasai wilayah yang luas di Nusantara pada masa kekuasaan raja Hayam Wuruk, yang berkuasa dari tahun 1350–1389. Hasil SQL terverifikasi (indikator Employment in industry (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2024): 22.2861723546005",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Majapahit_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in industry (% of total employment) (modeled ILO estimate)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "22.2861723546005"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in industry (% of total employment) (modeled ILO estimate), Indonesia 2024",
+          "value": "22.2861723546005"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-007",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Borobudur, di mana Candi Borobudur berada dan kapan serta pada masa wangsa apa candi ini didirikan?, lalu berikan Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2024.",
+        "required_claims": [
+          "Candi Borobudur terletak di Magelang, Jawa Tengah.",
+          "Candi Borobudur didirikan sekitar tahun 800 M pada masa pemerintahan wangsa Syailendra.",
+          "Employment in services Indonesia tahun 2024 adalah 49.7537526677536 persen dari total pekerjaan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Borobudur_0",
+          "wikipedia:Borobudur_740",
+          "wikipedia:Candi_1480",
+          "wikipedia:Borobudur_1480",
+          "wikipedia:Candi_0",
+          "wikipedia:Candi_370",
+          "wikipedia:Borobudur_370",
+          "wikipedia:Borobudur_6290"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Candi Borobudur () adalah sebuah candi Buddha yang terletak di Borobudur, Magelang, Jawa Tengah, Indonesia. Candi dengan banyak stupa ini didirikan oleh para penganut agama Buddha Mahayana sekitar tahun 800-an Masehi pada masa pemerintahan wangsa Syailendra. Hasil SQL terverifikasi (indikator Employment in services (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2024): 49.7537526677536",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Borobudur_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in services (% of total employment) (modeled ILO estimate)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "49.7537526677536"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in services (% of total employment) (modeled ILO estimate), Indonesia 2024",
+          "value": "49.7537526677536"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-008",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Matahari, bintang ini berada di pusat apa dan berapa diameternya menurut artikel?, lalu berikan Fertility rate, total (births per woman) Indonesia tahun 2024.",
+        "required_claims": [
+          "Matahari adalah bintang di pusat Tata Surya.",
+          "Diameter Matahari sekitar 1.392.684 kilometer.",
+          "Fertility rate, total Indonesia tahun 2024 adalah 2.115 kelahiran per perempuan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Matahari_0",
+          "wikipedia:Matahari_370",
+          "wikipedia:Bintang_0",
+          "wikipedia:Bima_Sakti_0",
+          "wikipedia:Proxima_Centauri_370",
+          "wikipedia:Matahari_2960",
+          "wikipedia:Bima_Sakti_740",
+          "wikipedia:Bintang_4070"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Matahari terletak sejauh 28 ribu tahun cahaya dari pusat galaksi Bimasakti. Diameternya sekitar 1.392.684 km, kira-kira 109 kali diameter Bumi, dan massanya (sekitar 2 kilogram, 330.000 kali massa Bumi) mewakili kurang lebih 99,86 % massa total tata surya. Hasil SQL terverifikasi (indikator Fertility rate, total (births per woman); negara Indonesia; tahun 2024): 2.115",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Matahari_2960",
+          "wikipedia:Matahari_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Fertility rate, total (births per woman)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "2.115"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Fertility rate, total (births per woman), Indonesia 2024",
+          "value": "2.115"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-009",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Tsunami, gangguan apa yang dapat menyebabkan tsunami dan berapa kecepatan gelombangnya?, lalu berikan GDP deflator (base year varies by country) Indonesia tahun 2024.",
+        "required_claims": [
+          "Tsunami disebabkan oleh gangguan di dasar laut, seperti gempa bumi.",
+          "Kecepatan gelombang tsunami dapat mencapai 600–900 kilometer per jam.",
+          "GDP deflator Indonesia tahun 2024 bernilai 171.347357172372."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tsunami_0",
+          "wikipedia:Tsunami_740",
+          "wikipedia:Tsunami_370",
+          "wikipedia:Tsunami_1110",
+          "wikipedia:Gempa_bumi_1480",
+          "wikipedia:Gempa_bumi_1110",
+          "wikipedia:Tsunami_1480",
+          "wikipedia:Laut_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pemicu Tsunami dapat dipicu oleh gangguan pada dasar laut yang menyebabkan perpindahan sejumlah besar air. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Hasil SQL terverifikasi (indikator GDP deflator (base year varies by country); negara Indonesia; tahun 2024): 171.347357172372",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tsunami_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP deflator (base year varies by country)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "171.347357172372"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP deflator (base year varies by country), Indonesia 2024",
+          "value": "171.347357172372"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-010",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Madu, dari sumber apa lebah menghasilkan madu dan melalui proses apa madu terbentuk?, lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Lebah menghasilkan madu dari sekresi gula tumbuhan seperti nektar bunga atau dari sekresi serangga lain.",
+          "Madu terbentuk melalui regurgitasi, aktivitas enzimatik, dan penguapan air.",
+          "Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Madu_0",
+          "wikipedia:Madu_370",
+          "wikipedia:Madu_1480",
+          "wikipedia:Bunga_matahari_biasa_370",
+          "wikipedia:Madu_1110",
+          "wikipedia:Madu_740",
+          "wikipedia:Gregor_Mendel_370",
+          "wikipedia:Etologi_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Lebah membuat madu sebagai sumber makanan. Madu terbentuk melalui regurgitasi, aktivitas enzimatik, dan penguapan air. Hasil SQL terverifikasi (indikator Gini index; negara Indonesia; tahun 2024): 34.9",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Madu_370",
+          "wikipedia:Madu_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gini index' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "34.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gini index, Indonesia 2024",
+          "value": "34.9"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Cokelat, dari bahan apa cokelat diolah dan dalam bentuk apa penduduk Mesoamerika kuno pertama kali mengonsumsinya?, lalu berikan Households and NPISHs final consumption expenditure (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Cokelat merupakan hasil olahan makanan atau minuman dari biji kakao.",
+          "Penduduk Mesoamerika kuno pertama kali mengonsumsi cokelat sebagai minuman.",
+          "Households and NPISHs final consumption expenditure Indonesia tahun 2024 adalah 55.4023074418699 persen dari PDB."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Cokelat_0",
+          "wikipedia:Cokelat_370",
+          "wikipedia:Cokelat_740",
+          "wikipedia:Meksiko_1480",
+          "wikipedia:Timbal_3330",
+          "wikipedia:Asam_asetat_370",
+          "wikipedia:Sejarah_dunia_13690",
+          "wikipedia:Sejarah_dunia_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Selain dikonsumsi paling umum dalam bentuk cokelat batangan, cokelat juga menjadi bahan minuman hangat dan dingin. Cokelat pertama kali dikonsumsi oleh penduduk Mesoamerika kuno sebagai minuman, walaupun dipercaya bahwa dahulu cokelat hanya bisa dikonsumsi oleh para bangsawan. Hasil SQL terverifikasi (indikator Households and NPISHs final consumption expenditure (% of GDP); negara Indonesia; tahun 2024): 55.4023074418699",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Cokelat_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Households and NPISHs final consumption expenditure (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "55.4023074418699"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Households and NPISHs final consumption expenditure (% of GDP), Indonesia 2024",
+          "value": "55.4023074418699"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-012",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Gudeg, dari bahan apa gudeg dibuat dan bahan apa yang biasanya memberi warna cokelat pada hidangan itu?, lalu berikan Immunization, BCG (% of one-year-old children) Indonesia tahun 2024.",
+        "required_claims": [
+          "Gudeg dibuat dari nangka muda yang dimasak dengan santan.",
+          "Warna cokelat gudeg biasanya dihasilkan oleh daun jati yang dimasak bersamanya.",
+          "Immunization, BCG Indonesia tahun 2024 adalah 88.0 persen anak berusia satu tahun."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gudeg_0",
+          "wikipedia:Gudeg_370",
+          "wikipedia:Petis_0",
+          "wikipedia:Daging_1850",
+          "wikipedia:Cokelat_1110",
+          "wikipedia:Gudeg_740",
+          "wikipedia:Abon_0",
+          "wikipedia:Teh_talua_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Asal-usul Gudeg dibuat dari buah nangka yang tumbuh di banyak pulau di Kepulauan Melayu, khususnya di Jawa, dan merupakan tanaman pangan yang cukup penting. Warna cokelat biasanya dihasilkan oleh daun jati yang dimasak bersamaan. Hasil SQL terverifikasi (indikator Immunization, BCG (% of one-year-old children); negara Indonesia; tahun 2024): 88.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gudeg_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Immunization, BCG (% of one-year-old children)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "88.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Immunization, BCG (% of one-year-old children), Indonesia 2024",
+          "value": "88.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-013",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Sate, bagaimana sate disiapkan dan dari pulau atau wilayah mana makanan ini diketahui berasal?, lalu berikan Individuals using the Internet (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Sate dibuat dari potongan kecil daging yang ditusuk dan dipanggang menggunakan bara arang kayu.",
+          "Sate diketahui berasal dari Jawa, Indonesia.",
+          "Individuals using the Internet Indonesia tahun 2024 adalah 72.78075544 persen dari populasi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sate_0",
+          "wikipedia:Sate_1110",
+          "wikipedia:Sate_1850",
+          "wikipedia:Sate_1480",
+          "wikipedia:Sate_370",
+          "wikipedia:Sabah_0",
+          "wikipedia:Sate_740",
+          "wikipedia:Sate_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Hasil SQL terverifikasi (indikator Individuals using the Internet (% of population); negara Indonesia; tahun 2024): 72.78075544",
+        "synthesis_evidence_chunk_ids": [
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Individuals using the Internet (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "72.78075544"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Individuals using the Internet (% of population), Indonesia 2024",
+          "value": "72.78075544"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-014",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Tahu, dari bahan apa tahu dibuat dan negara mana yang disebut sebagai asal tahu?, lalu berikan Market capitalization of listed domestic companies (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Tahu dibuat dari endapan perasan biji kedelai yang mengalami koagulasi.",
+          "Tahu berasal dari Tiongkok.",
+          "Market capitalization of listed domestic companies Indonesia tahun 2024 adalah 54.4172868844567 persen dari PDB."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tahu_0",
+          "wikipedia:Tahu_370",
+          "wikipedia:Tauhue_0",
+          "wikipedia:Kembang_tahu_0",
+          "wikipedia:Tauhue_370",
+          "wikipedia:Gudeg_0",
+          "wikipedia:Daging_1850",
+          "wikipedia:Unsur_kimia_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Tahu adalah makanan yang dibuat dari endapan perasan biji kedelai yang mengalami koagulasi. Kampung asal tahu itu dinamakan sesuai nama pena Heo Yeop, yaitu Chodang. Hasil SQL terverifikasi (indikator Market capitalization of listed domestic companies (% of GDP); negara Indonesia; tahun 2024): 54.4172868844567",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tahu_0",
+          "wikipedia:Tahu_370",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Market capitalization of listed domestic companies (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "54.4172868844567"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Market capitalization of listed domestic companies (% of GDP), Indonesia 2024",
+          "value": "54.4172868844567"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-015",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Tempe, melalui proses apa tempe dibuat dan kapang apa yang digunakan dalam fermentasinya?, lalu berikan Mortality rate, infant (per 1,000 live births) Indonesia tahun 2024.",
+        "required_claims": [
+          "Tempe dibuat melalui fermentasi kedelai.",
+          "Fermentasi tempe menggunakan beberapa jenis kapang Rhizopus.",
+          "Mortality rate, infant Indonesia tahun 2024 adalah 15.2 per 1.000 kelahiran hidup."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Tempe_0",
+          "wikipedia:Tempe_370",
+          "wikipedia:Tempe_740",
+          "wikipedia:Tempe_1110",
+          "wikipedia:Fermentasi_1110",
+          "wikipedia:Tempe_1480",
+          "wikipedia:Tempe_2220",
+          "wikipedia:Pasteurisasi_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sementara itu, tempe populer di Amerika Serikat setelah pertama kali dibuat di sana pada tahun 1958 oleh Yap Bwee Hwa, orang Indonesia yang pertama kali melakukan penelitian ilmiah mengenai tempe. Tempe (baca: tèmpé) adalah makanan khas Indonesia yang terbuat dari fermentasi kedelai atau beberapa bahan lain yang menggunakan beberapa jenis kapang Rhizopus, seperti Rhizopus oligosporus, Rh. Hasil SQL terverifikasi (indikator Mortality rate, infant (per 1,000 live births); negara Indonesia; tahun 2024): 15.2",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Tempe_1110",
+          "wikipedia:Tempe_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Mortality rate, infant (per 1,000 live births)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "15.2"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Mortality rate, infant (per 1,000 live births), Indonesia 2024",
+          "value": "15.2"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-016",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Pisang, genus dan famili apa yang menjadi klasifikasi pisang dan apa nama gugus buah yang dibentuk dari bunganya?, lalu berikan Real interest rate (%) Indonesia tahun 2024.",
+        "required_claims": [
+          "Pisang termasuk genus Musa dan famili Musaceae.",
+          "Bagian bunga pisang membentuk buah yang disebut sisir.",
+          "Real interest rate Indonesia tahun 2024 adalah 7.83615232511325 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pisang_0",
+          "wikipedia:Buah_740",
+          "wikipedia:Pisang_740",
+          "wikipedia:Pisang_1850",
+          "wikipedia:Pisang_370",
+          "wikipedia:Carolus_Linnaeus_370",
+          "wikipedia:Pisang_1480",
+          "wikipedia:Genus_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Dalam taksonomi, pisang termasuk dalam genus Musa dan famili Musaceae. Bagian bunga pada pisang akan membentuk buah yang disebut sisir. Hasil SQL terverifikasi (indikator Real interest rate (%); negara Indonesia; tahun 2024): 7.83615232511325",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pisang_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Real interest rate (%)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "7.83615232511325"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Real interest rate (%), Indonesia 2024",
+          "value": "7.83615232511325"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-017",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Beras, apa yang dimaksud dengan beras dan bagaimana gabah diproses untuk memisahkan bagian beras dari sekam?, lalu berikan School enrollment, secondary (% gross) Indonesia tahun 2024.",
+        "required_claims": [
+          "Beras adalah bagian bulir padi atau gabah yang telah dipisahkan dari sekam.",
+          "Gabah ditumbuk dengan lesung atau digiling sehingga kulit luarnya terlepas dari isinya.",
+          "School enrollment, secondary Indonesia tahun 2024 adalah 98.836444459078 persen bruto."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Beras_0",
+          "wikipedia:Lesung_0",
+          "wikipedia:Padi_1480",
+          "wikipedia:Gabah_0",
+          "wikipedia:Otak_0",
+          "wikipedia:Beras_370",
+          "wikipedia:Baja_3330",
+          "wikipedia:Beras_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Beras adalah bagian bulir padi (gabah) yang telah dipisah dari sekam. Hasil SQL terverifikasi (indikator School enrollment, secondary (% gross); negara Indonesia; tahun 2024): 98.836444459078",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Beras_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'School enrollment, secondary (% gross)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "98.836444459078"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "School enrollment, secondary (% gross), Indonesia 2024",
+          "value": "98.836444459078"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-018",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Indonesia Raya, siapa yang menggubah Indonesia Raya dan kapan lagu ini diperkenalkan di depan khalayak?, lalu berikan Stocks traded, total value (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Indonesia Raya digubah oleh Wage Rudolf Soepratman pada 1924.",
+          "Indonesia Raya diperkenalkan pada 28 Oktober 1928 dalam Kongres Pemuda II di Batavia.",
+          "Stocks traded, total value Indonesia tahun 2024 adalah 10.3846046175839 persen dari PDB."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Indonesia_Raya_0",
+          "wikipedia:Wage_Rudolf_Soepratman_370",
+          "wikipedia:Indonesia_12580",
+          "wikipedia:Iwan_Fals_1110",
+          "wikipedia:Wage_Rudolf_Soepratman_740",
+          "wikipedia:Indonesia_Raya_370",
+          "wikipedia:Indonesia_Raya_740",
+          "wikipedia:Internasionale_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "\"Indonesia Raya\" merupakan lagu kebangsaan Republik Indonesia. Lagu ini digubah oleh Wage Rudolf Soepratman pada tahun 1924 dan kemudian diperkenalkan di depan khalayak pada tanggal 28 Oktober 1928 dalam Kongres Pemuda II di Batavia (Jakarta). Hasil SQL terverifikasi (indikator Stocks traded, total value (% of GDP); negara Indonesia; tahun 2024): 10.3846046175839",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Indonesia_Raya_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Stocks traded, total value (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "10.3846046175839"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Stocks traded, total value (% of GDP), Indonesia 2024",
+          "value": "10.3846046175839"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-019",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Semarang, apa kedudukan Semarang di Provinsi Jawa Tengah dan kota metropolitan terbesar keberapa di Indonesia menurut artikel?, lalu berikan GDP growth (annual %) Indonesia tahun 2024.",
+        "required_claims": [
+          "Semarang adalah ibu kota Provinsi Jawa Tengah.",
+          "Semarang adalah kota metropolitan terbesar kelima di Indonesia.",
+          "GDP growth Indonesia tahun 2024 adalah 5.03257477088519 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Semarang_0",
+          "wikipedia:Jawa_Tengah_0",
+          "wikipedia:Kabupaten_Kendal_0",
+          "wikipedia:Kota_Surabaya_0",
+          "wikipedia:Kabupaten_Semarang_0",
+          "wikipedia:Jawa_Tengah_1110",
+          "wikipedia:Kota_Semarang_2590",
+          "wikipedia:Jawa_Pos_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kota Semarang () adalah ibu kota provinsi Jawa Tengah, Indonesia. Hasil SQL terverifikasi (indikator GDP growth (annual %); negara Indonesia; tahun 2024): 5.03257477088519",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Semarang_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP growth (annual %)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "5.03257477088519"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP growth (annual %), Indonesia 2024",
+          "value": "5.03257477088519"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v4-hybrid-020",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Makassar, apa kedudukan Makassar di Sulawesi Selatan dan nama resmi apa yang digunakannya dari 1971 sampai 1999?, lalu berikan Population, total Indonesia tahun 2024.",
+        "required_claims": [
+          "Makassar adalah ibu kota Provinsi Sulawesi Selatan.",
+          "Kota ini secara resmi dikenal sebagai Ujung Pandang dari 1971 sampai 1999.",
+          "Population, total Indonesia tahun 2024 adalah 283487931 jiwa."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Makassar_0",
+          "wikipedia:Kota_Makassar_740",
+          "wikipedia:Kota_Makassar_370",
+          "wikipedia:Sulawesi_1110",
+          "wikipedia:Suku_Makassar_0",
+          "wikipedia:Sulawesi_Selatan_740",
+          "wikipedia:Suku_Makassar_370",
+          "wikipedia:Pante_Makasar_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Makassar pada waktu itu merupakan pelabuhan terpenting di kawasan timur Indonesia yang juga ibu kota Gouvernement Celebes en Onderhoorigheden dan akhirnya mendapat kedudukan sebagai daerah Kotapraja (gemeente) pada tahun 1906. Sebelumnya, kota yang sejak 1971 hingga 1999 dikenal secara resmi sebagai Ujung Pandang ini merupakan kota terbesar di wilayah Indonesia Timur dan pusat kota terbesar ketujuh di Indonesia dari jumlah penduduk setelah Jakarta, Surabaya, Medan, Bandung, Semarang, dan Palembang. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2024): 283487931.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Makassar_370",
+          "wikipedia:Kota_Makassar_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "283487931.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2024",
+          "value": "283487931"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

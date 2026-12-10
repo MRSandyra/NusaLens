@@ -1,0 +1,661 @@
+{
+  "benchmark": "grounded v9 holdout end-to-end benchmark",
+  "dataset": "eval\\grounded_v9_holdout.jsonl",
+  "n_items": 14,
+  "versions": [
+    "v8"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v8": [
+      {
+        "qid": "v9-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Danau, Apa itu danau dan dari sumber apa airnya berasal?",
+        "required_claims": [
+          "Danau adalah cekungan besar yang digenangi air tawar atau asin dan dikelilingi daratan.",
+          "Air danau berasal dari mata air, air tanah, air sungai, dan air hujan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Danau_0",
+          "wikipedia:Alam_1850",
+          "wikipedia:Danau_Tanganyika_0",
+          "wikipedia:Danau_370",
+          "wikipedia:Air_0",
+          "wikipedia:Sungai_0",
+          "wikipedia:Rawa_0",
+          "wikipedia:Sungai_Nil_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu danau. Periksa kutipan berikut sebelum memakai jawaban. Danau, tasik, telaga, atau situ () adalah daerah perairan yang terbentuk secara alami, berupa basin air yang sangat luas. Danau adalah cekungan besar di permukaan bumi yang digenangi oleh air bisa tawar ataupun asin yang seluruh cekungan tersebut dikelilingi oleh daratan. Danau rata-rata memiliki kedalaman yang dangkal dan airnya berasal dari berbagai macam sumber seperti mata air, air tanah, air sungai, dan air hujan. Kebanyakan danau adalah air tawar dan juga banyak berada di belahan bumi utara pada ketinggian yang lebih atas. Sebuah danau periglasial adalah danau yang di salah satunya terbentuk lapisan es, atau gletser, es ini menutupi aliran air keluar danau. Great Lakes di Amerika Utara juga memiliki asal dari zaman es.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Danau_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Danau, Apa itu danau dan dari sumber apa airnya berasal? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Danau adalah cekungan besar yang digenangi air tawar atau asin dan dikelilingi daratan.",
+          "Air danau berasal dari mata air, air tanah, air sungai, dan air hujan.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Danau_0",
+          "wikipedia:Alam_1850",
+          "wikipedia:Danau_370",
+          "wikipedia:Air_0",
+          "wikipedia:Danau_Tanganyika_0",
+          "wikipedia:Sungai_0",
+          "wikipedia:Air_4440",
+          "wikipedia:Hidrologi_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu danau. Periksa kutipan berikut sebelum memakai jawaban. Danau, tasik, telaga, atau situ () adalah daerah perairan yang terbentuk secara alami, berupa basin air yang sangat luas. Danau adalah cekungan besar di permukaan bumi yang digenangi oleh air bisa tawar ataupun asin yang seluruh cekungan tersebut dikelilingi oleh daratan. Danau rata-rata memiliki kedalaman yang dangkal dan airnya berasal dari berbagai macam sumber seperti mata air, air tanah, air sungai, dan air hujan. Kebanyakan danau adalah air tawar dan juga banyak berada di belahan bumi utara pada ketinggian yang lebih atas. Sebuah danau periglasial adalah danau yang di salah satunya terbentuk lapisan es, atau gletser, es ini menutupi aliran air keluar danau. Great Lakes di Amerika Utara juga memiliki asal dari zaman es. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Danau_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gravitasi, Apa yang saling tarik-menarik karena gravitasi dan bagaimana efeknya jika jarak objek semakin jauh?",
+        "required_claims": [
+          "Hal yang memiliki massa atau energi saling tarik-menarik.",
+          "Efek gravitasi semakin melemah ketika jarak objek semakin jauh."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gravitasi_0",
+          "wikipedia:Listrik_1850",
+          "wikipedia:Orbit_0",
+          "wikipedia:Pesawat_terbang_5920",
+          "wikipedia:Muatan_listrik_370",
+          "wikipedia:Medan_gravitasi_0",
+          "wikipedia:Listrik_1110",
+          "wikipedia:Laju_cahaya_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa yang saling tarik-menarik karena gravitasi. Periksa kutipan berikut sebelum memakai jawaban. Gravitasi adalah fenomena alam di mana semua hal yang memiliki massa atau energi di alam semesta—termasuk planet, bintang, galaksi, dan bahkan cahaya—saling tarik-menarik satu sama lain. Di bumi, gravitasi menyebabkan benda fisik memiliki berat, gravitasi Bulan menyebabkan air laut pasang laut, dan gravitasi matahari mengakibatkan planet dan beragam objek lainnya berada pada orbitnya masing-masing tata surya. Gaya gravitasi dari materi di ruang angkasa yang ada di alam semesta menyebabkan materi tersebut mulai berkumpul, membentuk bintang dan menyebabkan bintang-bintang tersebut berkumpul membentuk galaksi sehingga dapat dikatakan struktur berskala besar dalam alam semesta diciptakan oleh gravitasi. Gravitasi memiliki bentang nilai tak terbatas. Walaupun demikian, efeknya akan semakin melemah seiring suatu objek berjarak semakin jauh. Newton menjabarkan gravitasi sebagai sebuah gaya yang menyebabkan dua benda fisik untuk saling tarik-menarik satu sama lainnya, dengan daya yang sebanding dengan massa yang dihasilkan dan berbanding terbalik dengan jarak di antara kedua benda dikuadratkan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gravitasi_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Gravitasi, Apa yang saling tarik-menarik karena gravitasi dan bagaimana efeknya jika jarak objek semakin jauh? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Hal yang memiliki massa atau energi saling tarik-menarik.",
+          "Efek gravitasi semakin melemah ketika jarak objek semakin jauh.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gravitasi_0",
+          "wikipedia:Listrik_1850",
+          "wikipedia:Pesawat_terbang_5920",
+          "wikipedia:Orbit_0",
+          "wikipedia:Muatan_listrik_370",
+          "wikipedia:Medan_gravitasi_0",
+          "wikipedia:Listrik_1110",
+          "wikipedia:Teori_relativitas_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa yang saling tarik-menarik karena gravitasi. Periksa kutipan berikut sebelum memakai jawaban. Gravitasi adalah fenomena alam di mana semua hal yang memiliki massa atau energi di alam semesta—termasuk planet, bintang, galaksi, dan bahkan cahaya—saling tarik-menarik satu sama lain. Di bumi, gravitasi menyebabkan benda fisik memiliki berat, gravitasi Bulan menyebabkan air laut pasang laut, dan gravitasi matahari mengakibatkan planet dan beragam objek lainnya berada pada orbitnya masing-masing tata surya. Gaya gravitasi dari materi di ruang angkasa yang ada di alam semesta menyebabkan materi tersebut mulai berkumpul, membentuk bintang dan menyebabkan bintang-bintang tersebut berkumpul membentuk galaksi sehingga dapat dikatakan struktur berskala besar dalam alam semesta diciptakan oleh gravitasi. Gravitasi memiliki bentang nilai tak terbatas. Walaupun demikian, efeknya akan semakin melemah seiring suatu objek berjarak semakin jauh. Newton menjabarkan gravitasi sebagai sebuah gaya yang menyebabkan dua benda fisik untuk saling tarik-menarik satu sama lainnya, dengan daya yang sebanding dengan massa yang dihasilkan dan berbanding terbalik dengan jarak di antara kedua benda dikuadratkan. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gravitasi_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kromosom, Apa itu kromosom dan apa nama protein pengemas pada eukariota?",
+        "required_claims": [
+          "Kromosom adalah molekul DNA panjang yang mengandung sebagian atau seluruh materi genetik organisme.",
+          "Protein pengemas pada kebanyakan kromosom eukariota disebut histon."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kromosom_0",
+          "wikipedia:Kromosom_740",
+          "wikipedia:Biologi_1110",
+          "wikipedia:Eukariota_370",
+          "wikipedia:Genom_0",
+          "wikipedia:Asam_nukleat_1110",
+          "wikipedia:Eukariota_0",
+          "wikipedia:Ekspresi_gen_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu kromosom. Periksa kutipan berikut sebelum memakai jawaban. Kromosom adalah sebuah molekul DNA panjang yang mengandung sebagian atau seluruh materi genetik suatu organisme. Sebagian besar kromosom pada eukariota memiliki protein pengemas yang disebut histon yang, dibantu oleh protein pendamping, mengikat dan memadatkan molekul DNA untuk menjaga integritasnya. Kromosom-kromosom ini menampilkan struktur tiga dimensi yang kompleks, yang berperan penting dalam regulasi transkripsi. Kromosom biasanya terlihat di bawah mikroskop cahaya hanya selama metafase pada pembelahan sel (ketika semua kromosom berjajar di tengah sel dalam bentuk terpadatkan atau terkondensasi). Sebelum ini terjadi, setiap kromosom diduplikasi (fase S) dan kedua salinan digabungkan oleh sentromer sehingga membentuk struktur berbentuk X (jika sentromer terletak di ekuator) atau membentuk struktur dua lengan (jika sentromer terletak di bagian tepi). Eukariota Setiap kromosom organisme eukariota terdiri dari molekul DNA linier panjang yang terkait dengan protein, membentuk kompleks protein dan DNA yang padat yang disebut kromatin.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kromosom_0",
+          "wikipedia:Kromosom_740"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kromosom, Apa itu kromosom dan apa nama protein pengemas pada eukariota? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Kromosom adalah molekul DNA panjang yang mengandung sebagian atau seluruh materi genetik organisme.",
+          "Protein pengemas pada kebanyakan kromosom eukariota disebut histon.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kromosom_0",
+          "wikipedia:Kromosom_740",
+          "wikipedia:Biologi_1110",
+          "wikipedia:Eukariota_370",
+          "wikipedia:Genom_0",
+          "wikipedia:Asam_nukleat_1110",
+          "wikipedia:Ekspresi_gen_1110",
+          "wikipedia:Eukariota_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu kromosom. Periksa kutipan berikut sebelum memakai jawaban. Kromosom adalah sebuah molekul DNA panjang yang mengandung sebagian atau seluruh materi genetik suatu organisme. Sebagian besar kromosom pada eukariota memiliki protein pengemas yang disebut histon yang, dibantu oleh protein pendamping, mengikat dan memadatkan molekul DNA untuk menjaga integritasnya. Kromosom-kromosom ini menampilkan struktur tiga dimensi yang kompleks, yang berperan penting dalam regulasi transkripsi. Kromosom biasanya terlihat di bawah mikroskop cahaya hanya selama metafase pada pembelahan sel (ketika semua kromosom berjajar di tengah sel dalam bentuk terpadatkan atau terkondensasi). Sebelum ini terjadi, setiap kromosom diduplikasi (fase S) dan kedua salinan digabungkan oleh sentromer sehingga membentuk struktur berbentuk X (jika sentromer terletak di ekuator) atau membentuk struktur dua lengan (jika sentromer terletak di bagian tepi). Eukariota Setiap kromosom organisme eukariota terdiri dari molekul DNA linier panjang yang terkait dengan protein, membentuk kompleks protein dan DNA yang padat yang disebut kromatin. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kromosom_0",
+          "wikipedia:Kromosom_740",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kapasitor, Untuk apa kapasitor digunakan dan bagaimana bahan penyusunnya?",
+        "required_claims": [
+          "Kapasitor menyimpan muatan listrik.",
+          "Kapasitor terdiri dari dua penghantar yang dipisahkan isolator dielektrik."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kapasitor_0",
+          "wikipedia:Aluminium_2590",
+          "wikipedia:Mikrofon_370",
+          "wikipedia:Kapasitor_370",
+          "wikipedia:Kapasitor_1480",
+          "wikipedia:Elektronika_370",
+          "wikipedia:Kapasitor_1850",
+          "wikipedia:Kapasitor_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kapasitor adalah komponen listrik yang digunakan untuk menyimpan muatan listrik. Bahan penyusun kapasitor yaitu dua keping atau dua lembaran penghantar listrik yang dipisahkan menggunakan isolator listrik berupa bahan dielektrik. Masing-masing keping atau lembaran penghantar listrik diberi muatan listrik dalam jumlah yang sama tetapi berlainan jenis, yaitu muatan positif dan muatan negatif. Secara keseluruhan kapasitor sesungguhnya bermuatan netral. Kapasitor dapat dibedakan berdasarkan bahan dielektrik yang digunakan menjadi kapasitor mika, kapasitor kertas, kapasitor keramik, kapasitor elektrolit, dan kapasitor udara.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kapasitor_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kapasitor, Untuk apa kapasitor digunakan dan bagaimana bahan penyusunnya? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Kapasitor menyimpan muatan listrik.",
+          "Kapasitor terdiri dari dua penghantar yang dipisahkan isolator dielektrik.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kapasitor_0",
+          "wikipedia:Mikrofon_370",
+          "wikipedia:Aluminium_2590",
+          "wikipedia:Kapasitor_370",
+          "wikipedia:Kapasitor_1480",
+          "wikipedia:Kapasitor_1850",
+          "wikipedia:Elektronika_370",
+          "wikipedia:Kapasitor_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kapasitor adalah komponen listrik yang digunakan untuk menyimpan muatan listrik. Bahan penyusun kapasitor yaitu dua keping atau dua lembaran penghantar listrik yang dipisahkan menggunakan isolator listrik berupa bahan dielektrik. Masing-masing keping atau lembaran penghantar listrik diberi muatan listrik dalam jumlah yang sama tetapi berlainan jenis, yaitu muatan positif dan muatan negatif. Secara keseluruhan kapasitor sesungguhnya bermuatan netral. Kapasitor dapat dibedakan berdasarkan bahan dielektrik yang digunakan menjadi kapasitor mika, kapasitor kertas, kapasitor keramik, kapasitor elektrolit, dan kapasitor udara. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kapasitor_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Arkeologi, Apa yang dipelajari arkeologi dan apa teknik penelitian khasnya?",
+        "required_claims": [
+          "Arkeologi mempelajari kebudayaan manusia masa lalu melalui data bendawi.",
+          "Teknik khas arkeologi adalah penggalian atau ekskavasi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Arkeologi_0",
+          "wikipedia:Arkeologi_370",
+          "wikipedia:Stratigrafi_1110",
+          "wikipedia:Ilmu_tanah_0",
+          "wikipedia:Arkeologi_1110",
+          "wikipedia:Prasejarah_2590",
+          "wikipedia:Arkeologi_740",
+          "wikipedia:Prasejarah_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Arkeologi adalah ilmu yang mempelajari kebudayaan umat (manusia) masa lalu melalui kajian sistematis atas data bendawi yang ditinggalkan. Kajian sistematis meliputi penemuan, dokumentasi, analisis, nilai-nilai budaya, norma, kebiasaan, hukum adat dan interpretasi data berupa artefak (budaya bendawi, seperti kapak batu dan bangunan candi) dan ekofak (benda lingkungan, seperti batuan, rupa muka bumi, dan fosil) maupun fitur (artefaktual yang tidak dapat dilepaskan dari tempatnya (situs arkeologi). Teknik penelitian yang khas adalah penggalian (ekskavasi) arkeologis, meskipun teknik survei masih dilakukan. Arkeolog adalah sebutan untuk para sarjana, praktisi, atau ahli di bidang arkeologi. Tujuan arkeologi beragam dan menjadi perdebatan yang panjang. Perkembangan terkini juga telah menyaksikan munculnya banyak museum dan kelompok penelitian arkeologi, seperti British Archaeological Association (1844), Romisch-Germanisches Zentralmuseum (1852), Smithsonian Institution, Washington DC (1855), Peabody Museum, Harvard (1866), Egypt Exploration Society.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Arkeologi_0",
+          "wikipedia:Arkeologi_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Arkeologi, Apa yang dipelajari arkeologi dan apa teknik penelitian khasnya? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Arkeologi mempelajari kebudayaan manusia masa lalu melalui data bendawi.",
+          "Teknik khas arkeologi adalah penggalian atau ekskavasi.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Arkeologi_0",
+          "wikipedia:Stratigrafi_1110",
+          "wikipedia:Arkeologi_1110",
+          "wikipedia:Prasejarah_2590",
+          "wikipedia:Prasejarah_740",
+          "wikipedia:Ilmu_tanah_0",
+          "wikipedia:Biologi_2960",
+          "wikipedia:Arsitektur_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Arkeologi adalah ilmu yang mempelajari kebudayaan umat (manusia) masa lalu melalui kajian sistematis atas data bendawi yang ditinggalkan. Kajian sistematis meliputi penemuan, dokumentasi, analisis, nilai-nilai budaya, norma, kebiasaan, hukum adat dan interpretasi data berupa artefak (budaya bendawi, seperti kapak batu dan bangunan candi) dan ekofak (benda lingkungan, seperti batuan, rupa muka bumi, dan fosil) maupun fitur (artefaktual yang tidak dapat dilepaskan dari tempatnya (situs arkeologi). Teknik penelitian yang khas adalah penggalian (ekskavasi) arkeologis, meskipun teknik survei masih dilakukan. Arkeolog adalah sebutan untuk para sarjana, praktisi, atau ahli di bidang arkeologi. Tujuan arkeologi beragam dan menjadi perdebatan yang panjang. Perkembangan terkini juga telah menyaksikan munculnya banyak museum dan kelompok penelitian arkeologi, seperti British Archaeological Association (1844), Romisch-Germanisches Zentralmuseum (1852), Smithsonian Institution, Washington DC (1855), Peabody Museum, Harvard (1866), Egypt Exploration Society. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Arkeologi_0",
+          "wikipedia:Arkeologi_1110",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Psikologi, Apa yang dipelajari psikologi dan apa sebutan orang yang melakukan praktiknya?",
+        "required_claims": [
+          "Psikologi mempelajari perilaku, fungsi mental, dan proses mental manusia melalui prosedur ilmiah.",
+          "Praktisi psikologi disebut psikolog."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Psikologi_0",
+          "wikipedia:Psikologi_1850",
+          "wikipedia:Psikologi_370",
+          "wikipedia:Manusia_4440",
+          "wikipedia:Psikologi_2220",
+          "wikipedia:Psikologi_740",
+          "wikipedia:Psikologi_4070",
+          "wikipedia:Antropologi_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: apa sebutan orang yang melakukan praktiknya. Periksa kutipan berikut sebelum memakai jawaban. Psikologi (serapan dari ) adalah salah satu bidang ilmu pengetahuan dan ilmu terapan yang mempelajari tentang perilaku, fungsi mental, dan proses mental manusia melalui prosedur ilmiah. Seseorang yang melakukan praktik psikologis disebut sebagai psikolog. Para psikolog berusaha untuk memperbaiki kualitas hidup seseorang melalui intervensi tertentu baik pada fungsi mental, perilaku individu maupun kelompok, yang didasari atas proses fisiologis, neurologis, dan psikososial. Etimologi Kata Psikologi berasal dari bahasa Yunani Kuno: psyche (berarti nafas, jiwa, atau budi) dan logos (berarti kata, diskursus, dan ilmu), sehingga secara harfiah, psikologi berarti ilmu yang mempelajari tentang budi. Penyebutan \"ilmu psikologi\" merupakan sebuah kekeliruan yang sering muncul karena kata \"psikologi\" sendiri berarti \"ilmu tentang jiwa\". Psikologi pra-sistematik dimulai ketika manusia mulai melakukan perenungan terhadap keberadaannya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Psikologi_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Psikologi, Apa yang dipelajari psikologi dan apa sebutan orang yang melakukan praktiknya? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Psikologi mempelajari perilaku, fungsi mental, dan proses mental manusia melalui prosedur ilmiah.",
+          "Praktisi psikologi disebut psikolog.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Psikologi_0",
+          "wikipedia:Psikologi_370",
+          "wikipedia:Psikologi_1850",
+          "wikipedia:Manusia_4440",
+          "wikipedia:Psikologi_2220",
+          "wikipedia:Ilmu_sosial_370",
+          "wikipedia:Psikologi_740",
+          "wikipedia:Antropologi_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: apa sebutan orang yang melakukan praktiknya. Periksa kutipan berikut sebelum memakai jawaban. Psikologi (serapan dari ) adalah salah satu bidang ilmu pengetahuan dan ilmu terapan yang mempelajari tentang perilaku, fungsi mental, dan proses mental manusia melalui prosedur ilmiah. Seseorang yang melakukan praktik psikologis disebut sebagai psikolog. Para psikolog berusaha untuk memperbaiki kualitas hidup seseorang melalui intervensi tertentu baik pada fungsi mental, perilaku individu maupun kelompok, yang didasari atas proses fisiologis, neurologis, dan psikososial. Etimologi Kata Psikologi berasal dari bahasa Yunani Kuno: psyche (berarti nafas, jiwa, atau budi) dan logos (berarti kata, diskursus, dan ilmu), sehingga secara harfiah, psikologi berarti ilmu yang mempelajari tentang budi. Penyebutan \"ilmu psikologi\" merupakan sebuah kekeliruan yang sering muncul karena kata \"psikologi\" sendiri berarti \"ilmu tentang jiwa\". Psikologi pra-sistematik dimulai ketika manusia mulai melakukan perenungan terhadap keberadaannya. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Psikologi_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-doc-007",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Geologi, Apa yang dipelajari geologi dan apa sebutan orang yang mempelajarinya?",
+        "required_claims": [
+          "Geologi mempelajari Bumi dan segala isinya.",
+          "Orang yang mempelajari geologi disebut geolog."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Geologi_0",
+          "wikipedia:Ilmu_kebumian_740",
+          "wikipedia:Ilmu_kebumian_0",
+          "wikipedia:Geografi_740",
+          "wikipedia:Ilmu_kebumian_1480",
+          "wikipedia:Ilmu_kebumian_1110",
+          "wikipedia:Geografi_1110",
+          "wikipedia:Ilmu_kebumian_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: apa sebutan orang yang mempelajarinya. Periksa kutipan berikut sebelum memakai jawaban. Geologi adalah salah satu cabang ilmu kebumian yang mempelajari tentang Bumi dan segala isi di dalamnya. Kajian di dalam geologi meliputi sejarah terbentuknya Bumi beserta dengan bahan, struktur dan proses yang menyertainya. Ruang lingkup objek kajian geologi mulai dari sesuatu yang sekecil atom hingga sesuatu yang sebesar benua atau samudra. Pengetahuan geologi digunakan untuk memenuhi berbagai keperluan rumah tangga, konstruksi bangunan, pertambangan hingga rekayasa. Orang yang mempelajari geologi disebut geolog.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Geologi_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v9-hybrid-007",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Geologi, Apa yang dipelajari geologi dan apa sebutan orang yang mempelajarinya? Lalu berikan Population, total Indonesia tahun 2020.",
+        "required_claims": [
+          "Geologi mempelajari Bumi dan segala isinya.",
+          "Orang yang mempelajari geologi disebut geolog.",
+          "Nilai Population, total Indonesia 2020 adalah 274814866.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Geologi_0",
+          "wikipedia:Ilmu_kebumian_0",
+          "wikipedia:Geografi_1110",
+          "wikipedia:Ilmu_kebumian_740",
+          "wikipedia:Ilmu_kebumian_1480",
+          "wikipedia:Ilmu_kebumian_1110",
+          "wikipedia:Hidrologi_0",
+          "wikipedia:Ilmu_kebumian_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: apa sebutan orang yang mempelajarinya. Periksa kutipan berikut sebelum memakai jawaban. Geologi adalah salah satu cabang ilmu kebumian yang mempelajari tentang Bumi dan segala isi di dalamnya. Kajian di dalam geologi meliputi sejarah terbentuknya Bumi beserta dengan bahan, struktur dan proses yang menyertainya. Ruang lingkup objek kajian geologi mulai dari sesuatu yang sekecil atom hingga sesuatu yang sebesar benua atau samudra. Pengetahuan geologi digunakan untuk memenuhi berbagai keperluan rumah tangga, konstruksi bangunan, pertambangan hingga rekayasa. Orang yang mempelajari geologi disebut geolog. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2020): 274814866.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Geologi_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2020 LIMIT 200",
+        "sql_rows": [
+          [
+            "274814866.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2020",
+          "value": "274814866.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "benchmark": "grounded_v2 pilot",
+  "n_items": 12,
+  "versions": [
+    "v6"
+  ],
+  "scoring": "Manual claim-level review required; no lexical proxy or LLM judge is used.",
+  "results": {
+    "v6": [
+      {
+        "qid": "doc-001",
+        "type": "DOC",
+        "question": "Dalam artikel Benzena, bagaimana benzena bereaksi dengan ion asilium, dan produk apa yang dihasilkan?",
+        "required_claims": [
+          "Benzena mengalami substitusi oleh ion asilium.",
+          "Reaksi itu menghasilkan turunan benzena tersubstitusi."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Benzena_2220"
+        ],
+        "sql_result": null,
+        "answer": "cukup nukleofilik sehingga mengalami substitusi oleh ion asilium dan karbokation alkil untuk menghasilkan turunan tersubstitusi. Dalam nitrasi, benzena bereaksi dengan ion nitronium (), yang merupakan elektrofil kuat yang dihasilkan dari reaksi antara asam sulfat dan asam nitrat.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "doc-002",
+        "type": "DOC",
+        "question": "Dalam artikel Laut Tengah, apa arti nama Laut Mediterania, dan di antara wilayah mana laut itu berada?",
+        "required_claims": [
+          "Mediterania berarti daratan atau negeri tengah.",
+          "Laut Tengah terletak di antara Eropa selatan, Afrika utara, dan Asia barat."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Laut_Tengah_0"
+        ],
+        "sql_result": null,
+        "answer": "Laut Tengah, juga disebut Laut Mediterania (\"daratan/negeri tengah\") atau Mare Mediterraneum dalam bahasa Latin (pada zaman Romawi Kuno disebut Mare Internum), adalah laut antarbenua yang terletak antara selatan Eropa, utara Afrika, dan barat Asia, mencakup wilayah seluas 2,5 juta km².",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "doc-003",
+        "type": "DOC",
+        "question": "Dalam artikel Antarktika, di mana benua itu berada, berapa luasnya, dan berapa bagian yang tertutup es?",
+        "required_claims": [
+          "Antarktika meliputi Kutub Selatan.",
+          "Luas Antarktika sekitar 14 juta kilometer persegi.",
+          "Sekitar 98 persen Antarktika tertutup es."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Antarktika_0"
+        ],
+        "sql_result": null,
+        "answer": "Antarktika (, nama tidak baku: Antartika; ) merupakan benua yang meliputi Kutub Selatan di Bumi, hampir seluruhnya terletak di Lingkar Antarktika dan dikelilingi oleh Samudra Pasifik, Samudra Atlantik, dan Samudra Hindia. Sekitar 98% dari Antarktika ditutupi oleh es yang rata-rata ketebalan minimal 1,9 km, seluruh daratan meluas tetapi di bagian utara mencapai Semenanjung Antarktika. Namun, keyakinan akan keberadaan Terra Australis, benua besar di ujung selatan dari dunia telah ada sejak zaman Ptolemeus (abad ke-1 Masehi).",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "doc-004",
+        "type": "DOC",
+        "question": "Dalam artikel Energi gelombang, bagaimana pelampung magnet linier mengubah gerakan ombak menjadi listrik, dan berapa daya satu pelampung?",
+        "required_claims": [
+          "Ombak menggerakkan pelampung naik turun relatif terhadap batang magnet yang ditambatkan ke dasar laut.",
+          "Gerakan relatif tersebut menimbulkan beda potensial dan membangkitkan listrik.",
+          "Satu pelampung dapat menghasilkan daya 250 kilowatt."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Energi_gelombang_0"
+        ],
+        "sql_result": null,
+        "answer": "Energi gelombang adalah jenis energi yang bisa diperoleh dengan memanfaatkan gelombang laut. Saat ombak mencapai pelampung, maka pelampung tersbut akan bergerak naik dan turun secara relatif terhadap batang magnet yang menimbukan beda potensial dan listrik dibangkitkan. Teknologi baru Teknologi terbaru ini menggunakan istilah Permanent Magnet Linear Buoy (bahasa Indonesia: Pelampung Magnet Pemanen Linier). Sistem ini diletakkan kurang lebih satu atau dua mil laut dari pantai, yang disebut sebagai permanent magnet linear generator buoy. Sehingga sheer stres yang diperlukan menjadi kecil.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "doc-005",
+        "type": "DOC",
+        "question": "Dalam artikel Tembaga, untuk apa tembaga digunakan sebagai bahan paduan? Berikan contoh paduan yang disebutkan dalam artikel.",
+        "required_claims": [
+          "Tembaga menjadi konstituen berbagai paduan logam.",
+          "Perak sterling yang mengandung tembaga digunakan dalam perhiasan.",
+          "Kupronikel digunakan untuk perangkat keras laut dan koin.",
+          "Konstantan digunakan dalam pengukur regangan dan termokopel."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Tembaga_0"
+        ],
+        "sql_result": null,
+        "answer": "Tembaga adalah sebuah unsur kimia dengan lambang Cu (dari ) dan nomor atom 29. Tembaga digunakan sebagai konduktor panas dan listrik, sebagai building material, bahan bangunan, dan sebagai konstituen dari berbagai paduan logam, seperti perak sterling yang digunakan dalam perhiasan, kupronikel yang digunakan untuk membuat perangkat keras laut dan koin, serta konstantan yang digunakan dalam pengukur regangan dan termokopel untuk pengukuran suhu. Pada moluska dan krustasea, tembaga merupakan konstituen dari pigmen hemosianin darah, digantikan oleh hemoglobin kompleks besi pada ikan dan vertebrata lainnya. Coper (bahasa Inggris Kuno) dan copper (bahasa Inggris) berasal dari kata tersebut, dan ejaan selanjutnya pertama kali digunakan sekitar tahun 1530.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "doc-006",
+        "type": "DOC",
+        "question": "Dalam artikel Tokelau, apa perubahan status kewarganegaraan warga pada 1 Januari 1949?",
+        "required_claims": [
+          "Warga Tokelau yang sebelumnya merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru pada 1 Januari 1949.",
+          "Mereka masih memegang kewarganegaraan Selandia Baru tersebut."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Tokelau_1110"
+        ],
+        "sql_result": null,
+        "answer": "Ketika Undang-Undang Kewarganegaraan Inggris dan Selandia Baru 1948 mulai berlaku pada tanggal 1 Januari 1949, warga Tokelau yang merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru; status yang masih mereka pegang. Pada tanggal 11 November 2004, Tokelau dan Selandia Baru mengambil langkah untuk merumuskan perjanjian yang akan mengubah Tokelau dari wilayah yang tidak berpemerintahan sendiri menjadi negara berpemerintahan sendiri di asosiasi bebas dengan Selandia Baru.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "hybrid-001",
+        "type": "HYBRID",
+        "question": "Dalam artikel Benzena, jelaskan bagaimana reaksi benzena dengan ion asilium menghasilkan produk tersubstitusi, lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Benzena mengalami substitusi oleh ion asilium.",
+          "Reaksi itu menghasilkan turunan benzena tersubstitusi.",
+          "Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Benzena_2220"
+        ],
+        "sql_result": {
+          "label": "Gini index Indonesia 2024",
+          "value": "34.9"
+        },
+        "answer": "cukup nukleofilik sehingga mengalami substitusi oleh ion asilium dan karbokation alkil untuk menghasilkan turunan tersubstitusi. Contoh reaksi ini yang paling banyak dipraktikkan adalah etilasi benzena. Nilai hasil SQL: Gini index Indonesia 2024: 34.9.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "hybrid-002",
+        "type": "HYBRID",
+        "question": "Dalam artikel Laut Tengah, ringkas arti nama dan letak Laut Mediterania, lalu berikan nilai Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Mediterania berarti daratan atau negeri tengah.",
+          "Laut Tengah berada di antara Eropa selatan, Afrika utara, dan Asia barat.",
+          "Akses listrik Indonesia tahun 2024 tercatat 99.9 persen."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Laut_Tengah_0"
+        ],
+        "sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "answer": "Laut Tengah, juga disebut Laut Mediterania (\"daratan/negeri tengah\") atau Mare Mediterraneum dalam bahasa Latin (pada zaman Romawi Kuno disebut Mare Internum), adalah laut antarbenua yang terletak antara selatan Eropa, utara Afrika, dan barat Asia, mencakup wilayah seluas 2,5 juta km². Nilai hasil SQL: Access to electricity (% of population), Indonesia 2024: 99.9.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "hybrid-003",
+        "type": "HYBRID",
+        "question": "Dalam artikel Antarktika, sebutkan lokasi dan luas benua itu, lalu berikan Maternal mortality ratio Indonesia tahun 2023.",
+        "required_claims": [
+          "Antarktika meliputi Kutub Selatan.",
+          "Luas Antarktika sekitar 14 juta kilometer persegi.",
+          "Maternal mortality ratio Indonesia tahun 2023 adalah 140.0 per 100,000 live births."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Antarktika_0"
+        ],
+        "sql_result": {
+          "label": "Maternal mortality ratio Indonesia 2023 (per 100,000 live births)",
+          "value": "140.0"
+        },
+        "answer": "Antarktika (, nama tidak baku: Antartika; ) merupakan benua yang meliputi Kutub Selatan di Bumi, hampir seluruhnya terletak di Lingkar Antarktika dan dikelilingi oleh Samudra Pasifik, Samudra Atlantik, dan Samudra Hindia. Dengan luas 14.0 juta km2 (5.4 juta sq mi), Antarktika adalah benua terluas kelima setelah Eurasia, Afrika, Amerika Utara, dan Amerika Selatan. Nilai hasil SQL: Maternal mortality ratio Indonesia 2023 (per 100,000 live births): 140.0.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "hybrid-004",
+        "type": "HYBRID",
+        "question": "Dalam artikel Energi gelombang, terangkan cara pelampung magnet linier membangkitkan listrik dari ombak dan daya yang dihasilkan satu pelampung; lalu berikan Adolescent fertility rate Indonesia tahun 2024.",
+        "required_claims": [
+          "Ombak menggerakkan pelampung naik turun relatif terhadap batang magnet yang ditambatkan ke dasar laut.",
+          "Gerakan relatif itu menghasilkan beda potensial dan listrik; satu pelampung dapat menghasilkan 250 kilowatt.",
+          "Adolescent fertility rate Indonesia tahun 2024 adalah 25.646 births per 1,000 women ages 15-19."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Energi_gelombang_0"
+        ],
+        "sql_result": {
+          "label": "Adolescent fertility rate Indonesia 2024 (births per 1,000 women ages 15-19)",
+          "value": "25.646"
+        },
+        "answer": "Energi gelombang adalah jenis energi yang bisa diperoleh dengan memanfaatkan gelombang laut. Saat ombak mencapai pelampung, maka pelampung tersbut akan bergerak naik dan turun secara relatif terhadap batang magnet yang menimbukan beda potensial dan listrik dibangkitkan. Cara kerja Sistem pelampung ini dapat menghasilkan daya hanya dengan mengapungkannya di permukaan lautan yang bergelombang. Teknologi baru Teknologi terbaru ini menggunakan istilah Permanent Magnet Linear Buoy (bahasa Indonesia: Pelampung Magnet Pemanen Linier). Hal ini akan mengakibatkan berkumpulnya ikan dan binatang laut lain. Nilai hasil SQL: Adolescent fertility rate Indonesia 2024 (births per 1,000 women ages 15-19): 25.646.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "hybrid-005",
+        "type": "HYBRID",
+        "question": "Dalam artikel Tembaga, apa contoh penggunaan tembaga dalam paduan logam, lalu berikan nilai ekspor barang dan jasa Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Tembaga menjadi bahan berbagai paduan.",
+          "Perak sterling yang mengandung tembaga digunakan dalam perhiasan.",
+          "Kupronikel digunakan untuk perangkat keras laut dan koin.",
+          "Konstantan digunakan dalam pengukur regangan dan termokopel.",
+          "Ekspor barang dan jasa Indonesia tahun 2024 tercatat sekitar US$311510024778.67."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Tembaga_0"
+        ],
+        "sql_result": {
+          "label": "Exports of goods and services, Indonesia 2024 (current US$)",
+          "value": "311510024778.671"
+        },
+        "answer": "Tembaga adalah sebuah unsur kimia dengan lambang Cu (dari ) dan nomor atom 29. Tembaga digunakan sebagai konduktor panas dan listrik, sebagai building material, bahan bangunan, dan sebagai konstituen dari berbagai paduan logam, seperti perak sterling yang digunakan dalam perhiasan, kupronikel yang digunakan untuk membuat perangkat keras laut dan koin, serta konstantan yang digunakan dalam pengukur regangan dan termokopel untuk pengukuran suhu. Pada moluska dan krustasea, tembaga merupakan konstituen dari pigmen hemosianin darah, digantikan oleh hemoglobin kompleks besi pada ikan dan vertebrata lainnya. Nilai hasil SQL: Exports of goods and services, Indonesia 2024 (current US$): 311510024778.671.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "hybrid-006",
+        "type": "HYBRID",
+        "question": "Dalam artikel Tokelau, jelaskan bagaimana warga Tokelau memperoleh kewarganegaraan Selandia Baru, lalu berikan GDP per capita Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Warga Tokelau yang sebelumnya merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru pada 1 Januari 1949.",
+          "Mereka masih memegang kewarganegaraan Selandia Baru tersebut.",
+          "GDP per capita Indonesia tahun 2024 tercatat sekitar US$4925.44."
+        ],
+        "evidence_chunk_ids": [
+          "wikipedia:Tokelau_1110"
+        ],
+        "sql_result": {
+          "label": "GDP per capita, Indonesia 2024 (current US$)",
+          "value": "4925.43644992666"
+        },
+        "answer": "Selandia Baru. Ketika Undang-Undang Kewarganegaraan Inggris dan Selandia Baru 1948 mulai berlaku pada tanggal 1 Januari 1949, warga Tokelau yang merupakan subyek Inggris memperoleh kewarganegaraan Selandia Baru; status yang masih mereka pegang. Pengulangan referendum berlangsung pada 20–24 Oktober 2007, sekali lagi gagal menyetujui pemerintahan sendiri. Nilai hasil SQL: GDP per capita, Indonesia 2024 (current US$): 4925.43644992666.",
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

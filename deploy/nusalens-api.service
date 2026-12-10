@@ -1,0 +1,24 @@
+[Unit]
+Description=NusaLens authenticated API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nusalens
+Group=nusalens
+WorkingDirectory=/opt/nusalens
+EnvironmentFile=/etc/nusalens/api.env
+ExecStart=/opt/nusalens/.venv/bin/uvicorn nusalens.api.app:app --host 127.0.0.1 --port 8000 --workers 1 --no-access-log --timeout-keep-alive 5
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/nusalens/data /opt/nusalens/reports
+UMask=0077
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

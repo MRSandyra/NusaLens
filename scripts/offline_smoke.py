@@ -1,6 +1,6 @@
 """Validate the lightweight, read-only NusaLens review surface.
 
-This intentionally does not start Docker, contact Ollama, load models, read datasets, or rerun
+This intentionally does not start Docker, contact Ollama, load models, load corpus data, or rerun
 benchmarks.  It checks that the CLI can be imported, checked-in YAML configuration is coherent,
 stored evaluation evidence is readable and remains byte-for-byte unchanged, and API dependency
 failure states fail closed.
@@ -8,7 +8,6 @@ failure states fail closed.
 from __future__ import annotations
 
 import contextlib
-import asyncio
 import hashlib
 import importlib.util
 import io
@@ -17,7 +16,6 @@ import sys
 from pathlib import Path
 from unittest.mock import patch
 
-import httpx
 from typer.testing import CliRunner
 import yaml
 
@@ -28,6 +26,13 @@ sys.path.insert(0, str(ROOT / "src"))
 EVIDENCE_PATHS = (
     ROOT / "reports" / "raw" / "05_retrieval_summary.json",
     ROOT / "reports" / "raw" / "09_e2e_eval.json",
+    ROOT / "reports" / "raw" / "38_grounded_v10_holdout_v8.json",
+    ROOT / "reports" / "raw" / "40_abstain_gate_v8_final.json",
+    ROOT / "reports" / "raw" / "39_completeness_v8_final.json",
+    ROOT / "reports" / "raw" / "50_public_v2_v11_full.json",
+    ROOT / "reports" / "raw" / "51_public_completeness_v11.json",
+    ROOT / "eval" / "public_v2_holdout.jsonl",
+    ROOT / "eval" / "public_v2_holdout.meta.json",
 )
 
 
@@ -52,7 +57,19 @@ def _check_cli_and_config() -> None:
     if settings.config_dir != ROOT / "config":
         raise RuntimeError("application settings resolved an unexpected config directory")
     for role in ("router", "text2sql", "synthesizer", "judge"):
-        if not load_prompt(role, active_version(role)).get("template"):
+        version = active_version(role)
+        if role == "synthesizer" and version in {"v7", "v8", "v11"}:
+            from nusalens.agents.synthesizer import synthesize
+
+            result = synthesize("Apa itu aksara?", [{
+                "chunk_id": "wikipedia:Aksara_0",
+                "title": "Aksara",
+                "text": "Aksara adalah sistem simbol visual untuk mengungkapkan unsur bahasa.",
+            }])
+            if result.abstained or "Aksara" not in result.answer or not result.citations:
+                raise RuntimeError("active synthesizer failed its deterministic smoke check")
+            continue
+        if not load_prompt(role, version).get("template"):
             raise RuntimeError(f"active prompt is invalid for role={role}")
 
 
@@ -70,42 +87,68 @@ def _check_recorded_evidence_is_read_only() -> dict:
     if exit_code != 0:
         raise RuntimeError(f"recorded-evidence verification exited {exit_code}")
     summary = json.loads(stdout.getvalue())
-    evidence = summary["evidence_coverage"]
-    if evidence["production_gate"] != "NOT_MET" or evidence["target_met"] is not False:
-        raise RuntimeError("recorded evidence no longer discloses the unmet production gate")
-    if abs(float(evidence["fact_coverage_doc_hybrid"]) - 0.6859903381642511) > 1e-12:
-        raise RuntimeError("recorded fact coverage differs from the reviewed 68.6% evidence")
+    if summary.get('candidate') == 'v11':
+        if summary['measured_gate'] != 'PASS' or summary['public_production_gate'] != 'NOT_MET':
+            raise RuntimeError('current measured/public gate status differs from reviewed scope')
+        after = {path: _sha256(path) for path in EVIDENCE_PATHS}
+        if after != before:
+            raise RuntimeError('stored evaluation artifacts changed during verification')
+        return summary
+    evidence = summary["final_holdout"]
+    gate = summary["measured_quality_gate"]
+    if gate["status"] != "PASS":
+        raise RuntimeError("recorded final benchmark does not pass its measured quality gate")
+    if abs(float(evidence["fact_coverage"]) - 1.0) > 1e-12:
+        raise RuntimeError("recorded fact coverage differs from the reviewed final evidence")
+    if evidence["unsupported_claim_answers"] != 0 or evidence["complete_answers"] != 10:
+        raise RuntimeError("recorded claim-safety or answer-completeness evidence changed")
+    if summary["abstention"]["correctly_abstained"] != 15 or summary["abstention"]["total"] != 15:
+        raise RuntimeError("recorded abstention evidence differs from the reviewed 15/15 result")
     after = {path: _sha256(path) for path in EVIDENCE_PATHS}
     if after != before:
         raise RuntimeError("recorded evaluation artifacts changed during verification")
-    return evidence
+    return summary
 
 
-async def _check_failure_states() -> None:
+def _check_failure_states() -> None:
     import nusalens.api.app as api
+    from fastapi import HTTPException
 
     api._request_log.clear()
     unavailable = {"database": "unavailable", "migrations": "unavailable", "index": "unavailable", "ollama": "unavailable"}
     with patch.object(api, "readiness", return_value=unavailable):
-        transport = httpx.ASGITransport(app=api.app)
-        async with httpx.AsyncClient(transport=transport, base_url="http://testserver") as client:
-            health = await client.get("/health")
-            ask = await client.post("/ask", json={"question": "Apa itu kemiskinan?"})
-    if health.status_code != 200 or health.json().get("status") != "degraded":
-        raise RuntimeError("health endpoint did not disclose unavailable dependencies")
-    if ask.status_code != 503 or "ollama=unavailable" not in ask.json().get("detail", ""):
+        health = api.health()
+        if health.status != "degraded":
+            raise RuntimeError("health endpoint did not disclose unavailable dependencies")
+        try:
+            api.ask(api.AskRequest(question="Apa itu kemiskinan?"))
+        except HTTPException as exc:
+            ask_status, ask_detail = exc.status_code, str(exc.detail)
+        else:
+            raise RuntimeError("ask endpoint did not fail closed for unavailable dependencies")
+    if ask_status != 503 or "ollama=unavailable" not in ask_detail:
         raise RuntimeError("ask endpoint did not fail closed for unavailable dependencies")
 
 
 def main() -> int:
     _check_cli_and_config()
-    evidence = _check_recorded_evidence_is_read_only()
-    asyncio.run(_check_failure_states())
+    summary = _check_recorded_evidence_is_read_only()
+    _check_failure_states()
+    if summary.get('candidate') == 'v11':
+        print(json.dumps({'status':'OK', 'scope':'offline recorded-evidence and API handler checks',
+                          'reference_phrase_coverage':summary['reference_phrase_coverage'],
+                          'measured_quality_gate':summary['measured_gate'],
+                          'public_production_gate':summary['public_production_gate'],
+                          'artifacts_changed':False},indent=2))
+        return 0
+    evidence = summary["final_holdout"]
     print(json.dumps({
         "status": "OK",
-        "scope": "offline smoke; no Docker, Ollama, model, dataset, or benchmark run",
-        "fact_coverage_doc_hybrid": evidence["fact_coverage_doc_hybrid"],
-        "production_gate": evidence["production_gate"],
+        "scope": "offline smoke; stored artifact and dataset digest checks; no service, model, or benchmark run",
+        "fact_coverage": evidence["fact_coverage"],
+        "complete_answer_rate": evidence["complete_answer_rate"],
+        "production_gate": summary["production_gate"]["status"],
+        "measured_quality_gate": summary["measured_quality_gate"]["status"],
         "artifacts_changed": False,
     }, indent=2))
     return 0

@@ -9,7 +9,7 @@ services:
       POSTGRES_PASSWORD: nusalens
       POSTGRES_DB: nusalens
     ports:
-      - "55433:5432"
+      - "${DB_BIND_HOST:-127.0.0.1}:${DB_PORT:-55433}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     command: ["postgres", "-c", "shared_buffers=256MB"]

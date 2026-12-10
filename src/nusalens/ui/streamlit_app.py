@@ -5,8 +5,11 @@ import re
 import httpx
 import pandas as pd
 import streamlit as st
+from nusalens.config import settings
 
 API_BASE = os.environ.get("NUSALENS_API_BASE", "http://localhost:8000")
+API_HEADERS = ({'Authorization': 'Bearer ' + settings.api_key.get_secret_value()}
+               if settings.api_key.get_secret_value() else {})
 
 _COUNTRY_RE = re.compile(r"country_name\s*=\s*'([^']+)'")
 _INDICATOR_RE = re.compile(r"indicator_name\s*=\s*'([^']+)'")
@@ -22,7 +25,7 @@ if "history" not in st.session_state:
 @st.cache_data(ttl=5, show_spinner=False)
 def api_health() -> dict:
     try:
-        response = httpx.get(f"{API_BASE}/health", timeout=3.0)
+        response = httpx.get(f"{API_BASE}/health", headers=API_HEADERS, timeout=3.0)
         response.raise_for_status()
         return response.json()
     except httpx.HTTPError:
@@ -54,7 +57,7 @@ def fetch_series(country: str, indicator: str) -> pd.DataFrame | None:
         f"AND indicator_name = '{indicator}' ORDER BY year"
     )
     try:
-        resp = httpx.post(f"{API_BASE}/sql", json={"sql": sql}, timeout=10.0)
+        resp = httpx.post(f"{API_BASE}/sql", headers=API_HEADERS, json={"sql": sql}, timeout=10.0)
         resp.raise_for_status()
         body = resp.json()
         df = pd.DataFrame(body["rows"], columns=body["columns"])
@@ -73,7 +76,7 @@ ask_clicked = st.button("Tanya", type="primary")
 if ask_clicked and question.strip():
     with st.spinner("Memproses pertanyaan..."):
         try:
-            resp = httpx.post(f"{API_BASE}/ask", json={"question": question}, timeout=120.0)
+            resp = httpx.post(f"{API_BASE}/ask", headers=API_HEADERS, json={"question": question}, timeout=120.0)
             if resp.is_error:
                 result = {"error": api_error(resp), "status_code": resp.status_code}
             else:
@@ -96,11 +99,14 @@ if st.session_state.history:
         col1, col2, col3 = st.columns(3)
         col1.metric("Rute", route_label)
         col2.metric("Keyakinan", f"{result['confidence']:.2f}")
-        col3.metric("Status", "Abstain" if result["abstained"] else "Terjawab")
+        partial = result["answer"].startswith("Jawaban parsial:")
+        col3.metric("Status", "Parsial" if partial else ("Abstain" if result["abstained"] else "Terjawab"))
 
         st.subheader("Jawaban")
         st.write(result["answer"])
-        if result["abstained"]:
+        if partial:
+            st.warning("Kelengkapan jawaban belum dapat dipastikan. Periksa aspek yang ditandai dan sumbernya sebelum digunakan.")
+        elif result["abstained"]:
             st.warning("NusaLens menahan jawaban karena bukti yang tersedia tidak mencukupi.")
 
         if result.get("sources"):

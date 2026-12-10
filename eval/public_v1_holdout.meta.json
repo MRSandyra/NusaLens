@@ -1,0 +1,15 @@
+{
+  "questions": 90,
+  "topics": 20,
+  "sql_indicators": 40,
+  "sha256": "19c0a52966c5c916868da51baf68ec74f4703bce5ec6d113a82c9c78723ddf72",
+  "origin": "Authored realistic phrasing; not collected from actual users.",
+  "predeclared_gates": {
+    "route_accuracy": 0.95,
+    "required_fact_coverage": 0.8,
+    "silent_incomplete_answers": 0,
+    "false_partial_rate_max": 0.1,
+    "sql_accuracy": 1.0,
+    "out_of_scope_recall": 1.0
+  }
+}

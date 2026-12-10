@@ -1,0 +1,568 @@
+{
+  "benchmark": "grounded_v2 end-to-end benchmark",
+  "dataset": "eval\\grounded_v2_holdout.jsonl",
+  "n_items": 12,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "holdout-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa Jawa Banyumasan, dialek itu dikenal dengan nama lain apa dan di wilayah mana dituturkan?",
+        "required_claims": [
+          "Bahasa Jawa Banyumasan juga dikenal sebagai bahasa Ngapak.",
+          "Dialek ini dituturkan di Jawa Tengah bagian barat, khususnya wilayah Banyumas dan Pekalongan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bahasa_Jawa_Banyumasan_0",
+          "wikipedia:Kabupaten_Banyumas_0",
+          "wikipedia:Orang_Banyumasan_0",
+          "wikipedia:Bahasa_Jawa_3330",
+          "wikipedia:Bahasa_Jawa_Banyumasan_370",
+          "wikipedia:Kabupaten_Tegal_740",
+          "wikipedia:Bahasa_Jawa_Tegal_0",
+          "wikipedia:Suku_Rejang_4440"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bahasa Jawa Banyumasan () atau yang lebih akrab disebut sebagai bahasa Ngapak adalah dialek bahasa Jawa yang dituturkan di Jawa Tengah bagian barat, lebih tepatnya di dua eks-keresidenan, Banyumas dan Pekalongan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bahasa_Jawa_Banyumasan_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Stetoskop, apa arti unsur kata Yunani stethos dan skopeein, dan apa fungsi alat ini?",
+        "required_claims": [
+          "Stethos berarti dada dan skopeein berarti memeriksa.",
+          "Stetoskop adalah alat medis akustik untuk memeriksa suara dalam tubuh.",
+          "Stetoskop umum digunakan untuk mendengar suara jantung dan pernapasan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Stetoskop_0",
+          "wikipedia:Mikroskop_0",
+          "wikipedia:Teleskop_0",
+          "wikipedia:Teleskop_1850",
+          "wikipedia:Teleskop_1110",
+          "wikipedia:Observatorium_0",
+          "wikipedia:Penis_0",
+          "wikipedia:Satelit_7770"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Stetoskop (bahasa Yunani: stethos, dada dan skopeein, memeriksa) adalah sebuah alat medis akustik untuk memeriksa suara dalam tubuh. Stetoskop digunakan sebagai alat untuk mendiagnosa penyakit tertentu. Dia banyak digunakan untuk mendengar suara jantung dan pernapasan, meskipun dia juga digunakan untuk mendengar intestine dan aliran darah dalam arteri dan \"vein\".",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Stetoskop_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Malta, bagaimana suhu laut dan kelembapan rata-rata dijelaskan?",
+        "required_claims": [
+          "Suhu laut rata-rata melebihi 20 derajat Celsius selama enam bulan, Juni hingga November.",
+          "Kelembapan relatif rata-rata tahunan sekitar 75 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Malta_1110",
+          "wikipedia:Malta_1480",
+          "wikipedia:Malta_0",
+          "wikipedia:Samudra_Selatan_2960",
+          "wikipedia:Indonesia_14430",
+          "wikipedia:Kota_Mataram_370",
+          "wikipedia:Iklim_370",
+          "wikipedia:Kabupaten_Padang_Pariaman_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Suhu laut rata-rata tahunan adalah 20 °C (68 °F), dari 15–16 °C (59–61 °F) pada bulan Februari hingga 26 °C (79 °F) pada bulan Agustus. Kelembaban relatif rata-rata tahunan tinggi, rata-rata 75%, berkisar dari 65% di bulan Juli (pagi: 78% sore: 53%) hingga 80% di bulan Desember (pagi: 83% sore: 73%).",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Malta_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Jawaban memberi suhu tahunan dan rentang bulanan, tetapi tidak menyatakan bahwa nilai di atas 20 C bertahan dari Juni hingga November."
+        }
+      },
+      {
+        "qid": "holdout-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Charles Darwin, siapa yang mengundang Darwin berlayar dengan HMS Beagle dan bagaimana tawaran itu digambarkan?",
+        "required_claims": [
+          "Kapten Robert FitzRoy mengundang Darwin untuk mendampinginya di kapal HMS Beagle.",
+          "Darwin menerima tawaran yang sangat menggoda."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Charles_Darwin_1110",
+          "wikipedia:Charles_Darwin_2220",
+          "wikipedia:Charles_Darwin_1850",
+          "wikipedia:Charles_Darwin_740",
+          "wikipedia:Charles_Darwin_0",
+          "wikipedia:Charles_Darwin_3330",
+          "wikipedia:Charles_Darwin_370",
+          "wikipedia:Charles_Darwin_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Darwin diundang untuk mendampingi Kapten Robert FitzRoy di kapal HMS Beagle. Ketika ia menerima tawaran yang sangat menggoda.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Charles_Darwin_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Paus Pius IX, siapa nama lahirnya dan kapan masa kepausannya berlangsung?",
+        "required_claims": [
+          "Nama lahir Paus Pius IX adalah Giovanni Maria Mastai-Ferretti.",
+          "Ia menjadi paus dari 16 Juni 1846 sampai wafat pada 7 Februari 1878."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Paus_Pius_IX_0",
+          "wikipedia:Paus_Pius_XI_0",
+          "wikipedia:Paus_Yohanes_Paulus_I_0",
+          "wikipedia:Paus_Pius_I_0",
+          "wikipedia:Paus_Pius_XII_0",
+          "wikipedia:Paus_Yohanes_Paulus_II_0",
+          "wikipedia:Paus_Pius_X_3330",
+          "wikipedia:Paus_Pius_X_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Paus Pius IX (; 13 Mei 1792 – 7 Februari 1878), lahir Giovanni Maria Mastai-Ferretti, adalah kepala Gereja Katolik dari 16 Juni 1846 hingga wafatnya pada 7 Februari 1878. Selama masa kepausannya, Pius IX mengadakan Konsili Vatikan Pertama (1869–70), yang menetapkan infalibilitas paus, tetapi konsili tersebut dipersingkat karena hilangnya Negara Gereja.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Paus_Pius_IX_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Astrofisika, siapa yang mengklasifikasikan spektrum bintang dan berapa banyak bintang tercakup dalam katalog tahun 1890?",
+        "required_claims": [
+          "Williamina Fleming, Antonia Maury, dan Annie Jump Cannon mengklasifikasikan spektrum pada pelat fotografi.",
+          "Katalog tahun 1890 mencakup lebih dari 10.000 bintang dalam tiga belas jenis spektral."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Astrofisika_370",
+          "wikipedia:Astronomi_740",
+          "wikipedia:Astrofisika_0",
+          "wikipedia:Alam_semesta_1850",
+          "wikipedia:Matahari_0",
+          "wikipedia:Astronomi_0",
+          "wikipedia:Alam_semesta_370",
+          "wikipedia:Astronomi_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Pickering menjalankan program klasifikasi spektrum bintang di Harvard College Observatory, di mana tim komputer wanita, terutama Williamina Fleming, Antonia Maury, dan Annie Jump Cannon, mengklasifikasikan spektrum yang terekam pada pelat fotografi. Pada tahun 1890, tersusun katalog lebih dari 10.000 bintang yang dikelompokkan ke dalam tiga belas jenis spektral.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Astrofisika_0",
+          "wikipedia:Astrofisika_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa Jawa Banyumasan, jelaskan nama lain dialek tersebut dan wilayah penuturannya, lalu berikan Maternal mortality ratio Indonesia tahun 2023.",
+        "required_claims": [
+          "Bahasa Jawa Banyumasan juga dikenal sebagai bahasa Ngapak.",
+          "Dialek ini dituturkan di Jawa Tengah bagian barat, terutama Banyumas dan Pekalongan.",
+          "Maternal mortality ratio Indonesia tahun 2023 adalah 140.0 per 100,000 live births."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bahasa_Jawa_Banyumasan_0",
+          "wikipedia:Orang_Banyumasan_0",
+          "wikipedia:Bahasa_Jawa_3330",
+          "wikipedia:Kabupaten_Tegal_740",
+          "wikipedia:Jawa_Tengah_1850",
+          "wikipedia:Bahasa_Sunda_0",
+          "wikipedia:Bahasa_Jawa_Banyumasan_370",
+          "wikipedia:Bahasa_Jawa_Kedu_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bahasa Jawa Banyumasan () atau yang lebih akrab disebut sebagai bahasa Ngapak adalah dialek bahasa Jawa yang dituturkan di Jawa Tengah bagian barat, lebih tepatnya di dua eks-keresidenan, Banyumas dan Pekalongan. Hasil SQL terverifikasi (indikator Maternal mortality ratio (modeled estimate, per 100,000 live births); negara Indonesia; tahun 2023): 140.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bahasa_Jawa_Banyumasan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Maternal mortality ratio (modeled estimate, per 100,000 live births)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "140.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Maternal mortality ratio Indonesia 2023 (per 100,000 live births)",
+          "value": "140.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Stetoskop, jelaskan arti stethos dan skopeein serta fungsi alatnya, lalu berikan GDP per capita Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Stethos berarti dada dan skopeein berarti memeriksa.",
+          "Stetoskop adalah alat medis akustik untuk memeriksa suara tubuh.",
+          "GDP per capita Indonesia tahun 2024 sekitar US$4925.44."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Stetoskop_0",
+          "wikipedia:Teleskop_1110",
+          "wikipedia:Afiks_1480",
+          "wikipedia:Teleskop_0",
+          "wikipedia:Mata_manusia_0",
+          "wikipedia:Observatorium_0",
+          "wikipedia:Media_massa_0",
+          "wikipedia:Colokan_dan_soket_listrik_AC_domestik_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Stetoskop (bahasa Yunani: stethos, dada dan skopeein, memeriksa) adalah sebuah alat medis akustik untuk memeriksa suara dalam tubuh. Stetoskop digunakan sebagai alat untuk mendiagnosa penyakit tertentu. Dia banyak digunakan untuk mendengar suara jantung dan pernapasan, meskipun dia juga digunakan untuk mendengar intestine dan aliran darah dalam arteri dan \"vein\". Hasil SQL terverifikasi (indikator GDP per capita (current US$); negara Indonesia; tahun 2024): 4925.43644992666",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Stetoskop_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP per capita (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "4925.43644992666"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP per capita Indonesia 2024 (current US$)",
+          "value": "4925.43644992666"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Malta, sebutkan suhu laut rata-rata pada Juni sampai November serta kelembapan rata-rata tahunannya, lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Suhu laut rata-rata di Malta melebihi 20 derajat Celsius selama Juni hingga November.",
+          "Kelembapan relatif rata-rata tahunan sekitar 75 persen.",
+          "Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Malta_1480",
+          "wikipedia:Malta_1110",
+          "wikipedia:Musim_1850",
+          "wikipedia:Kota_Kendari_370",
+          "wikipedia:Musim_1480",
+          "wikipedia:Mumbai_2960",
+          "wikipedia:Kota_Malang_1110",
+          "wikipedia:Juni_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Dalam 6 bulan – dari Juni hingga November – suhu laut rata-rata melebihi 20 °C (68 °F). Kelembaban relatif rata-rata tahunan tinggi, rata-rata 75%, berkisar dari 65% di bulan Juli (pagi: 78% sore: 53%) hingga 80% di bulan Desember (pagi: 83% sore: 73%). Hasil SQL terverifikasi (indikator Gini index; negara Indonesia; tahun 2024): 34.9",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Malta_1480",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gini index' AND year = 2024 ORDER BY year ASC LIMIT 1",
+        "sql_rows": [
+          [
+            "34.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gini index Indonesia 2024",
+          "value": "34.9"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Charles Darwin, siapa yang mengundang Darwin ke HMS Beagle dan bagaimana tawaran itu digambarkan, lalu berikan Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kapten Robert FitzRoy mengundang Darwin untuk mendampinginya di kapal HMS Beagle.",
+          "Darwin menerima tawaran yang sangat menggoda.",
+          "Access to electricity Indonesia tahun 2024 adalah 99.9 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Charles_Darwin_1110",
+          "wikipedia:Charles_Darwin_740",
+          "wikipedia:Charles_Darwin_2220",
+          "wikipedia:Charles_Darwin_3330",
+          "wikipedia:Charles_Darwin_0",
+          "wikipedia:Charles_Darwin_1850",
+          "wikipedia:Charles_Darwin_4070",
+          "wikipedia:Charles_Darwin_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Darwin diundang untuk mendampingi Kapten Robert FitzRoy di kapal HMS Beagle. Ketika ia menerima tawaran yang sangat menggoda. Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2024): 99.9",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Charles_Darwin_1110",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Paus Pius IX, sebutkan nama lahir dan masa kepausannya, lalu berikan Exports of goods and services Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Nama lahir Paus Pius IX adalah Giovanni Maria Mastai-Ferretti.",
+          "Ia menjadi paus dari 16 Juni 1846 sampai wafat pada 7 Februari 1878.",
+          "Exports of goods and services Indonesia tahun 2024 sekitar US$311510024778.67."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Paus_Pius_IX_0",
+          "wikipedia:Paus_Pius_XI_0",
+          "wikipedia:Paus_Pius_I_0",
+          "wikipedia:Paus_Pius_IX_370",
+          "wikipedia:Paus_Pius_XII_5550",
+          "wikipedia:Paus_Yohanes_Paulus_I_0",
+          "wikipedia:Paus_Leo_XIII_1110",
+          "wikipedia:Paus_Pius_X_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Paus Pius IX (; 13 Mei 1792 – 7 Februari 1878), lahir Giovanni Maria Mastai-Ferretti, adalah kepala Gereja Katolik dari 16 Juni 1846 hingga wafatnya pada 7 Februari 1878. Selama masa kepausannya, Pius IX mengadakan Konsili Vatikan Pertama (1869–70), yang menetapkan infalibilitas paus, tetapi konsili tersebut dipersingkat karena hilangnya Negara Gereja. Hasil SQL terverifikasi (indikator Exports of goods and services (current US$); negara Indonesia; tahun 2024): 311510024778.671",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Paus_Pius_IX_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "311510024778.671"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services Indonesia 2024 (current US$)",
+          "value": "311510024778.671"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "holdout-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Astrofisika, ringkas klasifikasi spektrum dan jumlah bintang dalam katalog 1890, lalu berikan Adolescent fertility rate Indonesia tahun 2024.",
+        "required_claims": [
+          "Fleming, Maury, dan Cannon mengklasifikasikan spektrum bintang dari pelat fotografi.",
+          "Katalog tahun 1890 berisi lebih dari 10.000 bintang yang dikelompokkan dalam tiga belas jenis spektral.",
+          "Adolescent fertility rate Indonesia tahun 2024 adalah 25.646 per 1,000 women ages 15-19."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Astrofisika_370",
+          "wikipedia:Bintang_3330",
+          "wikipedia:Bintang_740",
+          "wikipedia:Astronomi_1110",
+          "wikipedia:Bintang_1850",
+          "wikipedia:Astrofisika_0",
+          "wikipedia:Rasi_bintang_0",
+          "wikipedia:Medium_antarbintang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Williamina Fleming, Antonia Maury, dan Annie Jump Cannon, mengklasifikasikan spektrum yang terekam pada pelat fotografi. Pada tahun 1890, tersusun katalog lebih dari 10.000 bintang yang dikelompokkan ke dalam tiga belas jenis spektral. Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2024): 25.646",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Astrofisika_370",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "25.646"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate Indonesia 2024 (births per 1,000 women ages 15-19)",
+          "value": "25.646"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

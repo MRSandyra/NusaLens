@@ -1,0 +1,1869 @@
+{
+  "benchmark": "grounded v7 holdout end-to-end benchmark",
+  "dataset": "eval\\grounded_v7_holdout.jsonl",
+  "n_items": 40,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v7-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Angin, Apa itu angin dan apa yang menyebabkan terbentuknya arah angin?",
+        "required_claims": [
+          "Angin adalah pergerakan udara dari daerah yang bertekanan tinggi ke daerah yang bertekanan rendah.",
+          "Pembentukan arah angin terjadi karena perbedaan tekanan udara di dua tempat berbeda."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Angin_0",
+          "wikipedia:Angin_1480",
+          "wikipedia:Angin_surya_0",
+          "wikipedia:Angin_1110",
+          "wikipedia:Matahari_2590",
+          "wikipedia:Bumi_2960",
+          "wikipedia:Angin_370",
+          "wikipedia:Pesawat_terbang_8140"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Angin adalah pergerakan udara dari daerah yang bertekanan tinggi ke daerah yang bertekanan rendah. Arah angin berpengaruh terhadap pembawaan uap air yang yang membentuk awan dan dapat menyebabkan hujan. Pembentukan arah angin terjadi karena perbedaan tekanan udara di dua tempat berbeda.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Angin_0",
+          "wikipedia:Angin_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa Inggris, Termasuk rumpun bahasa apa bahasa Inggris, dan kapan serta di mana bahasa itu pertama kali dituturkan?",
+        "required_claims": [
+          "Bahasa Inggris adalah bahasa Jermanik.",
+          "Bahasa Inggris pertama kali dituturkan di Inggris pada Abad Pertengahan Awal."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bahasa_Inggris_0",
+          "wikipedia:Bahasa_Inggris_1480",
+          "wikipedia:Rumpun_bahasa_0",
+          "wikipedia:Bahasa_Inggris_1110",
+          "wikipedia:Bahasa_Swedia_370",
+          "wikipedia:Abad_Pertengahan_740",
+          "wikipedia:Bahasa_Inggris_4070",
+          "wikipedia:Rumpun_bahasa_Jermanik_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bahasa Inggris adalah bahasa Jermanik yang pertama kali dituturkan di Inggris pada Abad Pertengahan Awal dan saat ini merupakan bahasa yang paling umum digunakan di seluruh dunia. Bahasa Inggris adalah bahasa ibu ketiga yang paling banyak dituturkan di seluruh dunia, setelah bahasa Mandarin dan bahasa Spanyol.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bahasa_Inggris_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gunung berapi, Bagaimana definisi gunung berapi secara umum, dan apa hubungan lempeng tektonik dengan pembentukannya?",
+        "required_claims": [
+          "Gunung berapi secara umum adalah sistem saluran fluida panas yang memanjang dari kedalaman sekitar 10 km di bawah permukaan Bumi sampai ke permukaan Bumi.",
+          "Gunung berapi di Bumi terbentuk karena keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gunung_berapi_0",
+          "wikipedia:Tektonika_lempeng_370",
+          "wikipedia:Gunung_370",
+          "wikipedia:Tektonika_lempeng_740",
+          "wikipedia:Bumi_1110",
+          "wikipedia:Gunung_0",
+          "wikipedia:Gunung_berapi_370",
+          "wikipedia:Bumi_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Gunung berapi, gunung api atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus. Gunung berapi terdapat di seluruh dunia, tetapi lokasi gunung berapi yang paling dikenali adalah gunung berapi yang berada di sepanjang busur Cincin Api Pasifik (Pacific Ring of Fire). Gunung berapi di Bumi terbentuk dikarenakan keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gunung_berapi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gunung Everest, Bagaimana peringkat Everest jika diukur dari permukaan laut, dan di mana letak puncaknya?",
+        "required_claims": [
+          "Gunung Everest adalah gunung tertinggi kedua di dunia setelah Mauna Kea jika diukur dari permukaan laut.",
+          "Puncak Everest berada di Tibet."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gunung_Everest_0",
+          "wikipedia:Kilometer_370",
+          "wikipedia:Bumi_1850",
+          "wikipedia:Gunung_0",
+          "wikipedia:Gunung_Everest_1110",
+          "wikipedia:Bumi_370",
+          "wikipedia:Gunung_Everest_2220",
+          "wikipedia:Gunung_Everest_6660"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Gunung Everest () adalah gunung tertinggi kedua di dunia setelah Mauna Kea (jika diukur dari permukaan laut). Beberapa gunung lain terkadang diklaim sebagai \"gunung tertinggi di Bumi\", contohnya seperti Mauna Kea di Hawaii merupakan yang tertinggi jika diukur dari dasarnya yang terletak di bawah permukaan laut; saat diukur dari dasarnya yang terletak di bawah permukaan laut ketinggiannya mencapai , tetapi ketinggiannya hanya mencapai jika diukur dari atas permukaan laut. Puncak Gunung Chimborazo di Ekuador memiliki tinggi , lokasinya lebih jauh dari pusat Bumi () daripada Everest (), karena Bumi menonjol di wilayah khatulistiwa.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gunung_Everest_0",
+          "wikipedia:Gunung_Everest_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Indonesia, Indonesia adalah negara seperti apa dan di kawasan mana letaknya; di antara daratan serta samudra apa Indonesia berada?",
+        "required_claims": [
+          "Indonesia adalah negara kepulauan di Asia Tenggara yang dilintasi garis khatulistiwa.",
+          "Indonesia berada di antara daratan benua Asia dan Oseania serta antara Samudra Pasifik dan Samudra Hindia."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Indonesia_0",
+          "wikipedia:Geografi_Indonesia_0",
+          "wikipedia:Indonesia_14060",
+          "wikipedia:Selat_Malaka_0",
+          "wikipedia:Asia_Tenggara_0",
+          "wikipedia:Samudra_Hindia_370",
+          "wikipedia:Gempa_bumi_dan_tsunami_Samudra_Hindia_2004_370",
+          "wikipedia:Samudra_Hindia_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Indonesia adalah negara multiras, multietnis, dan multikultural di dunia, seperti halnya Amerika Serikat. Indonesia (), dikenal dengan nama resmi Republik Indonesia atau lebih lengkapnya Negara Kesatuan Republik Indonesia, adalah negara kepulauan di Asia Tenggara yang dilintasi garis khatulistiwa dan berada di antara daratan benua Asia dan Oseania sehingga dikenal sebagai negara lintas benua, serta antara Samudra Pasifik dan Samudra Hindia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Indonesia_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Jawa, Bagaimana peringkat luas Pulau Jawa di dunia dan berapa perkiraan jumlah penduduknya?",
+        "required_claims": [
+          "Pulau Jawa adalah pulau terluas ke-13 di dunia.",
+          "Jumlah penduduk di Pulau Jawa sekitar 150 juta."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Jawa_2220",
+          "wikipedia:Jawa_0",
+          "wikipedia:Jawa_2960",
+          "wikipedia:Jawa_Tengah_0",
+          "wikipedia:Perangkat_daerah_1110",
+          "wikipedia:Jawa_1850",
+          "wikipedia:Jawa_Timur_0",
+          "wikipedia:Majapahit_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Luas kawasan hutan di Pulau Jawa mencapai 30.791,28 km² atau Jawa memiliki luas sekitar 138.793,6 km2. Jumlah penduduk di Pulau Jawa sekitar 150 juta. Jumlah orang Jawa adalah sekitar dua-pertiga penduduk pulau ini, sedangkan orang Sunda mencapai 25% dan orang Madura mencapai 4% lebih atau hampir 5%.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Jawa_2220",
+          "wikipedia:Jawa_0",
+          "wikipedia:Jawa_2960"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-007",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Laut Jawa, Berapa luas Laut Jawa dan pulau apa saja yang mengelilinginya?",
+        "required_claims": [
+          "Laut Jawa adalah perairan dangkal dengan luas kira-kira 310.000 km².",
+          "Laut Jawa terletak di antara Pulau Kalimantan, Jawa, Sumatra, dan Sulawesi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Laut_Jawa_0",
+          "wikipedia:Laut_Jawa_370",
+          "wikipedia:Jawa_2220",
+          "wikipedia:Jawa_Tengah_0",
+          "wikipedia:Jawa_Timur_0",
+          "wikipedia:Kabupaten_Administrasi_Kepulauan_Seribu_1480",
+          "wikipedia:Jawa_0",
+          "wikipedia:Jawa_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Laut Jawa adalah perairan dangkal dengan luas kira-kira 310.000 km2 di antara Pulau Kalimantan, Jawa, Sumatra, dan Sulawesi di gugusan kepulauan Indonesia. Luas permukaan Laut Jawa menempati wilayah Indonesia sekitar 7%. Pulau-pulau yang mengelilingi Laut Jawa ialah Sumatra, Jawa, Madura, Bali, Kalimantan dan Sulawesi. Di Laut Jawa terdapat beberapa gugusan pulau dan kepulauan: Kepulauan Seribu di utara Kabupaten Tangerang dan secara administratif masuk dalam wilayah DKI Jakarta, Kepulauan Karimun Jawa yang masuk administrasi Jawa Tengah, Pulau Bawean dan pulau-pulau kecil di sekitarnya, Kepulauan Masalembo, dan Pulau Kangean beserta pulau-pulau kecil di sekitarnya yang berada di bawah administrasi Provinsi Jawa Timur.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Laut_Jawa_0",
+          "wikipedia:Laut_Jawa_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-008",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Otak, Apa posisi otak dalam sistem saraf, dan berapa perkiraan volume serta jumlah sel saraf pada otak manusia?",
+        "required_claims": [
+          "Otak adalah pusat sistem saraf pada vertebrata dan banyak invertebrata lainnya.",
+          "Otak manusia memiliki volume sekitar 1.350 cc dan terdiri atas 100 milyar sel saraf atau neuron."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Otak_0",
+          "wikipedia:Otak_370",
+          "wikipedia:Otak_740",
+          "wikipedia:Manusia_4440",
+          "wikipedia:Bahasa_0",
+          "wikipedia:Manusia_2220",
+          "wikipedia:Otot_0",
+          "wikipedia:Makhluk_hidup_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Otak adalah pusat sistem saraf pada vertebrata dan banyak invertebrata lainnya. Neuron otak mengandung dua jenis asam lemak PUFA, yaitu asam arakidonat (AA) dan asam dokosaheksaenoat (DHA) yang terletak pada posisi sn2 dari molekul fosfogliserida dalam membran sel neuron. Otak manusia adalah struktur pusat pengaturan yang memiliki volume sekitar 1.350cc dan terdiri atas 100 milyar sel saraf atau neuron. Otak dan sel saraf di dalamnya dipercayai dapat memengaruhi kognisi manusia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Otak_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-009",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Papua, Di pesisir mana Provinsi Papua berada dan apa ibu kotanya?",
+        "required_claims": [
+          "Papua adalah provinsi yang terletak di pesisir utara Papua Indonesia.",
+          "Ibu kota Papua berada di Kota Jayapura."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Papua_0",
+          "wikipedia:Papua_(wilayah_Indonesia)_0",
+          "wikipedia:Kabupaten_Sarmi_0",
+          "wikipedia:Pulau_Papua_0",
+          "wikipedia:Papua_Barat_0",
+          "wikipedia:Kabupaten_Merauke_0",
+          "wikipedia:Manokwari_(kota)_0",
+          "wikipedia:Kabupaten_Mimika_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Papua, adalah provinsi yang terletak di pesisir utara Papua Indonesia. Pada catatan abad ke-16 Portugis dan Spanyol, kata Papua merujuk kepada penduduk Kepulauan Raja Ampat dan pesisir Kepala Burung. Ibu kota Papua berada di Kota Jayapura, yang berbatasan langsung dengan negara Papua Nugini.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Papua_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-010",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Perang Dunia II, Kapan Perang Dunia II berlangsung dan berapa banyak orang yang terlibat dalam pasukan militer?",
+        "required_claims": [
+          "Perang Dunia II adalah perang global yang berlangsung mulai tahun 1939 sampai 1945.",
+          "Perang Dunia II melibatkan lebih dari 100 juta orang di berbagai pasukan militer."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Perang_Dunia_II_0",
+          "wikipedia:Peperangan_era_Napoleon_5180",
+          "wikipedia:Militerisme_740",
+          "wikipedia:Luftwaffe_4070",
+          "wikipedia:Perang_Dunia_II_9620",
+          "wikipedia:Konflik_Israel–Palestina_0",
+          "wikipedia:Luftwaffe_0",
+          "wikipedia:2_Januari_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Perang Dunia II atau Perang Dunia Kedua (biasa disingkat menjadi PDII atau PD2) adalah sebuah perang global yang berlangsung mulai tahun 1939 sampai 1945. Kekaisaran Jepang berusaha mendominasi Asia Timur dan sudah memulai perang dengan Republik Tiongkok pada tahun 1937, tetapi perang dunia secara umum pecah pada tanggal 1 September 1939 dengan invasi ke Polandia oleh Jerman yang diikuti serangkaian pernyataan perang terhadap Jerman oleh Prancis dan Britania. Perang ini merupakan perang terluas dalam sejarah yang melibatkan lebih dari 100 juta orang di berbagai pasukan militer. Perang ini melibatkan banyak sekali negara di dunia —termasuk semua kekuatan besar—yang pada akhirnya membentuk dua aliansi militer yang saling bertentangan: Sekutu dan Poros.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Perang_Dunia_II_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-011",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Planet, Bagaimana benda astronomi didefinisikan sebagai planet, dan kapan IAU mengesahkan definisi resmi planet di Tata Surya?",
+        "required_claims": [
+          "Planet adalah benda astronomi yang mengorbit sebuah bintang atau sisa bintang, cukup besar untuk memiliki gravitasi sendiri, tidak cukup besar untuk menciptakan fusi termonuklir, dan telah membersihkan daerah sekitar orbitnya dari planetesimal.",
+          "Pada tahun 2006, Persatuan Astronomi Internasional mengesahkan resolusi resmi yang mendefinisikan planet di Tata Surya."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Planet_0",
+          "wikipedia:Planet_3330",
+          "wikipedia:Planet_2220",
+          "wikipedia:Planet_1110",
+          "wikipedia:Planet_1480",
+          "wikipedia:Ilmu_keplanetan_0",
+          "wikipedia:Planet_5550",
+          "wikipedia:Planet_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Planet atau sayarah adalah benda astronomi yang mengorbit sebuah bintang atau sisa bintang yang cukup besar untuk memiliki gravitasi sendiri, tidak terlalu besar untuk menciptakan fusi termonuklir, dan telah \"membersihkan\" daerah sekitar orbitnya yang dipenuhi planetesimal. Pada tahun 2006, Persatuan Astronomi Internasional (IAU) mengesahkan sebuah resolusi resmi yang mendefinisikan planet di Tata Surya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Planet_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-012",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Pohon, Apa ciri pohon menurut botani dan tumbuhan apa yang tercakup dalam definisi yang lebih luas?",
+        "required_claims": [
+          "Dalam botani, pohon adalah tumbuhan menahun dengan batang yang tumbuh memanjang dan mendukung cabang serta daun pada sebagian besar spesies.",
+          "Dalam definisi yang lebih luas, palem, pakis, pisang, dan bambu juga termasuk jenis pohon."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pohon_0",
+          "wikipedia:Pohon_370",
+          "wikipedia:Kelapa_0",
+          "wikipedia:Batang_0",
+          "wikipedia:Pohon_740",
+          "wikipedia:Bonsai_370",
+          "wikipedia:Bakau_0",
+          "wikipedia:Tumbuhan_paku_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Dalam botani, pohon adalah tumbuhan menahun dengan batang yang tumbuh memanjang, mendukung cabang dan daun pada sebagian besar spesies. Definisi Meskipun \"pohon\" adalah istilah dalam bahasa umum, tidak ada definisi pasti yang diakui secara universal tentang apa itu pohon, baik secara botani atau dalam bahasa awam.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pohon_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-013",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Satelit, Apa yang disebut satelit dan apa dua jenis satelit?",
+        "required_claims": [
+          "Satelit adalah benda yang mengorbit benda lain dengan periode revolusi dan rotasi tertentu.",
+          "Ada dua jenis satelit, yakni satelit alami dan satelit buatan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Satelit_370",
+          "wikipedia:Titan_(satelit)_0",
+          "wikipedia:Satelit_1110",
+          "wikipedia:Satelit_1480",
+          "wikipedia:Roket_740",
+          "wikipedia:Satelit_cuaca_0",
+          "wikipedia:Satelit_5550",
+          "wikipedia:Satelit_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Satelit adalah benda yang mengorbit benda lain dengan periode revolusi dan rotasi tertentu. Ada dua jenis satelit yakni satelit alami dan satelit buatan. Satelit yang mengorbit bumi secara geostasioner pada garis orbit geosynchronous berada di garis equator atau khatulistiwa (di ketinggian 36.000 Km) secara tetap dan mengalami dua kali sun outage setiap tahunnya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Satelit_0",
+          "wikipedia:Satelit_5550"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-014",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Sepak bola, Berapa pemain dalam tiap tim sepak bola dan apa tujuan permainan tersebut?",
+        "required_claims": [
+          "Sepak bola dimainkan antara dua tim yang terdiri dari 11 pemain.",
+          "Tujuan sepak bola adalah mencetak lebih banyak gol daripada tim lawan dengan menggerakkan bola melewati garis gawang ke dalam gawang lawan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sepak_bola_0",
+          "wikipedia:Bola_voli_740",
+          "wikipedia:Bola_voli_370",
+          "wikipedia:Sepak_bola_1480",
+          "wikipedia:Penjaga_gawang_(sepak_bola)_740",
+          "wikipedia:Kriket_370",
+          "wikipedia:Kriket_0",
+          "wikipedia:Pertandingan_Sepak_Bola_Para_Filsuf_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Sepak bola, (bahasa Inggris: football atau soccer; bentuk tidak baku: sepakbola), adalah cabang olahraga yang dimainkan antara dua tim yang terdiri dari 11 pemain. Sepak bola adalah olahraga paling populer di dunia, dengan sekitar 250 juta pemain yang aktif di lebih dari 200 negara dan wilayah. Tujuan dari permainan ini adalah untuk mencetak lebih banyak gol daripada tim lawan dengan menggerakkan bola melewati garis gawang ke dalam gawang yang dijaga oleh tim lawan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sepak_bola_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-015",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Wayang, Dari mana seni wayang berasal dan berkembang, serta kapan UNESCO menetapkannya sebagai warisan dunia?",
+        "required_claims": [
+          "Wayang adalah seni pertunjukan tradisional asli Indonesia yang berasal dan berkembang pesat di Pulau Jawa dan Bali.",
+          "UNESCO menetapkan wayang sebagai Warisan Mahakarya Dunia yang Tak Ternilai dalam Seni Bertutur pada 7 November 2003."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Wayang_0",
+          "wikipedia:Wayang_golek_2220",
+          "wikipedia:Wayang_kulit_0",
+          "wikipedia:Wayang_370",
+          "wikipedia:Situs_Warisan_Dunia_0",
+          "wikipedia:Museum_Wayang_370",
+          "wikipedia:Situs_Warisan_Dunia_370",
+          "wikipedia:Wayang_golek_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Wayang (berasal dari ) adalah seni pertunjukkan tradisional asli Indonesia yang berasal dan berkembang pesat di pulau Jawa dan Bali. Sampai saat ini, catatan awal yang bisa didapat tentang pertunjukan wayang berasal dari Prasasti Balitung pada Abad ke 10. UNESCO, lembaga yang membawahi kebudayaan dari PBB, pada 7 November 2003 menetapkan wayang sebagai pertunjukan boneka bayangan tersohor dari Indonesia, sebuah Warisan Mahakarya Dunia yang Tak Ternilai dalam Seni Bertutur (). Untuk itulah UNESCO memasukannya ke dalam Daftar Representatif Budaya Tak Benda Warisan Manusia (Intangible Cultural Heritage) pada tahun 2003.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Wayang_0",
+          "wikipedia:Wayang_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-016",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Asam sulfat, Seberapa kuat asam sulfat dan bagaimana kelarutannya dalam air?",
+        "required_claims": [
+          "Asam sulfat merupakan asam mineral anorganik yang kuat.",
+          "Asam sulfat larut dalam air pada semua perbandingan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Asam_sulfat_0",
+          "wikipedia:Belerang_5550",
+          "wikipedia:Asam_sulfat_1110",
+          "wikipedia:Asam_sulfat_1850",
+          "wikipedia:Asam_sulfat_2590",
+          "wikipedia:Asam_0",
+          "wikipedia:Asam_sulfat_740",
+          "wikipedia:Iodin_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Asam sulfat merupakan asam mineral (anorganik) yang kuat. Afinitas asam sulfat terhadap air cukuplah kuat sedemikiannya ia akan memisahkan atom hidrogen dan oksigen dari suatu senyawa. Zat ini larut dalam air pada semua perbandingan.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Asam_sulfat_0",
+          "wikipedia:Asam_sulfat_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-017",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bambu, Termasuk kelompok tumbuhan apa bambu dan seberapa cepat bambu dapat tumbuh?",
+        "required_claims": [
+          "Bambu adalah tumbuhan berbunga menahun hijau abadi dari subfamili Bambusoideae yang termasuk famili Poaceae.",
+          "Dalam sehari, bambu dapat tumbuh sepanjang 60 cm."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bambu_0",
+          "wikipedia:Bambu_370",
+          "wikipedia:Pohon_0",
+          "wikipedia:Bambu_1110",
+          "wikipedia:Rebung_0",
+          "wikipedia:Bambu_1850",
+          "wikipedia:Pohon_370",
+          "wikipedia:Bambu_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bambu, buluh, atau aur adalah tumbuhan berbunga menahun hijau abadi dari subfamili Bambusoideae yang termasuk famili Poaceae. Bambu pernah tumbuh secara besar-besaran pada periode Cretaceous, di wilayah yang kini disebut dengan Asia. Hal ini berarti bahwa ketika bambu dipanen, bambu akan tumbuh kembali dengan cepat tanpa mengganggu ekosistem. Di dunia ini bambu merupakan salah satu tanaman dengan pertumbuhan paling cepat.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Bambu_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-018",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Benua, Bagaimana benua dikelompokkan dan berapa banyak benua yang umum diakui?",
+        "required_claims": [
+          "Benua dikelompokkan berdasarkan konvensi atau kesepakatan, bukan berdasarkan standar baku.",
+          "Ada tujuh wilayah yang umum dianggap sebagai benua."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Benua_0",
+          "wikipedia:Pulau_370",
+          "wikipedia:Benua_370",
+          "wikipedia:Eropa_370",
+          "wikipedia:Asia_0",
+          "wikipedia:Pulau_0",
+          "wikipedia:Alam_1850",
+          "wikipedia:Benua_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Benua dikelompokkan berdasarkan konvensi (kesepakatan) dibandingkan standar baku. Benua terbagi menjadi tujuh wilayah yang umum dianggap sebagai benua, yaitu (dari berukuran terbesar hingga terkecil): Asia, Afrika, Amerika Utara, Amerika Selatan, Antarktika, Eropa, dan Australia. Penentuan benua Kriteria ideal bahwa setiap benua adalah daratan yang terpisahnya umumnya adalah konvensi sepanjang sejarah karena dari tujuh daratan yang diakui sebagai benua, hanya Antarktika dan Australia yang benar-benar terpisah dari benua-benua lainnya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Benua_0",
+          "wikipedia:Benua_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-019",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Biologi, Apa yang dikaji biologi dan konsep dasar apa yang menyatukan cabang-cabangnya?",
+        "required_claims": [
+          "Biologi adalah kajian tentang kehidupan dan organisme hidup, termasuk struktur, fungsi, pertumbuhan, evolusi, persebaran, dan taksonominya.",
+          "Cabang-cabang biologi disatukan oleh konsep dasar tentang sel, gen, dan evolusi."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Biologi_0",
+          "wikipedia:Biologi_2590",
+          "wikipedia:Biologi_2960",
+          "wikipedia:Biologi_370",
+          "wikipedia:Biologi_sel_0",
+          "wikipedia:Evolusi_0",
+          "wikipedia:Genetika_0",
+          "wikipedia:Mikrobiologi_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Biologi (serapan dari ) atau ilmu hayat (serapan dari ) adalah kajian tentang kehidupan, dan organisme hidup, termasuk struktur, fungsi, pertumbuhan, evolusi, persebaran, dan taksonominya. Secara umum, seluruh cabang keilmuan biologi disatukan oleh konsep dasar yang mengatur semua penelitian biologi, yaitu konsep tentang sel, gen, dan evolusi. Pada awal abad ke-19, sejumlah ahli biologi mulai menyadari pentingnya konsep sel.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Biologi_0",
+          "wikipedia:Biologi_370"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-doc-020",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Demokrasi, Atas dasar apa keputusan penting dalam demokrasi dibuat, dan bagaimana warga dapat ikut serta dalam pembuatan hukum?",
+        "required_claims": [
+          "Demokrasi adalah bentuk pemerintahan yang keputusan pentingnya didasarkan secara langsung atau tidak langsung pada kesepakatan mayoritas yang diberikan secara bebas oleh masyarakat dewasa.",
+          "Demokrasi mengizinkan warga negara ikut serta secara langsung atau melalui perwakilan dalam perumusan, pengembangan, dan pembuatan hukum."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Demokrasi_0",
+          "wikipedia:Sistem_politik_370",
+          "wikipedia:Legitimasi_370",
+          "wikipedia:Undang-Undang_Dasar_Negara_Republik_Indonesia_Tahun_1945_4810",
+          "wikipedia:Demokrasi_370",
+          "wikipedia:Demokrasi_2960",
+          "wikipedia:Demokrasi_3700",
+          "wikipedia:Sistem_politik_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Demokrasi atau kerakyatan adalah bentuk pemerintahan yang keputusan-keputusan penting, baik secara langsung atau tidak langsung didasarkan pada kesepakatan mayoritas yang diberikan secara bebas dari masyarakat dewasa. Landasan demokrasi mencakup kebebasan berkumpul, kebebasan berserikat dan kebebasan berbicara, inklusivitas dan kebebasan politik, kewarganegaraan, persetujuan dari yang terperintah, hak suara, kebebasan dari perampasan pemerintah yang tidak beralasan atas hak untuk hidup, kebebasan, dan kaum minoritas. Demokrasi mengizinkan warga negara ikut serta—baik secara langsung atau melalui perwakilan—dalam perumusan, pengembangan, dan pembuatan hukum. Demokrasi atau kerakyatan adalah bentuk pemerintahan di mana semua warga negaranya memiliki hak yang sama untuk pengambilan keputusan yang dapat mengubah hidup mereka.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Demokrasi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Fisika, Apa yang dipelajari fisika dan apa tujuan utamanya? Lalu berikan Access to electricity (% of population) Indonesia tahun 2022.",
+        "required_claims": [
+          "Fisika mempelajari materi beserta gerak dan perilakunya dalam lingkup ruang dan waktu, serta konsep terkait seperti energi dan gaya.",
+          "Tujuan utama fisika adalah memahami bagaimana alam semesta bekerja.",
+          "Nilai Access to electricity (% of population) Indonesia pada tahun 2022 adalah 100.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Fisika_0",
+          "wikipedia:Fisika_2220",
+          "wikipedia:Fisika_2960",
+          "wikipedia:Fisika_1480",
+          "wikipedia:Geofisika_0",
+          "wikipedia:Fisika_partikel_0",
+          "wikipedia:Fisika_atomik,_molekul,_dan_optik_0",
+          "wikipedia:Fisika_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Fisika (serapan dari ) adalah sains atau ilmu alam yang mempelajari materi beserta gerak dan perilakunya dalam lingkup ruang dan waktu, bersamaan dengan konsep yang berkaitan seperti energi dan gaya. Sebagai salah satu ilmu sains paling dasar, tujuan utama fisika adalah memahami bagaimana alam semesta bekerja. Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2022): 100.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Fisika_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "100.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2022",
+          "value": "100.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Gula, Apa peran gula sebagai karbohidrat dan dalam bentuk apa gula paling banyak diperdagangkan? Lalu berikan Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2022.",
+        "required_claims": [
+          "Gula adalah karbohidrat sederhana yang menjadi sumber energi dan komoditas perdagangan utama.",
+          "Gula paling banyak diperdagangkan dalam bentuk kristal sukrosa padat.",
+          "Nilai Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia pada tahun 2022 adalah 26.581."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gula_0",
+          "wikipedia:Monosakarida_0",
+          "wikipedia:Karbohidrat_0",
+          "wikipedia:Biokimia_740",
+          "wikipedia:Glukosa_0",
+          "wikipedia:Karbohidrat_1480",
+          "wikipedia:Karbohidrat_370",
+          "wikipedia:Karbohidrat_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Gula adalah suatu karbohidrat sederhana yang menjadi sumber energi dan komoditas perdagangan utama. Gula paling banyak diperdagangkan dalam bentuk kristal sukrosa padat. Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2022): 26.581",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gula_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "26.581"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate (births per 1,000 women ages 15-19), Indonesia 2022",
+          "value": "26.581"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Hukum, Apa yang dimaksud dengan hukum dan apa yang diatur oleh hukum dalam masyarakat? Lalu berikan Agriculture, forestry, and fishing, value added (% of GDP) Indonesia tahun 2022.",
+        "required_claims": [
+          "Hukum adalah kumpulan peraturan yang terdiri atas norma dan sanksi-sanksi.",
+          "Hukum mengatur ketertiban dalam masyarakat.",
+          "Nilai Agriculture, forestry, and fishing, value added (% of GDP) Indonesia pada tahun 2022 adalah 12.3996501634108."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Hukum_0",
+          "wikipedia:Hukum_740",
+          "wikipedia:Hukum_370",
+          "wikipedia:Hukum_di_Indonesia_740",
+          "wikipedia:Komisi_Pengawas_Persaingan_Usaha_370",
+          "wikipedia:Hukum_di_Indonesia_0",
+          "wikipedia:Hukum_1850",
+          "wikipedia:Ilmu_sosial_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Hukum (serapan dari ) adalah kumpulan peraturan yang terdiri atas norma dan sanksi-sanksi. Hukum merupakan keseluruhan kaedah-kaedah serta asas-asas yang mengatur ketertiban yang meliputi lembaga-lembaga dan proses-proses guna mewujudkan berlakunya kaedah itu sebagai kenyataan dalam masyarakat. Hukum mengatur sanksi bagi penyalahgunaan kekuasaan dalam bidang politik, ekonomi, dan masyarakat dalam berbagai cara dan bertindak sebagai perantara utama dalam hubungan sosial antar masyarakat terhadap pelanggaran hak individu dalam hukum perdata, dan hukum pidana yang mengupayakan cara negara untuk menuntut pelaku pelanggaran hukum publik. Hasil SQL terverifikasi (indikator Agriculture, forestry, and fishing, value added (% of GDP); negara Indonesia; tahun 2022): 12.3996501634108",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Hukum_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Agriculture, forestry, and fishing, value added (% of GDP)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "12.3996501634108"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Agriculture, forestry, and fishing, value added (% of GDP), Indonesia 2022",
+          "value": "12.3996501634108"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Hutan, Apa yang mendominasi wilayah hutan dan apa ambang batas definisi hutan menurut FAO? Lalu berikan Air transport, passengers carried Indonesia tahun 2022.",
+        "required_claims": [
+          "Hutan adalah wilayah daratan yang didominasi oleh pepohonan.",
+          "Menurut FAO, hutan membentang lebih dari 0,5 hektar, memiliki pohon lebih tinggi dari 5 meter dan tutupan kanopi lebih dari 10 persen, atau pohon yang mampu mencapai ambang batas itu secara alami.",
+          "Nilai Air transport, passengers carried Indonesia pada tahun 2022 adalah 58991326.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Hutan_0",
+          "wikipedia:Hutan_2590",
+          "wikipedia:Hutan_370",
+          "wikipedia:Hutan_1110",
+          "wikipedia:Kebakaran_hutan_dan_lahan_370",
+          "wikipedia:Asia_2960",
+          "wikipedia:Guinea_0",
+          "wikipedia:Geografi_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Hutan adalah wilayah daratan yang didominasi oleh pepohonan. Hutan hujan tropis dan hutan konifer boreal adalah yang paling sedikit terfragmentasi, sedangkan hutan kering subtropis dan hutan samudera beriklim sedang termasuk yang paling terfragmentasi. Organisasi Pangan dan Pertanian mendefinisikan hutan sebagai lahan yang membentang lebih dari 0,5 hektar dengan pohon-pohon lebih tinggi dari 5 meter dan tutupan kanopi lebih dari 10 persen, atau pohon-pohon yang mampu mencapai ambang batas ini secara in situ. Ratusan definisi hutan digunakan di seluruh dunia, menggabungkan faktor-faktor seperti kerapatan pohon, tinggi pohon, penggunaan lahan, kedudukan hukum, dan fungsi ekologis. Hasil SQL terverifikasi (indikator Air transport, passengers carried; negara Indonesia; tahun 2022): 58991326.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Hutan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Air transport, passengers carried' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "58991326.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Air transport, passengers carried, Indonesia 2022",
+          "value": "58991326.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Ikan, Di mana ikan hidup dan bagaimana ikan bernapas; berapa banyak spesies ikan terdapat di dunia? Lalu berikan Annual freshwater withdrawals, total (% of internal resources) Indonesia tahun 2022.",
+        "required_claims": [
+          "Ikan adalah vertebrata berdarah dingin yang hidup di air dan bernapas dengan insang.",
+          "Jumlah spesies ikan di seluruh dunia lebih dari 27.000.",
+          "Nilai Annual freshwater withdrawals, total (% of internal resources) Indonesia pada tahun 2022 adalah 11.0286322881062."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Ikan_0",
+          "wikipedia:Taman_Nasional_Komodo_1480",
+          "wikipedia:Samudra_Selatan_4070",
+          "wikipedia:Samudra_Selatan_3700",
+          "wikipedia:Laut_5550",
+          "wikipedia:Laut_8510",
+          "wikipedia:Laut_8140",
+          "wikipedia:Tambak_udang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Ikan adalah anggota vertebrata poikilotermik (berdarah dingin) yang hidup di air dan bernapas dengan insang. Ikan merupakan kelompok vertebrata yang paling beraneka ragam dengan jumlah spesies lebih dari 27,000 di seluruh dunia. Secara taksonomi, ikan tergolong kelompok paraphyletic yang hubungan kekerabatannya masih diperdebatkan; biasanya ikan dibagi menjadi ikan tanpa rahang (kelas Agnatha, 75 spesies termasuk lamprey dan ikan hag), ikan bertulang rawan (kelas Chondrichthyes, 800 spesies termasuk hiu dan pari), dan sisanya tergolong ikan bertulang keras (kelas Osteichthyes). Hasil SQL terverifikasi (indikator Annual freshwater withdrawals, total (% of internal resources); negara Indonesia; tahun 2022): 11.0286322881062",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Ikan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Annual freshwater withdrawals, total (% of internal resources)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "11.0286322881062"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Annual freshwater withdrawals, total (% of internal resources), Indonesia 2022",
+          "value": "11.0286322881062"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Iklim, Apa arti iklim dan berapa lama kurun waktu acuan untuk menentukan iklim rata-rata? Lalu berikan Cereal yield (kg per hectare) Indonesia tahun 2022.",
+        "required_claims": [
+          "Iklim adalah kebiasaan dan karakter cuaca yang terjadi di suatu tempat atau daerah.",
+          "Kurun waktu yang menjadi acuan penentuan iklim rata-rata berdurasi 30 tahun.",
+          "Nilai Cereal yield (kg per hectare) Indonesia pada tahun 2022 adalah 5833.8."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Iklim_0",
+          "wikipedia:Iklim_370",
+          "wikipedia:Klimatologi_0",
+          "wikipedia:Iklim_2220",
+          "wikipedia:Iklim_740",
+          "wikipedia:Suhu_740",
+          "wikipedia:Iklim_1110",
+          "wikipedia:Iklim_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Iklim adalah kebiasaan dan karakter cuaca yang terjadi di suatu tempat atau daerah. Kurun waktu yang menjadi acuan penentuan iklim rata-rata berdurasi 30 tahun. Dasar pemodelan iklim ditentukan dari cuaca rata-rata pada suatu kawasan dan kondisi atmosfer dalam jangka waktu yang lama. Hasil SQL terverifikasi (indikator Cereal yield (kg per hectare); negara Indonesia; tahun 2022): 5833.8",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Iklim_0",
+          "wikipedia:Iklim_2220",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Cereal yield (kg per hectare)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "5833.8"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Cereal yield (kg per hectare), Indonesia 2022",
+          "value": "5833.8"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-007",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kapal, Apa fungsi kapal dan apa yang biasanya dapat dibawa kapal? Lalu berikan Consumer price index (2010 = 100) Indonesia tahun 2022.",
+        "required_claims": [
+          "Kapal adalah kendaraan pengangkut penumpang dan barang di laut atau sungai.",
+          "Kapal biasanya cukup besar untuk membawa perahu kecil seperti sekoci.",
+          "Nilai Consumer price index (2010 = 100) Indonesia pada tahun 2022 adalah 163.069856850655."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kapal_0",
+          "wikipedia:Transportasi_umum_1480",
+          "wikipedia:Kapten_0",
+          "wikipedia:Kapal_perang_0",
+          "wikipedia:Transportasi_umum_1110",
+          "wikipedia:Kapal_kombatan_0",
+          "wikipedia:Pelabuhan_0",
+          "wikipedia:Kapal_feri_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kapal () adalah kendaraan pengangkut penumpang dan barang di laut (sungai dsb) seperti halnya sampan atau perahu yang lebih kecil. Kapal-kapal awal ini memiliki fungsi yang terbatas: mereka dapat bergerak di atas air, tetapi hanya itu. Biasanya manusia pada masa lampau menggunakan kano, rakit ataupun perahu, semakin besar kebutuhan akan daya muat maka dibuatlah perahu atau rakit yang berukuran lebih besar yang dinamakan kapal. Kapal biasanya cukup besar untuk membawa perahu kecil seperti sekoci. Secara kebiasaannya kapal dapat membawa perahu tetapi perahu tidak dapat membawa kapal. Hasil SQL terverifikasi (indikator Consumer price index (2010 = 100); negara Indonesia; tahun 2022): 163.069856850655",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kapal_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Consumer price index (2010 = 100)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "163.069856850655"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Consumer price index (2010 = 100), Indonesia 2022",
+          "value": "163.069856850655"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-008",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Karbohidrat, Unsur apa yang menyusun karbohidrat dan bagaimana perbandingan hidrogen dengan oksigen yang biasanya dimilikinya? Lalu berikan Domestic credit to private sector (% of GDP) Indonesia tahun 2022.",
+        "required_claims": [
+          "Karbohidrat adalah biomolekul yang terdiri dari atom karbon, hidrogen, dan oksigen.",
+          "Karbohidrat biasanya memiliki perbandingan atom hidrogen dan oksigen 2 banding 1.",
+          "Nilai Domestic credit to private sector (% of GDP) Indonesia pada tahun 2022 adalah 35.2884329632689."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Karbohidrat_0",
+          "wikipedia:Biokimia_740",
+          "wikipedia:Atmosfer_Bumi_1850",
+          "wikipedia:Molekul_740",
+          "wikipedia:Biokimia_1110",
+          "wikipedia:Glukosa_370",
+          "wikipedia:Kimia_organik_0",
+          "wikipedia:Karbohidrat_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Karbohidrat ('hidrat dari karbon'), hidrat arang, atau sakarida (dari bahasa Yunani σάκχαρον, sákcharon, berarti \"gula\") adalah biomolekul yang terdiri dari atom karbon (C), hidrogen (H), dan oksigen (O), biasanya dengan perbandingan atom hidrogen–oksigen 2:1 (seperti pada molekul air) dan rumus empiris (dengan m bisa saja sama atau berbeda dengan n). Bentuk molekul karbohidrat paling sederhana terdiri dari satu molekul gula sederhana yang disebut monosakarida, misalnya glukosa, galaktosa, dan fruktosa. Hasil SQL terverifikasi (indikator Domestic credit to private sector (% of GDP); negara Indonesia; tahun 2022): 35.2884329632689",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Karbohidrat_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic credit to private sector (% of GDP)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "35.2884329632689"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic credit to private sector (% of GDP), Indonesia 2022",
+          "value": "35.2884329632689"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-009",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kayu, Bagaimana kayu terbentuk dan untuk keperluan apa kayu digunakan? Lalu berikan Domestic general government health expenditure per capita (current US$) Indonesia tahun 2022.",
+        "required_claims": [
+          "Kayu adalah bagian batang, cabang, atau ranting tumbuhan yang mengeras karena mengalami lignifikasi.",
+          "Kayu digunakan untuk memasak, membuat perabot, bahan bangunan, dan bahan kertas.",
+          "Nilai Domestic general government health expenditure per capita (current US$) Indonesia pada tahun 2022 adalah 65.96583938."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kayu_0",
+          "wikipedia:Musik_0",
+          "wikipedia:Kayu_1110",
+          "wikipedia:Kayu_740",
+          "wikipedia:Piring_0",
+          "wikipedia:Pohon_0",
+          "wikipedia:Kayu_370",
+          "wikipedia:Seni_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kayu adalah bagian batang atau cabang serta ranting tumbuhan yang mengeras karena mengalami lignifikasi (pengayuan). Kayu digunakan untuk berbagai keperluan, mulai dari memasak, membuat perabot (meja, kursi), bahan bangunan (pintu, jendela, rangka atap), bahan kertas, dan banyak lagi. Mata kayu mengurangi kekuatan kayu sehingga akan bernilai rendah ketika digunakan sebagai struktur bangunan atau keperluan lain di mana kekuatan menjadi pertimbangan. Hasil SQL terverifikasi (indikator Domestic general government health expenditure per capita (current US$); negara Indonesia; tahun 2022): 65.96583938",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kayu_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic general government health expenditure per capita (current US$)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "65.96583938"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic general government health expenditure per capita (current US$), Indonesia 2022",
+          "value": "65.96583938"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-010",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kereta api, Apa yang membentuk rangkaian kereta api dan apa yang menyediakan gaya geraknya? Lalu berikan Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2022.",
+        "required_claims": [
+          "Kereta api adalah bentuk pengangkutan rel yang terdiri dari serangkaian kendaraan yang ditarik sepanjang jalur kereta api untuk mengangkut kargo atau penumpang.",
+          "Gaya gerak kereta api disediakan oleh lokomotif terpisah atau motor individu dalam beberapa unit.",
+          "Nilai Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia pada tahun 2022 adalah 29.2848629874109."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kereta_api_0",
+          "wikipedia:Kereta_rel_listrik_740",
+          "wikipedia:Lokomotif_0",
+          "wikipedia:Kereta_maglev_0",
+          "wikipedia:Kereta_rel_listrik_0",
+          "wikipedia:Kereta_api_370",
+          "wikipedia:Kereta_Api_Indonesia_1850",
+          "wikipedia:Kereta_rel_listrik_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kereta api () adalah bentuk pengangkutan rel yang terdiri dari serangkaian kendaraan yang ditarik sepanjang jalur kereta api untuk mengangkut kargo atau penumpang. Mulanya dikenal kereta kuda yang hanya terdiri dari satu kereta (rangkaian), kemudian dibuatlah kereta kuda yang menarik lebih dari satu rangkaian serta berjalan di jalur tertentu yang terbuat dari besi (rel) dan dinamakan sepur. Gaya gerak disediakan oleh lokomotif yang terpisah atau motor individu dalam beberapa unit. Hasil SQL terverifikasi (indikator Employment in agriculture (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2022): 29.2848629874109",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kereta_api_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in agriculture (% of total employment) (modeled ILO estimate)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "29.2848629874109"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in agriculture (% of total employment) (modeled ILO estimate), Indonesia 2022",
+          "value": "29.2848629874109"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kertas, Bagaimana kertas dihasilkan dan apa kegunaan utamanya? Lalu berikan Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2022.",
+        "required_claims": [
+          "Kertas adalah bahan tipis yang dihasilkan dari kompresi serat yang berasal dari pulp.",
+          "Kertas menjadi media utama untuk menulis, mencetak, dan melukis.",
+          "Nilai Employment in industry (% of total employment) (modeled ILO estimate) Indonesia pada tahun 2022 adalah 21.8679677163131."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kertas_0",
+          "wikipedia:Surat_1850",
+          "wikipedia:Aksara_Nusantara_2590",
+          "wikipedia:Papirus_0",
+          "wikipedia:Kertas_370",
+          "wikipedia:Karbon_5180",
+          "wikipedia:Kertas_740",
+          "wikipedia:Seni_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kertas adalah bahan tipis yang dihasilkan dari kompresi serat yang berasal dari pulp. Kertas dikenal sebagai media utama untuk menulis, mencetak, melukis, dan banyak kegunaan lain yang dapat dilakukan dengan kertas; misalnya kertas pembersih (tissue) yang digunakan untuk hidangan, kebersihan. Hasil SQL terverifikasi (indikator Employment in industry (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2022): 21.8679677163131",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kertas_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in industry (% of total employment) (modeled ILO estimate)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "21.8679677163131"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in industry (% of total employment) (modeled ILO estimate), Indonesia 2022",
+          "value": "21.8679677163131"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-012",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kesehatan, Bagaimana kesehatan didefinisikan dan apakah kesehatan hanya berarti tidak adanya penyakit? Lalu berikan Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2022.",
+        "required_claims": [
+          "Kesehatan adalah kondisi kesejahteraan fisik, mental, dan sosial yang lengkap.",
+          "Kesehatan bukan sekadar tidak adanya penyakit atau kelemahan.",
+          "Nilai Employment in services (% of total employment) (modeled ILO estimate) Indonesia pada tahun 2022 adalah 48.8471685544592."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kesehatan_0",
+          "wikipedia:Penyakit_0",
+          "wikipedia:Penyakit_740",
+          "wikipedia:Penyakit_2220",
+          "wikipedia:Kesehatan_370",
+          "wikipedia:Pelayanan_kesehatan_0",
+          "wikipedia:AIDS_1850",
+          "wikipedia:AIDS_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kesehatan atau Sehat adalah kondisi kesejahteraan fisik, mental, dan sosial yang lengkap dan bukan sekadar tidak adanya penyakit atau kelemahan. Hasil SQL terverifikasi (indikator Employment in services (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2022): 48.8471685544592",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kesehatan_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in services (% of total employment) (modeled ILO estimate)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "48.8471685544592"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in services (% of total employment) (modeled ILO estimate), Indonesia 2022",
+          "value": "48.8471685544592"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-013",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Laut, Bagaimana laut didefinisikan dan apa perannya dalam siklus alam? Lalu berikan Energy use (kg of oil equivalent per capita) Indonesia tahun 2022.",
+        "required_claims": [
+          "Laut adalah perairan asin besar yang dikelilingi seluruhnya atau sebagian oleh daratan.",
+          "Laut memengaruhi iklim Bumi dan berperan penting dalam siklus air, karbon, dan nitrogen.",
+          "Nilai Energy use (kg of oil equivalent per capita) Indonesia pada tahun 2022 adalah 958.649355730549."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Alam_1480",
+          "wikipedia:Laut_0",
+          "wikipedia:Alam_2220",
+          "wikipedia:Laut_370",
+          "wikipedia:Laut_740",
+          "wikipedia:Air_4440",
+          "wikipedia:Ekosistem_740",
+          "wikipedia:Pencarian_dan_penyelamatan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Laut adalah sebuah perairan asin besar yang dikelilingi secara menyeluruh atau sebagian oleh daratan. Laut memengaruhi iklim Bumi dan memiliki peran penting dalam siklus air, siklus karbon, dan siklus nitrogen. Oseanografi kimia yang mengkaji interaksi unsur dan molekul dalam samudra terutama pada peran samudra dalam siklus karbon dan peran karbon dioksida dalam peningkatan keasaman air laut saat ini. Hasil SQL terverifikasi (indikator Energy use (kg of oil equivalent per capita); negara Indonesia; tahun 2022): 958.649355730549",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Laut_0",
+          "wikipedia:Laut_740",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Energy use (kg of oil equivalent per capita)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "958.649355730549"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Energy use (kg of oil equivalent per capita), Indonesia 2022",
+          "value": "958.649355730549"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-014",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Mamalia, Ciri apa yang membedakan mamalia dari vertebrata lain dan berapa spesies yang masih bertahan? Lalu berikan Exports of goods and services (current US$) Indonesia tahun 2022.",
+        "required_claims": [
+          "Mamalia dicirikan oleh kelenjar susu, neokorteks, rambut, dan tiga tulang di telinga tengah.",
+          "Sekitar 6.400 spesies mamalia yang masih bertahan hingga kini telah dideskripsikan.",
+          "Nilai Exports of goods and services (current US$) Indonesia pada tahun 2022 adalah 323218198016.355."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Mamalia_0",
+          "wikipedia:Mamalia_740",
+          "wikipedia:Mamalia_5550",
+          "wikipedia:Mamalia_1850",
+          "wikipedia:Mamalia_7770",
+          "wikipedia:Mamalia_9990",
+          "wikipedia:Anjing_370",
+          "wikipedia:Carolus_Linnaeus_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Mamalia atau binatang menyusui atau (dari bahasa Latin mamma, 'payudara') adalah kelas hewan vertebrata yang dicirikan oleh adanya kelenjar susu (yang pada hewan betina menghasilkan susu sebagai sumber makanan anaknya), neokorteks, rambut, dan tiga tulang di telinga tengah. Sebagian besar, jika tidak semua, diperkirakan tetap bersifat noktural (hipotesis hambatan nokturnal), yang merupakan ciri mamalia. Sekitar 6.400 spesies mamalia yang masih sintas (bertahan hingga kini) telah dideskripsikan. Jika Mammalia dianggap sebagai kelompok mahkota, asal-usulnya dapat diperkirakan secara kasar sebagai kemunculan hewan pertama yang diketahui berhubungan lebih dekat dengan beberapa mamalia yang masih sintas (bertahan hingga kini) dibandingkan hewan yang lain. Hasil SQL terverifikasi (indikator Exports of goods and services (current US$); negara Indonesia; tahun 2022): 323218198016.355",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Mamalia_0",
+          "wikipedia:Mamalia_1850",
+          "wikipedia:Mamalia_740",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "323218198016.355"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services (current US$), Indonesia 2022",
+          "value": "323218198016.355"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-015",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Manusia, Apa nama spesies manusia dan ciri cara berjalan serta kemampuan kognitif apa yang dimilikinya? Lalu berikan Fertility rate, total (births per woman) Indonesia tahun 2022.",
+        "required_claims": [
+          "Nama spesies manusia adalah Homo sapiens.",
+          "Manusia dicirikan oleh gaya berjalan dua kaki dan kemampuan kognitif yang mumpuni berkat otak yang besar dan kompleks.",
+          "Nilai Fertility rate, total (births per woman) Indonesia pada tahun 2022 adalah 2.149."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Manusia_0",
+          "wikipedia:Spesies_0",
+          "wikipedia:Biologi_2220",
+          "wikipedia:Tumbuhan_0",
+          "wikipedia:Mamalia_5920",
+          "wikipedia:Ras_manusia_1480",
+          "wikipedia:Genus_0",
+          "wikipedia:Ubur-ubur_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Manusia (Homo sapiens) adalah spesies primata yang jumlahnya paling banyak dan tersebar luas. Manusia modern secara anatomis muncul sekitar 300.000 tahun yang lalu di Afrika, berevolusi dari Homo heidelbergensis atau spesies yang serupa dan bermigrasi keluar dari Afrika, secara bertahap menggantikan atau melakukan kawin silang dengan populasi lokal manusia purba. Mereka adalah jenis kera besar yang dicirikan oleh gaya berjalan dua kaki dan kemampuan kognitif yang mumpuni berkat otak mereka yang besar dan kompleks. Faktor gen dan lingkungan memengaruhi variasi biologis manusia dalam karakteristik tampilan, fisiologi, kerentanan terhadap penyakit, kemampuan mental, ukuran tubuh, dan rentang hidup. Hasil SQL terverifikasi (indikator Fertility rate, total (births per woman); negara Indonesia; tahun 2022): 2.149",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Manusia_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Fertility rate, total (births per woman)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "2.149"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Fertility rate, total (births per woman), Indonesia 2022",
+          "value": "2.149"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-016",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Nasi, Bagaimana nasi dimasak dan apa nama proses memasak beras tersebut? Lalu berikan Food production index (2014-2016 = 100) Indonesia tahun 2022.",
+        "required_claims": [
+          "Nasi adalah beras atau serealia lain yang telah dimasak dengan cara direbus atau dikukus.",
+          "Proses merebus atau mengukus beras dikenal sebagai menanak.",
+          "Nilai Food production index (2014-2016 = 100) Indonesia pada tahun 2022 adalah 117.14."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Nasi_0",
+          "wikipedia:Nasi_goreng_(Indonesia)_0",
+          "wikipedia:Beras_0",
+          "wikipedia:Mi_instan_370",
+          "wikipedia:Nasi_lemak_0",
+          "wikipedia:Onigiri_0",
+          "wikipedia:Susyi_0",
+          "wikipedia:Paella_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Nasi adalah beras (atau kadang-kadang serealia lain) yang telah dimasak dengan cara direbus atau dikukus. Proses merebus atau mengukus beras dikenal juga sebagai menanak. Pembuatan nasi dengan air berlebih dalam proses perebusannya akan menghasilkan bubur. Hasil SQL terverifikasi (indikator Food production index (2014-2016 = 100); negara Indonesia; tahun 2022): 117.14",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Nasi_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Food production index (2014-2016 = 100)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "117.14"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Food production index (2014-2016 = 100), Indonesia 2022",
+          "value": "117.14"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-017",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Reptil, Apa ciri tubuh reptil dan bagaimana embrio telurnya diselubungi? Lalu berikan Foreign direct investment, net inflows (% of GDP) Indonesia tahun 2022.",
+        "required_claims": [
+          "Reptil adalah kelompok hewan vertebrata berdarah dingin dengan sisik yang menutupi tubuhnya.",
+          "Reptil adalah tetrapoda dan telurnya memiliki embrio yang diselubungi membran amniotik.",
+          "Nilai Foreign direct investment, net inflows (% of GDP) Indonesia pada tahun 2022 adalah 1.87264100861425."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Reptil_0",
+          "wikipedia:Platipus_2590",
+          "wikipedia:Buaya_740",
+          "wikipedia:Vagina_0",
+          "wikipedia:Anura_370",
+          "wikipedia:Kehamilan_740",
+          "wikipedia:Ikan_mas_740",
+          "wikipedia:Biologi_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Reptil (binatang melata, atau dalam bahasa Latin \"reptans\" artinya 'melata' atau 'merayap') adalah kelompok hewan vertebrata berdarah dingin dan memiliki sisik yang menutupi tubuhnya. Reptil vivipar memberi makan janin mereka menggunakan sejenis plasenta yang mirip dengan mamalia. Reptilia adalah tetrapoda (hewan dengan empat tungkai) dan menelurkan telur yang embrionya diselubungi oleh membran amniotik. Hasil SQL terverifikasi (indikator Foreign direct investment, net inflows (% of GDP); negara Indonesia; tahun 2022): 1.87264100861425",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Reptil_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Foreign direct investment, net inflows (% of GDP)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "1.87264100861425"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Foreign direct investment, net inflows (% of GDP), Indonesia 2022",
+          "value": "1.87264100861425"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-018",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Suhu, Apa yang ditunjukkan suhu dan apa maknanya secara mikroskopis? Lalu berikan Forest area (% of land area) Indonesia tahun 2022.",
+        "required_claims": [
+          "Suhu menunjukkan derajat atau ukuran panas suatu benda.",
+          "Secara mikroskopis, suhu menunjukkan energi yang dimiliki oleh suatu benda.",
+          "Nilai Forest area (% of land area) Indonesia pada tahun 2022 adalah 48.0419900717626."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Suhu_0",
+          "wikipedia:Cuaca_0",
+          "wikipedia:Atmosfer_Bumi_1850",
+          "wikipedia:Iklim_1110",
+          "wikipedia:Gas_370",
+          "wikipedia:Termometer_0",
+          "wikipedia:Gas_1110",
+          "wikipedia:Gas_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Suhu atau temperatur adalah alat yang menunjukkan derajat atau ukuran panas suatu benda. Secara mikroskopis, suhu menunjukkan energi yang dimiliki oleh suatu benda. Alat ukur Artikel utama: Termometer Secara kualitatif, kita dapat mengetahui bahwa suhu adalah sensasi dingin atau hangatnya sebuah benda yang dirasakan ketika menyentuhnya. Hasil SQL terverifikasi (indikator Forest area (% of land area); negara Indonesia; tahun 2022): 48.0419900717626",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Suhu_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Forest area (% of land area)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "48.0419900717626"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Forest area (% of land area), Indonesia 2022",
+          "value": "48.0419900717626"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-019",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Udara, Apa itu udara dan apa sifatnya yang dapat diamati manusia? Lalu berikan GDP deflator (base year varies by country) Indonesia tahun 2022.",
+        "required_claims": [
+          "Udara adalah campuran gas yang terdapat pada permukaan Bumi.",
+          "Udara tidak tampak oleh mata, tidak berbau, dan tidak memiliki rasa.",
+          "Nilai GDP deflator (base year varies by country) Indonesia pada tahun 2022 adalah 167.276571636995."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Udara_0",
+          "wikipedia:Uap_air_0",
+          "wikipedia:Lingkungan_hidup_740",
+          "wikipedia:Laut_740",
+          "wikipedia:Pencemaran_udara_0",
+          "wikipedia:Cuaca_370",
+          "wikipedia:Uap_0",
+          "wikipedia:Fosforus_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Udara merujuk kepada campuran gas yang terdapat pada permukaan bumi. Kehadiran udara hanya dapat dilihat dari adanya angin yang menggerakan benda. Hasil SQL terverifikasi (indikator GDP deflator (base year varies by country); negara Indonesia; tahun 2022): 167.276571636995",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Udara_0",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP deflator (base year varies by country)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "167.276571636995"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP deflator (base year varies by country), Indonesia 2022",
+          "value": "167.276571636995"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      },
+      {
+        "qid": "v7-hybrid-020",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Zebra, Apa ciri khas zebra dan berapa spesies zebra yang masih ada? Lalu berikan GDP growth (annual %) Indonesia tahun 2022.",
+        "required_claims": [
+          "Zebra adalah hewan dari Afrika yang dikenal karena tubuhnya berbelang hitam-putih.",
+          "Ada tiga spesies zebra yang masih ada saat ini.",
+          "Nilai GDP growth (annual %) Indonesia pada tahun 2022 adalah 5.30719722664799."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Zebra_0",
+          "wikipedia:Zebra_370",
+          "wikipedia:Zebra_1110",
+          "wikipedia:Zebra_740",
+          "wikipedia:Zebra_4070",
+          "wikipedia:Zebra_3700",
+          "wikipedia:Zebra_2590",
+          "wikipedia:Zebra_4810"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Setiap individu zebra memiliki pola belang-belang yang khas. Zebra dataran memiliki panggilan khas bernada tinggi yang terdengar seperti \"a-ha, a-ha, a-ha\" atau \"kwa-ha, kaw-ha, ha, ha\". Terdapat tiga spesies yang masih ada saat ini, yaitu zebra grévy (Equus grevyi), zebra dataran (E. (2013): Spesies yang masih ada Rekaman fosil Selain tiga spesies yang masih ada hingga kini, beberapa fosil zebra juga telah ditemukan. Hasil SQL terverifikasi (indikator GDP growth (annual %); negara Indonesia; tahun 2022): 5.30719722664799",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Zebra_0",
+          "wikipedia:Zebra_3700",
+          "wikipedia:Zebra_370",
+          "sql_result"
+        ],
+        "abstained": false,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP growth (annual %)' AND year = 2022 LIMIT 200",
+        "sql_rows": [
+          [
+            "5.30719722664799"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP growth (annual %), Indonesia 2022",
+          "value": "5.30719722664799"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": "Tuned development rerun with identical retrieval and SQL evidence; claims remain unreviewed."
+        }
+      }
+    ]
+  }
+}

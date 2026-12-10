@@ -1,0 +1,1869 @@
+{
+  "benchmark": "grounded v5 holdout end-to-end benchmark",
+  "dataset": "eval\\grounded_v5_holdout.jsonl",
+  "n_items": 40,
+  "versions": [
+    "v7"
+  ],
+  "scoring": "Review route, retrieved evidence, required claims, SQL value, and unsupported claims manually.",
+  "results": {
+    "v7": [
+      {
+        "qid": "v5-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Saturnus, Dalam urutan keberapa dari Matahari Saturnus berada, dan bagaimana ukurannya dibandingkan dengan planet lain?",
+        "required_claims": [
+          "Saturnus adalah planet keenam dari Matahari.",
+          "Saturnus merupakan planet terbesar kedua di Tata Surya setelah Jupiter."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Saturnus_0",
+          "wikipedia:Planet_3330",
+          "wikipedia:Saturnus_370",
+          "wikipedia:Bulan_2960",
+          "wikipedia:Planet_0",
+          "wikipedia:Planet_5920",
+          "wikipedia:Saturnus_1850",
+          "wikipedia:Saturnus_3700"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Saturnus (serapan dari ) atau zohal (serapan dari ) adalah planet keenam dari Matahari dan merupakan planet terbesar kedua di Tata Surya setelah Jupiter. Terdapat planet minor yang mengitari Matahari di titik Lagrangian yang stabil, dinamai L4 and L5, terletak pada sudut 60° terhadap Saturnus di sepanjang orbitnya. Planet raksasa lainnya, Jupiter, Uranus, dan Neptunus juga memiliki bentuk semacam ini, tetapi tidak terlalu pepat seperti Saturnus. Pengamatan Saturnus adalah planet terjauh dari lima planet yang dapat dengan mudah dilihat menggunakan mata telanjang dari Bumi, empat planet lainnya adalah Merkurius, Venus, Mars, dan Jupiter.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Saturnus_0",
+          "wikipedia:Saturnus_1850",
+          "wikipedia:Saturnus_3700"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gunung Agung, Apa gunung tertinggi di Pulau Bali dan berapa ketinggian Gunung Agung?",
+        "required_claims": [
+          "Gunung Agung adalah gunung tertinggi di Pulau Bali.",
+          "Ketinggian Gunung Agung adalah 3.142 mdpl."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gunung_Agung_0",
+          "wikipedia:Bali_0",
+          "wikipedia:Gunung_Agung_740",
+          "wikipedia:Geografi_Indonesia_1480",
+          "wikipedia:Pura_Besakih_0",
+          "wikipedia:Kabupaten_Buleleng_370",
+          "wikipedia:Gunung_Agung_1110",
+          "wikipedia:I_Gusti_Ngurah_Rai_3330"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Gunung Agung adalah gunung tertinggi di pulau Bali dengan ketinggian 3.142 mdpl. Mengutip buku Custodian of the Sacred Mountains: Budaya dan Masyarakat di Pulau Bali karya Thomas A Reuter, menuturkan bahwa Maharesi Markandeya, orang pertama yang memimpin pelarian Majapahit ke Bali, baru berhasil menetap di Bali datang ke kaki Gunung Agung.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gunung_Agung_0",
+          "wikipedia:Gunung_Agung_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Gunung Slamet, Di provinsi mana Gunung Slamet berada dan berapa ketinggiannya?",
+        "required_claims": [
+          "Gunung Slamet berada di Jawa Tengah.",
+          "Gunung Slamet memiliki ketinggian 3.432 mdpl."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gunung_Slamet_0",
+          "wikipedia:Jawa_Tengah_740",
+          "wikipedia:Gunung_Slamet_370",
+          "wikipedia:Jawa_Tengah_370",
+          "wikipedia:Kabupaten_Banyumas_0",
+          "wikipedia:Jawa_2220",
+          "wikipedia:Kabupaten_Tegal_370",
+          "wikipedia:Gunung_Slamet_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Gunung Slamet () adalah sebuah gunung berapi kerucut tipe A yang berada di Jawa Tengah, Indonesia, dan merupakan gunung tunggal yang terpisah dari pegunungan. Gunung Slamet merupakan gunung dengan suhu rata-rata paling dingin di pulau Jawa serta salah satu daerah dengan curah hujan tahunan paling tinggi di Indonesia yaitu 8.134,00 milimeter (mm) per tahun. Gunung Slamet memiliki ketinggian 3.432 mdpl dan terletak di antara 5 kabupaten, yaitu Kabupaten Banyumas, Kabupaten Purbalingga, Kabupaten Pemalang, Kabupaten Tegal dan Kabupaten Brebes.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gunung_Slamet_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Padang, Apa kedudukan Padang di pantai barat Sumatra dan di Provinsi Sumatera Barat?",
+        "required_claims": [
+          "Padang adalah kota terbesar di pantai barat Pulau Sumatra.",
+          "Padang adalah ibu kota Provinsi Sumatera Barat."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Padang_0",
+          "wikipedia:Kota_Padang_740",
+          "wikipedia:Kota_Padang_370",
+          "wikipedia:Orang_Minangkabau_0",
+          "wikipedia:Kota_Padang_1110",
+          "wikipedia:Sumatra_1480",
+          "wikipedia:Kota_Pariaman_0",
+          "wikipedia:Kota_Padang_Panjang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Padang adalah kota terbesar di pantai barat Pulau Sumatra sekaligus ibu kota Provinsi Sumatera Barat, Indonesia. Pada 29 Mei 1958, Gubernur Sumatera Barat melalui Surat Keputusan Nomor 1/g/PD/1958, secara de facto memindahkan ibu kota provinsi Sumatera Barat dari Bukittinggi ke Padang.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Padang_0",
+          "wikipedia:Kota_Padang_740"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Ambon, Apa kedudukan Ambon di Provinsi Maluku dan di bagian mana Pulau Ambon kota ini berdiri?",
+        "required_claims": [
+          "Ambon adalah ibu kota dan kota terbesar Provinsi Maluku.",
+          "Kota Ambon berdiri di bagian selatan Pulau Ambon."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Ambon_0",
+          "wikipedia:Maluku_1110",
+          "wikipedia:Maluku_1480",
+          "wikipedia:Maluku_0",
+          "wikipedia:Kota_Ambon_1110",
+          "wikipedia:Kabupaten_Maluku_Tengah_0",
+          "wikipedia:Pulau_Seram_0",
+          "wikipedia:Maluku_2220"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Dalam pembangunan, masyarakat pekerja mendirikan organisasi berbentuk perkampungan seperti Soya yang menjadi dasar Kota Ambon karena di dalam perkembangan selanjutnya masyarakat tersebut sudah menjadi masyarakat geneologis teritorial yang teratur. Pemerintahan Kota Ambon berdiri dengan dasar hukum UU Nomor 60 Tahun 1958 yang diluncurkan pada 17 Juli 1958. Kota yang berdiri di selatan Pulau Ambon ini berawal dari pendirian sebuah benteng yang senantiasa menjadi pusat pertumbuhan kota. Kota Ambon merupakan bagian dari Provinsi Maluku.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Ambon_0",
+          "wikipedia:Kota_Ambon_1110"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Jayapura, Provinsi apa yang beribu kota di Jayapura dan kapan kota ini didirikan?",
+        "required_claims": [
+          "Kota Jayapura adalah ibu kota Provinsi Papua.",
+          "Kota Jayapura didirikan pada 7 Maret 1910."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Jayapura_0",
+          "wikipedia:Papua_0",
+          "wikipedia:Kabupaten_Jayapura_0",
+          "wikipedia:Papua_3700",
+          "wikipedia:Kota_Jayapura_370",
+          "wikipedia:Jawa_Barat_0",
+          "wikipedia:Kota_Sorong_0",
+          "wikipedia:Kepulauan_Riau_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Kota Jayapura adalah sebuah kota dan juga ibu kota dari Provinsi Papua, Indonesia. Kota ini merupakan ibu kota provinsi yang terletak paling Timur di Indonesia, dan berbatasan langsung dengan negara tetangga Papua Nugini, yang terletak di Teluk Jayapura. Kota ini didirikan oleh Kapten Infanteri F.J.P.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Jayapura_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-007",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Nusa Tenggara Timur, Di kota mana ibu kota Nusa Tenggara Timur berada dan berapa jumlah kabupaten/kota provinsi itu?",
+        "required_claims": [
+          "Ibu kota Nusa Tenggara Timur berada di Kota Kupang.",
+          "Nusa Tenggara Timur memiliki 22 kabupaten/kota."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Nusa_Tenggara_Timur_0",
+          "wikipedia:Nusa_Tenggara_Barat_0",
+          "wikipedia:Kota_Mataram_0",
+          "wikipedia:Kabupaten_Ende_0",
+          "wikipedia:Kabupaten_Ngada_0",
+          "wikipedia:Kabupaten_Sumba_Timur_0",
+          "wikipedia:Kalabahi_(kota)_0",
+          "wikipedia:Kabupaten_Timor_Tengah_Utara_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Nusa Tenggara Timur (disingkat NTT) adalah sebuah provinsi di Indonesia yang meliputi bagian timur Kepulauan Nusa Tenggara. Provinsi ini terdiri dari 1.192 pulau, tiga pulau utama di Nusa Tenggara Timur adalah Pulau Flores, Pulau Sumba dan Pulau Timor (bagian barat). Provinsi ini memiliki ibu kota di Kota Kupang dan memiliki 22 kabupaten/kota. Hari terbentuknya provinsi Nusa Tenggara Timur dilukiskan melalui jumlah padi (14) dan tahun 1958 tertera langsung pada sudut bawah lambang.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Nusa_Tenggara_Timur_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-008",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Maluku, Apa ibu kota Provinsi Maluku dan wilayah perairan apa yang berbatasan dengannya di utara?",
+        "required_claims": [
+          "Ibu kota Provinsi Maluku adalah Ambon.",
+          "Provinsi Maluku berbatasan dengan Laut Seram di utara."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Maluku_0",
+          "wikipedia:Kepulauan_Maluku_0",
+          "wikipedia:Kota_Ternate_0",
+          "wikipedia:Kabupaten_Kepulauan_Tanimbar_0",
+          "wikipedia:Kabupaten_Halmahera_Utara_0",
+          "wikipedia:Kabupaten_Kepulauan_Sula_0",
+          "wikipedia:Maluku_Utara_1110",
+          "wikipedia:Kabupaten_Halmahera_Selatan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Ibu kota dan kota terbesarnya ialah kota Ambon. Pulau Seram sebagai nusa ina (pulau ibu) memegang kunci sebagai pusat penyebaran penduduk ke seluruh penjuru Kepulauan Maluku. Setelah masa penjajahan, Maluku tetap dipertahankan seutuhnya sebagai provinsi sebelum Maluku Utara dimekarkan menjadi provinsi sendiri pada akhir abad ke-20. Provinsi ini berbatasan dengan Laut Seram di Utara, Samudra Hindia dan Laut Arafura di Selatan, Papua di Timur, dan Sulawesi di Barat.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Maluku_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-009",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Papua Barat, Di kota mana ibu kota Papua Barat berada dan apa nama lama provinsi ini?",
+        "required_claims": [
+          "Ibu kota Papua Barat terletak di Manokwari.",
+          "Papua Barat dahulu bernama Irian Jaya Barat."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Papua_Barat_0",
+          "wikipedia:Papua_0",
+          "wikipedia:Kota_Sorong_0",
+          "wikipedia:Manokwari_(kota)_0",
+          "wikipedia:Kota_Jayapura_370",
+          "wikipedia:Kabupaten_Nabire_0",
+          "wikipedia:Indonesia_16280",
+          "wikipedia:Kota_Jayapura_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Papua Barat (disingkat Pabar; dahulu Irian Jaya Barat) adalah sebuah provinsi Indonesia yang terletak di ujung barat Pulau Papua. Papua Barat sebagai pemekaran dari Provinsi Papua merupakan provinsi yang memiliki status otonomi khusus.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Papua_Barat_0"
+        ],
+        "abstained": true,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-010",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Jawa Timur, Apa ibu kota Jawa Timur dan berapa luas wilayah provinsi ini?",
+        "required_claims": [
+          "Ibu kota Jawa Timur adalah Kota Surabaya.",
+          "Luas wilayah Jawa Timur adalah 48.033 km²."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Jawa_Timur_0",
+          "wikipedia:Kota_Surabaya_0",
+          "wikipedia:Jawa_2960",
+          "wikipedia:Jawa_Tengah_0",
+          "wikipedia:Kabupaten_Jombang_0",
+          "wikipedia:Kota_Kediri_0",
+          "wikipedia:Kota_Semarang_0",
+          "wikipedia:Kabupaten_Probolinggo_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Ibu kotanya adalah Kota Surabaya. Era klasik Prasasti Dinoyo yang ditemukan di dekat Kota Malang adalah sumber tertulis tertua di Jawa Timur, yakni bertahun 760. Jawa Timur memiliki wilayah terluas di antara enam provinsi di pulau Jawa, dan memiliki jumlah penduduk terbanyak kedua di Indonesia setelah Jawa Barat. Jawa Timur (disingkat Jatim, , ) adalah sebuah wilayah provinsi yang terletak di bagian timur Pulau Jawa, Indonesia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Jawa_Timur_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-011",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Kalimantan Timur, Apa ibu kota Kalimantan Timur dan berapa luas totalnya?",
+        "required_claims": [
+          "Ibu kota Kalimantan Timur adalah Kota Samarinda.",
+          "Luas total Kalimantan Timur adalah 127.346,92 km²."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kalimantan_Timur_0",
+          "wikipedia:Kota_Samarinda_0",
+          "wikipedia:Kalimantan_Timur_740",
+          "wikipedia:Kalimantan_Timur_1110",
+          "wikipedia:Kabupaten_Kutai_Timur_0",
+          "wikipedia:Kalimantan_1480",
+          "wikipedia:Kabupaten_Kutai_Kartanegara_0",
+          "wikipedia:Kabupaten_Bulungan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Lembaran Negara No.72 Tahun 1959 terdiri atas: Pembentukan 2 kotamadya, yaitu: Kotamadya Samarinda, dengan Kota Samarinda sebagai ibu kotanya dan sekaligus sebagai ibu kota Provinsi Kalimantan Timur. Kotamadya Balikpapan, dengan kota Balikpapan sebagai ibu kotanya dan merupakan pintu gerbang Kalimantan Timur. Provinsi Kalimantan Timur sebelum dimekarkan menjadi Kalimantan Utara merupakan provinsi terluas kedua di Indonesia setelah Papua, dengan luas 194.489 km persegi yang hampir sama dengan Pulau Jawa atau sekitar 6,8% dari total luas wilayah Indonesia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kalimantan_Timur_740",
+          "wikipedia:Kalimantan_Timur_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-012",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Emas, Apa lambang kimia emas dan berapa nomor atomnya?",
+        "required_claims": [
+          "Lambang kimia emas adalah Au.",
+          "Nomor atom emas adalah 79."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Emas_0",
+          "wikipedia:Unsur_kimia_3330",
+          "wikipedia:Nomor_atom_1110",
+          "wikipedia:Karbon_0",
+          "wikipedia:Unsur_kimia_3700",
+          "wikipedia:Osmium_0",
+          "wikipedia:Unsur_kimia_1110",
+          "wikipedia:Nomor_atom_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Emas adalah sebuah unsur kimia dengan lambang Au () dan nomor atom 79. Emas juga larut dalam raksa, membentuk paduan amalgam, dan karena emas bertindak hanya sebagai zat terlarut, ini bukanlah reaksi kimia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Emas_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-013",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Perak, Apa simbol kimia perak dan sifat konduktivitas apa yang dimilikinya dibanding semua logam?",
+        "required_claims": [
+          "Simbol kimia perak adalah Ag.",
+          "Perak memiliki konduktivitas listrik dan termal tertinggi di antara semua logam."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Perak_0",
+          "wikipedia:Karbon_0",
+          "wikipedia:Logam_1480",
+          "wikipedia:Logam_2590",
+          "wikipedia:Logam_2960",
+          "wikipedia:Nonlogam_0",
+          "wikipedia:Metaloid_5180",
+          "wikipedia:Metaloid_4810"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Perak digunakan industri dalam stop kontak dan konduktor listrik, pada cermin khusus, pelapis jendela dan dalam katalisis reaksi kimia. Simbolnya adalah Ag, dari bahasa Latin argentum, dari akar PIE yang direkonstruksi sebagai *h₂erǵ-, \"abu-abu\" atau \"bersinar\". Sebuah logam transisi lunak, putih, dan berkilau, ia memiliki konduktivitas listrik, konduktivitas termal, dan reflektivitas tertinggi di antara semua logam. Perak murni memiliki konduktivitas termal tertinggi di antara seluruh logam, meskipun karbon nonlogam dalam bentuk intan dan helium-4 superfluida lebih tinggi.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Perak_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-014",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Besi, Apa simbol kimia besi dan berapa nomor atomnya?",
+        "required_claims": [
+          "Simbol kimia besi adalah Fe.",
+          "Nomor atom besi adalah 26."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Besi_0",
+          "wikipedia:Unsur_kimia_5550",
+          "wikipedia:Unsur_kimia_0",
+          "wikipedia:Unsur_kimia_3700",
+          "wikipedia:Unsur_kimia_4810",
+          "wikipedia:Unsur_kimia_3330",
+          "wikipedia:Nikel_0",
+          "wikipedia:Unsur_kimia_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Besi adalah unsur kimia dengan simbol Fe (dari ) dan nomor atom 26. Senyawa kimia besi memiliki banyak manfaat.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Besi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-015",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Elektron, Apa muatan elektron dan bagaimana simbol penulisannya, serta berapa massanya dibanding massa proton?",
+        "required_claims": [
+          "Elektron bermuatan negatif dan umumnya ditulis sebagai e-.",
+          "Massa elektron sekitar 1/1836 massa proton."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Elektron_0",
+          "wikipedia:Elektron_2220",
+          "wikipedia:Atom_1850",
+          "wikipedia:Proton_0",
+          "wikipedia:Listrik_1110",
+          "wikipedia:Atom_740",
+          "wikipedia:Kimia_2220",
+          "wikipedia:Ion_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Elektron memiliki muatan listrik sebesar -1,602 × 10−19 coulomb, yang digunakan sebagai satuan standar untuk muatan partikel subatom. Oleh karena simbol e digunakan untuk merujuk pada muatan elementer, elektron umumnya disimbolkan sebagai , dengan tanda minus mengindikasikan muatan negatif. Elektron memiliki massa sekitar 1/1836 massa proton. Rasio antara massa proton dengan massa elektron adalah sekitar 1836.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Elektron_2220",
+          "wikipedia:Elektron_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-016",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Atom, Partikel apa yang menyusun atom dan partikel apa yang menyusun inti atom?",
+        "required_claims": [
+          "Atom terdiri atas inti atom serta elektron-elektron yang mengelilinginya.",
+          "Inti atom terdiri atas neutron dan proton."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Atom_1850",
+          "wikipedia:Elektron_1110",
+          "wikipedia:Materi_370",
+          "wikipedia:Proton_0",
+          "wikipedia:Elektron_0",
+          "wikipedia:Kimia_2220",
+          "wikipedia:Molekul_0",
+          "wikipedia:Materi_0"
+        ],
+        "gold_chunk_retrieved": false,
+        "answer": "Komponen-komponen atom Partikel subatom Walaupun awalnya kata atom berarti suatu partikel yang tidak dapat dipotong-potong lagi menjadi partikel yang lebih kecil, dalam terminologi ilmu pengetahuan modern, atom tersusun atas berbagai partikel subatom. Partikel-partikel penyusun atom ini adalah elektron, proton, dan neutron. Inti atom Inti atom terdiri atas proton dan neutron yang terikat bersama pada pusat atom. Secara kolektif, proton dan neutron tersebut disebut sebagai nukleon (partikel penyusun inti).",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Atom_1850"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-017",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Listrik, Fenomena apa yang berkaitan dengan listrik dan sebutkan beberapa efek yang ditimbulkannya?",
+        "required_claims": [
+          "Listrik berkaitan dengan kehadiran dan aliran muatan listrik.",
+          "Efek listrik yang umum meliputi petir, listrik statis, induksi elektromagnetik, dan arus listrik."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Listrik_0",
+          "wikipedia:Cuaca_740",
+          "wikipedia:Elektromagnetisme_0",
+          "wikipedia:Efek_fotolistrik_740",
+          "wikipedia:Atom_4070",
+          "wikipedia:Listrik_1480",
+          "wikipedia:Listrik_3700",
+          "wikipedia:Mati_listrik_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Listrik adalah rangkaian fenomena fisika yang berhubungan dengan kehadiran dan aliran muatan listrik. Arus listrik menghasilkan medan magnet dan perubahan medan magnet menghasilkan arus listrik Pada teknik elektro, listrik digunakan untuk: tenaga listrik yang digunakan untuk menghidupkan peralatan elektronik yang berhubungan dengan sirkuit listrik yang melibatkan komponen listrik aktif seperti tabung vakum, transistor, dioda dan sirkuit terintegrasi Fenomena listrik telah dipelajari sejak zaman purba, meskipun pemahaman secara teoritisnya berkembang lamban hingga abad ke-17 dan 18.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Listrik_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-018",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Karbon, Apa lambang kimia karbon dan berapa nomor atomnya?",
+        "required_claims": [
+          "Lambang kimia karbon adalah C.",
+          "Nomor atom karbon adalah 6."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Karbon_0",
+          "wikipedia:Unsur_kimia_1110",
+          "wikipedia:Atom_2960",
+          "wikipedia:Boron_0",
+          "wikipedia:Lantanum_0",
+          "wikipedia:Nomor_atom_0",
+          "wikipedia:Unsur_kimia_2590",
+          "wikipedia:Unsur_kimia_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Karbon (dari \"arang\") atau zat arang adalah sebuah unsur kimia dengan lambang C dan nomor atom 6. Karbon diketahui membentuk hampir sepuluh juta senyawa, sebagian besar dari semua senyawa kimia.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Karbon_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-019",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Helium, Bagaimana sifat dasar helium dan termasuk golongan unsur apa helium?",
+        "required_claims": [
+          "Helium tidak berwarna, tidak berbau, tidak berasa, tidak beracun, hampir inert, dan berupa gas monatomik.",
+          "Helium merupakan unsur pertama pada golongan gas mulia."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Helium_0",
+          "wikipedia:Gas_mulia_0",
+          "wikipedia:Gas_0",
+          "wikipedia:Helium_3700",
+          "wikipedia:Unsur_kimia_370",
+          "wikipedia:Helium_2220",
+          "wikipedia:Helium_2590",
+          "wikipedia:Helium_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Dalam model ini, helium cair di bawah titik lambdanya dipandang mengandung sebagian atom helium dalam keadaan dasar yang bersifat superfluida dan mengalir dengan nilai viskositas persis nol, dan sebagian lainnya dalam keadaan tereksitasi, yang berperilaku sama seperti cairan biasa lainnya. Helium radiogenik ini terperangkap di dalam gas bumi dengan konsentrasi sebagai 7% volume, yang darinya dapat diekstraksi secara komersial menggunakan proses pemisahan temperatur rendah yang disebut distilasi fraksional. Helium tak berwarna, tak berbau, tak berasa, tak beracun, hampir inert, berupa gas monatomik, dan merupakan unsur pertama pada golongan gas mulia dalam tabel periodik. Keberadaan dan produksi helium Kelimpahan alami Walaupun cukup jarang ditemukan di Bumi, helium adalah unsur paling berlimpah kedua setelah hidrogen di alam semesta, mencakupi 23% massa barion alam semesta.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Helium_2590",
+          "wikipedia:Helium_0",
+          "wikipedia:Helium_3700"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-doc-020",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Atmosfer Bumi, Apa yang melingkupi Bumi sebagai atmosfer dan berapa lapisan suhu yang menyusunnya?",
+        "required_claims": [
+          "Atmosfer Bumi adalah lapisan gas yang melingkupi Bumi.",
+          "Berdasarkan suhu, atmosfer tersusun atas lima lapisan: troposfer, stratosfer, mesosfer, termosfer, dan eksosfer."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Atmosfer_Bumi_0",
+          "wikipedia:Atmosfer_Bumi_1110",
+          "wikipedia:Pesawat_terbang_2960",
+          "wikipedia:Bumi_2590",
+          "wikipedia:Bumi_2220",
+          "wikipedia:Atmosfer_Bumi_1850",
+          "wikipedia:Alam_1110",
+          "wikipedia:Atmosfer_Bumi_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Atmosfer bumi atau angkasa adalah lapisan gas yang melingkupi bumi, dari permukaannya sampai jauh di luar angkasa. Atmosfer Bumi terdiri atas nitrogen (78.17%) dan oksigen (20.97%), dengan sedikit argon (0.9%), karbondioksida (variabel, tetapi sekitar 0.0357%), uap air, dan gas lainnya. Berdasarkan suhunya, atmosfer tersusun dari lima lapisan dengan suhu yang berbeda-beda yaitu troposfer, stratosfer, mesosfer, termosfer, dan eksosfer. Susunan atmosfer terdiri dari lapisan yang dibedakan berdasarkan komposisi, reaksi kimia, ionisasi, dan tingkatan suhunya.",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Atmosfer_Bumi_0"
+        ],
+        "abstained": false,
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "sql_query_correct": null,
+        "sql_result_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Bogor, Di provinsi mana Bogor berada dan berapa jumlah penduduknya pada pertengahan 2023? Lalu berikan Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Bogor terletak di Provinsi Jawa Barat.",
+          "Jumlah penduduk Kota Bogor pada pertengahan 2023 adalah 1.122.772 jiwa.",
+          "Nilai Access to electricity (% of population) Indonesia tahun 2024 adalah 99.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Bogor_0",
+          "wikipedia:Kabupaten_Bogor_0",
+          "wikipedia:Kota_Bogor_1110",
+          "wikipedia:Kota_Depok_0",
+          "wikipedia:Kabupaten_Bogor_1850",
+          "wikipedia:Kepulauan_Riau_0",
+          "wikipedia:Cibinong,_Bogor_0",
+          "wikipedia:Kebun_Raya_Bogor_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Bogor (, ) adalah sebuah kota yang terletak di provinsi Jawa Barat, Indonesia. Kerajaan Sunda yang memiliki ibukota di Pajajaran diyakini terletak di Kota Bogor, dan menjadi pusat pemerintahan Prabu Siliwangi yang dinobatkan pada 3 Juni 1482. Pada pertengahan tahun 2023, jumlah penduduk Kota Bogor sebanyak 1.122.772 jiwa, dengan kepadatan 10.001 jiwa/km². Suku bangsa Berdasarkan data Sensus Penduduk Indonesia 2000, sebagian besar penduduk Kota Bogor adalah orang Sunda sebagai pribumi, diikuti oleh Tionghoa, Jawa, Betawi, Batak, Minangkabau, dan suku lainnya. Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2024): 99.9",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Bogor_0",
+          "wikipedia:Kota_Bogor_1110",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2024 ORDER BY year ASC LIMIT 1",
+        "sql_rows": [
+          [
+            "99.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": false,
+        "sql_result_correct": false,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Malang, Di provinsi mana Malang berada dan kapan kota ini didirikan? Lalu berikan Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2024.",
+        "required_claims": [
+          "Malang terletak di Provinsi Jawa Timur.",
+          "Kota Malang didirikan pada 1 April 1914.",
+          "Nilai Adolescent fertility rate (births per 1,000 women ages 15-19) Indonesia tahun 2024 adalah 25.646."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Malang_0",
+          "wikipedia:Kota_Malang_740",
+          "wikipedia:Kabupaten_Malang_0",
+          "wikipedia:Kota_Malang_1110",
+          "wikipedia:Kota_Batu_0",
+          "wikipedia:Kota_Malang_1480",
+          "wikipedia:Karangploso,_Malang_0",
+          "wikipedia:Pujon,_Malang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Malang (Jawa: Malang; Osob Kiwalan: Ngalam) adalah sebuah kota yang terletak di provinsi Jawa Timur, Indonesia, Kota terbesar kedua di Jawa Timur setelah Surabaya, dan kota terbesar ke-12 di Indonesia. Malang berstatus sebagai kota yang menjadi bagian dari Provinsi Jawa Timur. Kota ini didirikan pada masa Pemerintahan Belanda pada tanggal 1 April 1914 dengan E.K Broeveldt sebagai wali kota pertama. Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2024): 25.646",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Malang_0",
+          "wikipedia:Kota_Malang_1110",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "25.646"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate (births per 1,000 women ages 15-19), Indonesia 2024",
+          "value": "25.646"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Denpasar, Apa kedudukan Denpasar di Provinsi Bali dan bagaimana ukurannya di Kepulauan Nusa Tenggara? Lalu berikan Consumer price index (2010 = 100) Indonesia tahun 2024.",
+        "required_claims": [
+          "Denpasar adalah ibu kota sekaligus pusat pemerintahan dan perekonomian Provinsi Bali.",
+          "Denpasar adalah kota terbesar di Kepulauan Nusa Tenggara.",
+          "Nilai Consumer price index (2010 = 100) Indonesia tahun 2024 adalah 172.741444317759."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Denpasar_0",
+          "wikipedia:Bali_370",
+          "wikipedia:Bali_0",
+          "wikipedia:Kota_Denpasar_1850",
+          "wikipedia:Kota_Denpasar_370",
+          "wikipedia:Kota_Denpasar_740",
+          "wikipedia:Bali_2220",
+          "wikipedia:Bali_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Sementara untuk tingkat Sekolah Dasar sederajat hingga Sekolah Menengah Atas sederajat, hingga tahun ajaran 2021/2022, jumlah sekolah di Denpasar sebanyak 399 sekolah. Denpasar () adalah ibu kota dan sekaligus menjadi pusat pemerintahan dan perekonomian dari provinsi Bali, Indonesia. Denpasar adalah kota terbesar di Kepulauan Nusa Tenggara dan kota terbesar kedua di wilayah Indonesia Timur setelah Kota Makassar. Negara pesaing ini lebih memaksimalkan besarnya skala produksi dengan memanfaatkan teknologi industri, sedangkan di Kota Denpasar industri kerajinan ini masih mempertahankan keterampilan tangan (hand made'') sehingga menjadi kendala pada pemenuhan kuantitas produksinya. Hasil SQL terverifikasi (indikator Consumer price index (2010 = 100); negara Indonesia; tahun 2024): 172.741444317759",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Denpasar_740",
+          "wikipedia:Kota_Denpasar_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Consumer price index (2010 = 100)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "172.741444317759"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Consumer price index (2010 = 100), Indonesia 2024",
+          "value": "172.741444317759"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Manado, Provinsi apa yang beribu kota di Manado dan berapa jumlah kecamatan serta kelurahannya? Lalu berikan Domestic credit to private sector (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Manado adalah ibu kota Provinsi Sulawesi Utara.",
+          "Kota Manado memiliki 11 kecamatan dan 87 kelurahan/desa.",
+          "Nilai Domestic credit to private sector (% of GDP) Indonesia tahun 2024 adalah 36.3924067095141."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Manado_0",
+          "wikipedia:Kota_Manado_740",
+          "wikipedia:Perangkat_daerah_1110",
+          "wikipedia:Kota_Manado_2960",
+          "wikipedia:Kota_Ternate_5180",
+          "wikipedia:Kota_Manado_1110",
+          "wikipedia:Kota_Manado_370",
+          "wikipedia:Kabupaten_Minahasa_Utara_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Manado atau Menado adalah ibu kota dari provinsi Sulawesi Utara, Indonesia. Wali kota Manado bertanggungjawab atas wilayah Manado kepada gubernur provinsi Sulawesi Utara. Tabel di bawah ini adalah daftar kecamatan beserta luas dan jumlah kelurahannya, yaitu: Penduduk Suku bangsa Saat ini penduduk kota Manado dominan berasal dari suku Minahasa, karena wilayah Manado merupakan berada di tanah atau daerah Minahasa. Kota Manado memiliki 11 kecamatan serta 87 kelurahan dan desa. Hasil SQL terverifikasi (indikator Domestic credit to private sector (% of GDP); negara Indonesia; tahun 2024): 36.3924067095141",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Manado_0",
+          "wikipedia:Kota_Manado_740",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Domestic credit to private sector (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "36.3924067095141"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Domestic credit to private sector (% of GDP), Indonesia 2024",
+          "value": "36.3924067095141"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Pontianak, Provinsi apa yang beribu kota di Pontianak dan berapa luas wilayah kota ini? Lalu berikan Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2024.",
+        "required_claims": [
+          "Pontianak adalah ibu kota Provinsi Kalimantan Barat.",
+          "Luas Kota Pontianak adalah 118,31 km².",
+          "Nilai Employment in agriculture (% of total employment) (modeled ILO estimate) Indonesia tahun 2024 adalah 27.9600749776458."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Pontianak_0",
+          "wikipedia:Kota_Pontianak_1110",
+          "wikipedia:Nusa_Tenggara_Timur_740",
+          "wikipedia:Kota_Pontianak_740",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Labuhan_Haji,_Aceh_Selatan_1110",
+          "wikipedia:Bali_0",
+          "wikipedia:Banten_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Pontianak (Jawi: كوتا ڤونتيانق, , Hakka: Khuntîen) adalah ibu kota Provinsi Kalimantan Barat, Indonesia yang sekaligus menjadi pusat pemerintahan dan perekonomian dari Provinsi Kalimantan Barat. Perlintasan dua sungai tersebut diabadikan menjadi lambang Kota Pontianak. Selain karena sungainya, Pontianak juga dikenal luas sebagai Kota Khatulistiwa karena letaknya yang berada di garis ekuator/khatulistiwa. Kota Pontianak termasuk beriklim tropis dengan suhu tinggi (28-32 °C dan siang hari 30 °C). Hasil SQL terverifikasi (indikator Employment in agriculture (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2024): 27.9600749776458",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Pontianak_0",
+          "wikipedia:Kota_Pontianak_740",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in agriculture (% of total employment) (modeled ILO estimate)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "27.9600749776458"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in agriculture (% of total employment) (modeled ILO estimate), Indonesia 2024",
+          "value": "27.9600749776458"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kota Kupang, Provinsi apa yang beribu kota di Kota Kupang dan apa kedudukan kota ini di Pulau Timor? Lalu berikan Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kota Kupang adalah ibu kota Provinsi Nusa Tenggara Timur.",
+          "Kota Kupang adalah kota terbesar di Pulau Timor.",
+          "Nilai Employment in industry (% of total employment) (modeled ILO estimate) Indonesia tahun 2024 adalah 22.2861723546005."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kota_Kupang_0",
+          "wikipedia:Pulau_Timor_0",
+          "wikipedia:Timor_Barat_0",
+          "wikipedia:Kabupaten_Kupang_0",
+          "wikipedia:Dili_370",
+          "wikipedia:Nusa_Tenggara_Timur_740",
+          "wikipedia:Kota_Kupang_1110",
+          "wikipedia:Kota_Kupang_2590"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Kota Kupang adalah sebuah kota dan sekaligus ibu kota provinsi Nusa Tenggara Timur, Indonesia. Sebagai kota terbesar di provinsi Nusa Tenggara Timur, Kota Kupang dipenuhi oleh berbagai suku bangsa. VOC semakin menyadari pentingnya Nusa Tenggara Timur sebagai salah satu kepentingan perdagangannya, sehingga pada tahun 1625 sampai dengan 1663, VOC melakukan perlawanan ke daerah kedudukan Portugis di pulau Solor dan dengan bantuan orang-orang Islam di Solor, Benteng Fort Henricus berhasil direbut oleh VOC. Kota Kupang adalah kota yang terbesar di Pulau Timor yang terletak di pesisir Teluk Kupang, bagian barat laut Pulau Timor. Hasil SQL terverifikasi (indikator Employment in industry (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2024): 22.2861723546005",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kota_Kupang_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in industry (% of total employment) (modeled ILO estimate)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "22.2861723546005"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in industry (% of total employment) (modeled ILO estimate), Indonesia 2024",
+          "value": "22.2861723546005"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-007",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Penyu, Di mana penyu ditemukan dan seperti apa bentuk tungkai depannya? Lalu berikan Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2024.",
+        "required_claims": [
+          "Penyu ditemukan di semua samudra di dunia.",
+          "Tungkai depan penyu berupa kaki pendayung untuk berenang.",
+          "Nilai Employment in services (% of total employment) (modeled ILO estimate) Indonesia tahun 2024 adalah 49.7537526677536."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Penyu_0",
+          "wikipedia:Tyrannosaurus_0",
+          "wikipedia:Zebra_740",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Buruh_1480",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Sri_Mulyani_1850",
+          "wikipedia:Tanda_Kecakapan_Khusus_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Penyu adalah kura-kura laut yang ditemukan di semua samudra di dunia. Itu pun tidak memperhitungkan faktor perburuan oleh manusia dan pemangsa alaminya seperti kepiting, burung dan tikus di pantai, serta ikan-ikan besar begitu tukik tersebut menyentuh perairan dalam. Archelon, yang berukuran panjang badan 4,5 meter, 75-65 juta tahun lalu telah berenang di laut purba seperti penyu masa kini. Hasil SQL terverifikasi (indikator Employment in services (% of total employment) (modeled ILO estimate); negara Indonesia; tahun 2024): 49.7537526677536",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Penyu_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Employment in services (% of total employment) (modeled ILO estimate)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "49.7537526677536"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Employment in services (% of total employment) (modeled ILO estimate), Indonesia 2024",
+          "value": "49.7537526677536"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-008",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Buaya, Apa golongan dan famili ilmiah buaya serta habitat perairan apa yang umumnya dihuni buaya? Lalu berikan Fertility rate, total (births per woman) Indonesia tahun 2024.",
+        "required_claims": [
+          "Buaya adalah reptil dari famili Crocodylidae.",
+          "Buaya umumnya menghuni perairan tawar seperti sungai, danau, rawa, dan lahan basah.",
+          "Nilai Fertility rate, total (births per woman) Indonesia tahun 2024 adalah 2.115."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Buaya_0",
+          "wikipedia:Buaya_muara_0",
+          "wikipedia:Buaya_irian_0",
+          "wikipedia:Buaya_740",
+          "wikipedia:Biawak_0",
+          "wikipedia:Samudra_Selatan_3700",
+          "wikipedia:Buaya_2220",
+          "wikipedia:Laut_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Secara ilmiah, buaya meliputi seluruh spesies anggota famili Crocodylidae, termasuk pula buaya sepit (Tomistoma schlegelii). Makanan utama buaya adalah hewan-hewan bertulang belakang seperti bangsa ikan, reptil dan mamalia, kadang-kadang juga memangsa moluska dan krustasea bergantung pada spesiesnya. Buaya umumnya menghuni habitat perairan tawar seperti sungai, danau, rawa dan lahan basah lainnya. Induk buaya betina umumnya menyimpan telur-telurnya dengan dibenamkan di bawah gundukan tanah atau pasir bercampur dengan serasah dedaunan. Hasil SQL terverifikasi (indikator Fertility rate, total (births per woman); negara Indonesia; tahun 2024): 2.115",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Buaya_0",
+          "wikipedia:Buaya_740",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Fertility rate, total (births per woman)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "2.115"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Fertility rate, total (births per woman), Indonesia 2024",
+          "value": "2.115"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-009",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Pempek, Dari bahan utama apa pempek dibuat dan dengan kuah apa biasanya disajikan? Lalu berikan GDP deflator (base year varies by country) Indonesia tahun 2024.",
+        "required_claims": [
+          "Pempek dibuat dari daging ikan giling yang dicampur tepung kanji atau tepung sagu.",
+          "Pempek biasanya disajikan dengan kuah cuka yang bercita rasa asam, manis, dan pedas.",
+          "Nilai GDP deflator (base year varies by country) Indonesia tahun 2024 adalah 171.347357172372."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Pempek_0",
+          "wikipedia:Sembilan_bahan_pokok_0",
+          "wikipedia:Kabupaten_Tulungagung_2220",
+          "wikipedia:Emping_370",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Sate_1850",
+          "wikipedia:Sembilan_bahan_pokok_370",
+          "wikipedia:Sawo_manila_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Pempek adalah makanan yang dibuat dari daging ikan yang digiling lembut yang dicampur tepung kanji atau tepung sagu, serta komposisi beberapa bahan lain seperti telur, bawang putih yang dihaluskan, penyedap rasa, dan garam. Bahan-bahan Pada awalnya pempek dibuat dari daging ikan belida. Pempek biasanya disajikan dengan kuah yang disebut cuka yang memiliki rasa asam, manis, dan pedas. Laksan dan celimpungan disajikan dalam kuah yang mengandung santan; sedangkan model dan tekwan disajikan dalam kuah berisi kepingan jamur kuping, kepala udang, bengkuang, serta ditaburi irisan daun bawang, seledri, dan bawang goreng dan bumbu lainnya. Hasil SQL terverifikasi (indikator GDP deflator (base year varies by country); negara Indonesia; tahun 2024): 171.347357172372",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Pempek_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP deflator (base year varies by country)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "171.347357172372"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP deflator (base year varies by country), Indonesia 2024",
+          "value": "171.347357172372"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-010",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kedelai, Makanan apa saja yang dibuat dari kedelai dan zat nabati apa yang menjadi sumber utamanya? Lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Kedelai menjadi bahan dasar susu kedelai, kecap, tahu, dan tempe.",
+          "Kedelai merupakan sumber utama protein nabati dan minyak nabati.",
+          "Nilai Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kedelai_0",
+          "wikipedia:Kedelai_1110",
+          "wikipedia:Mi_instan_1850",
+          "wikipedia:Makanan_pokok_0",
+          "wikipedia:Makanan_pokok_370",
+          "wikipedia:Tempe_1850",
+          "wikipedia:Makanan_370",
+          "wikipedia:Minyak_masakan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Olahan biji dapat dibuat menjadi tahu (tofu), bermacam-macam saus penyedap (seperti kecap, taosi, dan tauco), tempe, susu kedelai (baik bagi orang yang sensitif laktosa), tepung kedelai, minyak (dari sini dapat dibuat sabun, plastik, kosmetik, resin, tinta, krayon, pelarut, dan biodiesel), makanan ringan tepung kacang kedelai Referensi Palawija Tanaman energi Kedelai, atau kacang kedelai, adalah salah satu tanaman jenis polong-polongan yang menjadi bahan dasar banyak makanan dari Asia Timur seperti susu, kecap, tahu, dan tempe. Kedelai merupakan sumber utama protein nabati dan minyak nabati dunia. Protein nabati utama, meskipun Indonesia harus mengimpor sebagian besar kebutuhan kedelai. Hasil SQL terverifikasi (indikator Gini index; negara Indonesia; tahun 2024): 34.9",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kedelai_1110",
+          "wikipedia:Kedelai_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gini index' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "34.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gini index, Indonesia 2024",
+          "value": "34.9"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-011",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Ubi jalar, Apa nama ilmiah ubi jalar dan bagian apa yang dimanfaatkan sebagai pangan? Lalu berikan Households and NPISHs final consumption expenditure (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Nama ilmiah ubi jalar adalah Ipomoea batatas.",
+          "Bagian ubi jalar yang dimanfaatkan adalah akarnya yang membentuk umbi kaya karbohidrat.",
+          "Nilai Households and NPISHs final consumption expenditure (% of GDP) Indonesia tahun 2024 adalah 55.4023074418699."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Ubi_jalar_0",
+          "wikipedia:Makanan_pokok_1480",
+          "wikipedia:Ubi_jalar_370",
+          "wikipedia:Satuan_Karya_Pramuka_2220",
+          "wikipedia:Jagung_0",
+          "wikipedia:Universitas_Sriwijaya_1110",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Kabupaten_Simalungun_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Ubi jalar ungu Ubi jalar ungu, atau dalam istilah ilmiahnya Ipomoea Batatas var Ayamurasaki, adalah satu varietas ubi jalar yang memiliki kulit dan daging berwarna ungu. Ubi jalar ungu juga dikenal kaya akan serat, vitamin, dan mineral seperti vitamin A, vitamin C, dan zat besi. Bagian yang dimanfaatkan adalah akarnya yang membentuk umbi dengan kadar gizi (karbohidrat) yang tinggi. Di Asia, selain dimanfaatkan umbinya, daun muda ubi jalar juga dibuat sayuran. Hasil SQL terverifikasi (indikator Households and NPISHs final consumption expenditure (% of GDP); negara Indonesia; tahun 2024): 55.4023074418699",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Ubi_jalar_370",
+          "wikipedia:Ubi_jalar_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Households and NPISHs final consumption expenditure (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "55.4023074418699"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Households and NPISHs final consumption expenditure (% of GDP), Indonesia 2024",
+          "value": "55.4023074418699"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-012",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kentang, Dari famili apa tanaman kentang berasal dan dari benua mana tanaman ini berasal? Lalu berikan Immunization, BCG (% of one-year-old children) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kentang berasal dari famili Solanaceae.",
+          "Tanaman kentang berasal dari Amerika Selatan.",
+          "Nilai Immunization, BCG (% of one-year-old children) Indonesia tahun 2024 adalah 88.0."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kentang_0",
+          "wikipedia:Makanan_pokok_740",
+          "wikipedia:Kentang_370",
+          "wikipedia:Mengkudu_0",
+          "wikipedia:Hutan_jati_2220",
+          "wikipedia:Padi_1850",
+          "wikipedia:Jamu_2220",
+          "wikipedia:Tanaman_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Tanaman kentang asalnya dari Amerika Selatan dan telah dibudidayakan oleh penduduk di sana sejak ribuan tahun silam. Kentang, ubi kentang, ubi belanda, atau ubi benggala adalah tanaman dari suku Solanaceae yang memiliki umbi batang yang dapat dimakan dan disebut \"kentang\". Persebaran Menurut sejarahnya, kentang berasal dari lembah-lembang dataran tinggi di Chili, Peru, dan Meksiko. Penjelajah Spanyol dan Portugis pertama kali membawa ke Eropa dan mengembangbiakkan tanaman ini. Hasil SQL terverifikasi (indikator Immunization, BCG (% of one-year-old children); negara Indonesia; tahun 2024): 88.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kentang_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Immunization, BCG (% of one-year-old children)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "88.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Immunization, BCG (% of one-year-old children), Indonesia 2024",
+          "value": "88.0"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-013",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Gandum, Apa nama genus ilmiah gandum dan produk apa yang biasanya dibuat darinya? Lalu berikan Individuals using the Internet (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Gandum termasuk kelompok Triticum spp.",
+          "Gandum biasanya digunakan untuk membuat tepung terigu, pakan ternak, atau alkohol.",
+          "Nilai Individuals using the Internet (% of population) Indonesia tahun 2024 adalah 72.78075544."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Gandum_0",
+          "wikipedia:Kacang_0",
+          "wikipedia:Makanan_pokok_0",
+          "wikipedia:Daging_1850",
+          "wikipedia:Gandum_1110",
+          "wikipedia:Mi_instan_1850",
+          "wikipedia:Parung,_Bogor_1110",
+          "wikipedia:Padi_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Gandum dapat diklasifikasikan berdasarkan tekstur biji gandum (kernel), warna kulit biji (bran), dan musim tanam. Berdasarkan tekstur kernel, gandum diklasifikasikan menjadi gandum keras, gandum lunak, dan gandum durum. Gandum biasanya digunakan untuk memproduksi tepung terigu, pakan ternak, ataupun difermentasi untuk menghasilkan alkohol. Gandum jenis ini digunakan untuk membuat produk-produk pasta, seperti makaroni, spageti, dan produk pasta lainnya. Hasil SQL terverifikasi (indikator Individuals using the Internet (% of population); negara Indonesia; tahun 2024): 72.78075544",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Gandum_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Individuals using the Internet (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "72.78075544"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Individuals using the Internet (% of population), Indonesia 2024",
+          "value": "72.78075544"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-014",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kacang tanah, Apa nama ilmiah kacang tanah dan dari benua mana tanaman ini berasal? Lalu berikan Market capitalization of listed domestic companies (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Nama ilmiah kacang tanah adalah Arachis hypogaea.",
+          "Kacang tanah berasal dari benua Amerika.",
+          "Nilai Market capitalization of listed domestic companies (% of GDP) Indonesia tahun 2024 adalah 54.4172868844567."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kacang_tanah_0",
+          "wikipedia:Kedelai_0",
+          "wikipedia:Pisang_0",
+          "wikipedia:Kacang_bogor_0",
+          "wikipedia:Jambu_mete_0",
+          "wikipedia:Padi_1850",
+          "wikipedia:Mi_instan_1850",
+          "wikipedia:Tanah_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Kacang tanah (Arachis hypogaea L.) adalah tanaman anggota suku Leguminosae yang dibudidayakan, serta menjadi kacang-kacangan kedua terpenting setelah kedelai di Indonesia. Di Indonesia, ia dikenal pula sebagai kacang una, suuk (Sd.), kacang jebrol, kacang bandung, kacang tuban, kacang kole, serta kacang banggala. Tanaman yang berasal dari benua Amerika ini tumbuh secara perdu setinggi 30 hingga 50 cm (1 hingga 1½ kaki) dengan daun-daun kecil tersusun majemuk. Di Indonesia Kacang tanah terpusat di Pulau Jawa, Sumatera Utara, Sulawesi dan kini telah ditanam di seluruh Indonesia Pemanfaatan Tanaman kacang tanah bisa dimanfaatkan untuk makanan ternak, sedang bijinya dimanfaatkan sebagai sumber protein nabati, minyak dan lain-lain. Hasil SQL terverifikasi (indikator Market capitalization of listed domestic companies (% of GDP); negara Indonesia; tahun 2024): 54.4172868844567",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kacang_tanah_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Market capitalization of listed domestic companies (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "54.4172868844567"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Market capitalization of listed domestic companies (% of GDP), Indonesia 2024",
+          "value": "54.4172868844567"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-015",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kelapa, Apa nama ilmiah kelapa dan bagaimana keanggotaannya di genus Cocos serta famili Arecaceae? Lalu berikan Mortality rate, infant (per 1,000 live births) Indonesia tahun 2024.",
+        "required_claims": [
+          "Nama ilmiah kelapa adalah Cocos nucifera.",
+          "Kelapa merupakan anggota tunggal genus Cocos dalam famili Arecaceae.",
+          "Nilai Mortality rate, infant (per 1,000 live births) Indonesia tahun 2024 adalah 15.2."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kelapa_0",
+          "wikipedia:Kelapa_1110",
+          "wikipedia:Universitas_Sriwijaya_1110",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Institut_Pertanian_Bogor_2220",
+          "wikipedia:Tata_nama_biologi_740",
+          "wikipedia:Kota_Yogyakarta_370",
+          "wikipedia:Perhimpunan_Bangsa-Bangsa_Asia_Tenggara_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Kelapa dikenal karena kegunaannya yang beragam, mulai dari makanan hingga kosmetik. Kelapa berbeda dari buah-buahan lain karena endosperma mereka mengandung sejumlah besar cairan bening, disebut \"santan\" dalam literatur, dan ketika belum matang, dapat dipanen untuk diminum sebagai \"air kelapa\", atau juga disebut \"jus kelapa\". Kelapa atau nyiur (Cocos nucifera) adalah anggota tunggal dalam genus Cocos dari suku aren-arenan atau Arecaceae. Hasil SQL terverifikasi (indikator Mortality rate, infant (per 1,000 live births); negara Indonesia; tahun 2024): 15.2",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kelapa_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Mortality rate, infant (per 1,000 live births)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "15.2"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Mortality rate, infant (per 1,000 live births), Indonesia 2024",
+          "value": "15.2"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-016",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Sasando, Dari budaya mana sasando berasal dan bagaimana alat musik ini dimainkan? Lalu berikan Real interest rate (%) Indonesia tahun 2024.",
+        "required_claims": [
+          "Sasando adalah alat musik tradisional dari kebudayaan Rote.",
+          "Sasando dimainkan dengan cara dipetik menggunakan jari-jari tangan.",
+          "Nilai Real interest rate (%) Indonesia tahun 2024 adalah 7.83615232511325."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Sasando_0",
+          "wikipedia:Sasando_370",
+          "wikipedia:Budaya_Indonesia_1480",
+          "wikipedia:Kabupaten_Rote_Ndao_1110",
+          "wikipedia:Sasando_1110",
+          "wikipedia:Sasando_1480",
+          "wikipedia:Indonesia_19240",
+          "wikipedia:Gamelan_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Secara harfiah nama Sasando menurut asal katanya dalam bahasa Rote, sasandu, yang artinya alat yang bergetar atau berbunyi. Asal mula Sasando Ada 2 macam versi cerita rakyat yang pertama, awal mulanya Sasando ditemukan oleh seorang anak muda bernama Sangguana, yang terdampar di Pulau Ndana. Sasandu (bahasa Rote) atau Sasando (bahasa Kupang) adalah alat musik berdawai yang dimainkan dengan cara dipetik menggunakan jari-jari tangan. Sasando merupakan alat musik tradisional dari kebudayaan Rote. Hasil SQL terverifikasi (indikator Real interest rate (%); negara Indonesia; tahun 2024): 7.83615232511325",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Sasando_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Real interest rate (%)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "7.83615232511325"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Real interest rate (%), Indonesia 2024",
+          "value": "7.83615232511325"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-017",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kelelawar, Apa kemampuan terbang kelelawar di antara mamalia dan bagian tubuh apa yang berkembang menjadi sayap? Lalu berikan School enrollment, secondary (% gross) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kelelawar adalah satu-satunya mamalia yang dapat terbang.",
+          "Kedua kaki depan kelelawar berkembang menjadi sayap.",
+          "Nilai School enrollment, secondary (% gross) Indonesia tahun 2024 adalah 98.836444459078."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Mamalia_6660",
+          "wikipedia:Mamalia_4070",
+          "wikipedia:Universitas_Sriwijaya_1110",
+          "wikipedia:Universitas_Negeri_Malang_1850",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Vanuatu_4440",
+          "wikipedia:Universitas_Negeri_Gorontalo_740"
+        ],
+        "gold_chunk_retrieved": false,
+        "answer": "Bukti dokumen yang diminta belum ditemukan. Nilai hasil SQL: Hasil SQL terverifikasi (indikator School enrollment, secondary (% gross); negara Indonesia; tahun 2024): 98.836444459078.",
+        "synthesis_evidence_chunk_ids": [
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'School enrollment, secondary (% gross)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "98.836444459078"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "School enrollment, secondary (% gross), Indonesia 2024",
+          "value": "98.836444459078"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-018",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Kuda, Ke dalam genus apa kuda dikelompokkan dan untuk kegunaan apa kuda berperan penting selama ribuan tahun? Lalu berikan Stocks traded, total value (% of GDP) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kuda termasuk salah satu spesies modern mamalia dari genus Equus.",
+          "Kuda berperan penting dalam pengangkutan orang dan barang selama ribuan tahun.",
+          "Nilai Stocks traded, total value (% of GDP) Indonesia tahun 2024 adalah 10.3846046175839."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Kuda_0",
+          "wikipedia:Kuda_370",
+          "wikipedia:Apel_0",
+          "wikipedia:Kabupaten_Konawe_Selatan_1110",
+          "wikipedia:Shio_0",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Mamalia_9620",
+          "wikipedia:MOSFET_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Kuda (Equus caballus atau us ferus caballus) adalah salah satu dari sepuluh spesies modern mamalia dari genus Equus. Kuda juga memegang peranan penting dalam pengangkutan orang dan barang selama ribuan tahun. Hasil SQL terverifikasi (indikator Stocks traded, total value (% of GDP); negara Indonesia; tahun 2024): 10.3846046175839",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Kuda_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Stocks traded, total value (% of GDP)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "10.3846046175839"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Stocks traded, total value (% of GDP), Indonesia 2024",
+          "value": "10.3846046175839"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-019",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Anggur, Dari keluarga tumbuhan apa anggur berasal dan sebutkan beberapa cara buah ini dikonsumsi atau diolah? Lalu berikan GDP growth (annual %) Indonesia tahun 2024.",
+        "required_claims": [
+          "Anggur berasal dari keluarga Vitaceae.",
+          "Anggur dapat dibuat menjadi jus, jelly, minuman anggur, minyak biji anggur, dan kismis, atau dimakan langsung.",
+          "Nilai GDP growth (annual %) Indonesia tahun 2024 adalah 5.03257477088519."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Anggur_0",
+          "wikipedia:Anggur_370",
+          "wikipedia:Universitas_Islam_Negeri_Syarif_Hidayatullah_Jakarta_2960",
+          "wikipedia:Kopi_0",
+          "wikipedia:Sembilan_bahan_pokok_0",
+          "wikipedia:Agrobisnis_370",
+          "wikipedia:Fungi_0",
+          "wikipedia:Makanan_pokok_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Anggur laut Coccoloba uvifera merupakan anggota dari keluarga Buckwheat Polygonaceae dan merupakan tanaman asli di tanah di Laut Karibia. Anggur merupakan buah yang diolah dari telur buah berupa perdu merambat yang termasuk ke dalam keluarga Vitaceae. Hasil SQL terverifikasi (indikator GDP growth (annual %); negara Indonesia; tahun 2024): 5.03257477088519",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Anggur_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP growth (annual %)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "5.03257477088519"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP growth (annual %), Indonesia 2024",
+          "value": "5.03257477088519"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      },
+      {
+        "qid": "v5-hybrid-020",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Cabai, Apa nama genus cabai dan bagaimana buahnya dapat digolongkan berdasarkan pemanfaatannya? Lalu berikan Population, total Indonesia tahun 2024.",
+        "required_claims": [
+          "Cabai adalah buah dan tumbuhan anggota genus Capsicum.",
+          "Buah cabai dapat digolongkan sebagai sayuran maupun bumbu, tergantung pemanfaatannya.",
+          "Nilai Population, total Indonesia tahun 2024 adalah 283487931."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Cabai_0",
+          "wikipedia:Kelapa_sawit_0",
+          "wikipedia:Marga_Minahasa_370",
+          "wikipedia:Sakura_0",
+          "wikipedia:Parung,_Bogor_1110",
+          "wikipedia:Durian_0",
+          "wikipedia:Bahasa_Betawi_1110",
+          "wikipedia:Kapulaga_seberang_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Catatan: bukti untuk sebagian aspek pertanyaan belum ditemukan. Cabai adalah buah dan tumbuhan anggota genus Capsicum. Cabai mengandung berbagai macam senyawa yang berguna bagi kesehatan manusia. Buahnya dapat digolongkan sebagai sayuran maupun bumbu, tergantung bagaimana pemanfaatannya. Karena gejala awalnya yang tidak tampak jelas, sementara hama ini sebarannya masih terbatas di Indonesia, lalat buah menjadi hama karantina yang ditakuti sehingga dapat menjadi penghambat ekspor buah-buahan maupun pada produksi cabai. Hasil SQL terverifikasi (indikator Population, total; negara Indonesia; tahun 2024): 283487931.0",
+        "synthesis_evidence_chunk_ids": [
+          "wikipedia:Cabai_0",
+          "sql_result"
+        ],
+        "abstained": true,
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Population, total' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "283487931.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Population, total, Indonesia 2024",
+          "value": "283487931"
+        },
+        "sql_value_correct": true,
+        "sql_query_correct": true,
+        "sql_result_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            null,
+            null,
+            null
+          ],
+          "unsupported_claim_present": null,
+          "notes": ""
+        }
+      }
+    ]
+  }
+}

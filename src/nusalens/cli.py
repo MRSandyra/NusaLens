@@ -111,7 +111,7 @@ def serve(api_port: int = 8000, ui_port: int = 8501) -> None:
     import uvicorn
 
     def _run_api() -> None:
-        uvicorn.run("nusalens.api.app:app", host="0.0.0.0", port=api_port, log_level="info")
+        uvicorn.run("nusalens.api.app:app", host="127.0.0.1", port=api_port, log_level="info")
 
     threading.Thread(target=_run_api, daemon=True).start()
     typer.echo(f"API starting on http://localhost:{api_port} (docs at /docs)")
@@ -121,6 +121,7 @@ def serve(api_port: int = 8000, ui_port: int = 8501) -> None:
     subprocess.run([
         sys.executable, "-m", "streamlit", "run", str(ui_path),
         "--server.port", str(ui_port),
+        "--server.address", "127.0.0.1",
     ], env=ui_env)
 
 

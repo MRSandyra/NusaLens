@@ -1,0 +1,367 @@
+{
+  "synthesizer": "v8",
+  "scope": "stored retrieval regression plus controlled incomplete-evidence synthesis; not end-to-end retrieval",
+  "regressions": [
+    {
+      "qid": "v8-doc-007",
+      "question": "Dalam artikel Banjir, Bagaimana banjir didefinisikan secara umum dan menurut pengarahan banjir Uni Eropa?",
+      "required_claims": [
+        "Banjir adalah bencana alam yang terjadi ketika aliran air berlebihan merendam daratan.",
+        "Pengarahan banjir Uni Eropa mendefinisikan banjir sebagai perendaman sementara pada daratan yang biasanya tidak terendam air."
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Bagaimana banjir didefinisikan secara umum dan menurut pengarahan banjir Uni Eropa. Periksa kutipan berikut sebelum memakai jawaban. Banjir adalah peristiwa bencana alam yang terjadi ketika aliran air yang berlebihan merendam daratan. Pengarahan banjir Uni Eropa mengartikan banjir sebagai perendaman sementara oleh air pada daratan yang biasanya tidak terendam air. Dalam arti \"air mengalir\", kata ini juga dapat berarti masuknya pasang laut. Banjir diakibatkan oleh volume air di suatu badan air seperti sungai atau danau yang meluap atau melimpah dari bendungan sehingga air keluar dari sungai itu.. Ukuran danau atau badan air terus berubah-ubah sesuai perubahan curah hujan dan pencairan salju musiman, namun banjir yang terjadi tidak besar kecuali jika air mencapai daerah yang dimanfaatkan manusia seperti desa, kota, dan permukiman lain. Banjir lumpur adalah proses lembah bukit, dan tidak Banjir adalah peristiwa bencana alam yang terjadi ketika aliran air yang berlebihan merendam daratan.",
+      "abstained": true,
+      "citations": [
+        "wikipedia:Banjir_0"
+      ]
+    },
+    {
+      "qid": "v8-doc-010",
+      "question": "Dalam artikel Candi, Dari peradaban apa bangunan candi berasal dan untuk apa bangunan itu digunakan?",
+      "required_claims": [
+        "Candi adalah bangunan keagamaan peninggalan purbakala dari peradaban Hindu-Buddha.",
+        "Candi digunakan untuk ritual ibadah, pemujaan dewa-dewi, penghormatan leluhur, atau memuliakan Buddha."
+      ],
+      "answer": "Candi adalah istilah dalam Bahasa Indonesia yang merujuk kepada sebuah bangunan keagamaan tempat ibadah peninggalan purbakala yang berasal dari peradaban Hindu-Buddha. Bangunan ini digunakan sebagai tempat ritual ibadah, pemujaan dewa-dewi, penghormatan leluhur ataupun memuliakan Sang Buddha. Akan tetapi, istilah 'candi' tidak hanya digunakan oleh masyarakat untuk menyebut tempat ibadah saja, banyak situs-situs purbakala non-religius dari masa Hindu-Buddha Indonesia klasik, baik sebagai istana (kraton), pemandian (petirtaan), gapura, dan sebagainya, disebut dengan istilah candi. Candi merupakan bangunan replika tempat tinggal para dewa yang sebenarnya, yaitu Gunung Mahameru. Karena itu, seni arsitekturnya dihias dengan berbagai macam ukiran dan pahatan berupa pola hias yang disesuaikan dengan alam Gunung Mahameru. Bangunan-bangunan ini hingga kini menjadi bukti betapa tingginya kebudayaan dan peradaban nenek moyang bangsa Indonesia. Candi ini kadang berfungsi sebagai candi pemujaan juga karena arwah raja yang telah meninggal sering kali dianggap bersatu dengan dewa perwujudannya, contoh: candi Belahan tempat Airlangga dicandikan, arca perwujudannya adalah sebagai Wishnu menunggang Garuda.",
+      "abstained": false,
+      "citations": [
+        "wikipedia:Candi_0",
+        "wikipedia:Candi_1110"
+      ]
+    },
+    {
+      "qid": "v8-doc-012",
+      "question": "Dalam artikel Ekosistem, Hubungan apa yang membentuk ekosistem dan unsur apa yang berinteraksi di dalamnya?",
+      "required_claims": [
+        "Ekosistem terbentuk dari hubungan timbal balik yang tidak terpisahkan antara makhluk hidup dan lingkungannya.",
+        "Ekosistem melibatkan interaksi antara organisme dan lingkungan fisik."
+      ],
+      "answer": "Ekosistem adalah suatu sistem ekologi yang terbentuk oleh hubungan timbal balik tak terpisahkan antara makhluk hidup dengan lingkungannya. Ekosistem bisa dikatakan juga suatu tatanan kesatuan secara utuh dan menyeluruh antara segenap unsur lingkungan hidup yang saling memengaruhi. Ekosistem merupakan penggabungan dari setiap unit biosistem yang melibatkan interaksi timbal balik antara organisme dan lingkungan fisik sehingga aliran energi menuju kepada suatu struktur biotik tertentu dan terjadi suatu siklus materi antara organisme dan anorganisme. Matahari sebagai sumber dari semua energi yang ada. Dalam ekosistem, organisme dalam komunitas berkembang bersama-sama dengan lingkungan fisik sebagai suatu sistem. Komponen pembentuk Ekosistem terbentuk dari unsur lingkungan hidup yang memiliki dua peran yaitu adalah autotrofik dan heterotrofik. Komponen tersebut berada pada suatu tempat dan berinteraksi membentuk suatu kesatuan ekosistem yang teratur.",
+      "abstained": false,
+      "citations": [
+        "wikipedia:Ekosistem_0",
+        "wikipedia:Ekosistem_370"
+      ]
+    },
+    {
+      "qid": "v8-doc-020",
+      "question": "Dalam artikel Pencemaran, Apa yang dimasukkan ke air atau udara dalam pencemaran dan apa dampaknya terhadap kualitasnya?",
+      "required_claims": [
+        "Pencemaran adalah masuknya makhluk hidup, zat, energi, atau komponen lain ke dalam air atau udara.",
+        "Pencemaran dapat mengubah komposisi air atau udara sehingga kualitasnya menurun atau tidak berfungsi sesuai peruntukannya."
+      ],
+      "answer": "Pencemaran atau polusi adalah masuk atau dimasukkannya mahluk hidup, zat, energi dan/ atau komponen lain ke dalam air atau udara. Pencemaran juga bisa berarti berubahnya tatanan (komposisi) air atau udara oleh kegiatan manusia dan proses alam, sehingga kualitas air/ udara menjadi kurang atau tidak dapat berfungsi lagi sesuai dengan peruntukkannya. Pencemaran terhadap lingkungan dapat terjadi di mana saja dengan laju yang sangat cepat, dan beban pencemaran yang semakin berat akibat limbah industri dari berbagai bahan kimia termasuk logam berat. Pencemaran lingkungan terjadi bila daur materi dalam lingkungan hidup mengalami perubahan sehingga keseimbangan dalam hal struktur maupun fungsinya terganggu. Ketidakseimbangan struktur dan fungsi daur materi terjadi karena proses alam atau juga karena perbuatan manusia. Dampak negatif dari menurunnya kualitas lingkungan hidup, baik karena terjadinya pencemaran atau kerusakannya sumber daya alam adalah timbulnya ancaman atau dampak negatif terhadap kesehatan, menurunnya nilai estetika, kerugian ekonomi dan terganggunya sistem alami. Dampak negatif terhadap kesehatan masyarakat akan dirasakan dalam kurun waktu jangka panjang.",
+      "abstained": false,
+      "citations": [
+        "wikipedia:Pencemaran_0"
+      ]
+    },
+    {
+      "qid": "v8-hybrid-004",
+      "question": "Dalam artikel Mikroorganisme, Seberapa kecil mikroorganisme dan bantuan apa yang diperlukan untuk mengamatinya? Lalu berikan Air transport, passengers carried Indonesia tahun 2021.",
+      "required_claims": [
+        "Mikroorganisme berukuran sangat kecil sehingga diperlukan alat bantu untuk mengamatinya.",
+        "Mikroorganisme dapat bersel tunggal maupun bersel banyak.",
+        "Nilai Air transport, passengers carried Indonesia pada tahun 2021 adalah 33549828.0."
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Seberapa kecil mikroorganisme. Periksa kutipan berikut sebelum memakai jawaban. Mikroorganisme atau mikroba (disebut juga jasad renik) adalah organisme yang berukuran sangat kecil sehingga untuk mengamatinya diperlukan alat bantuan. Mikroorganisme disebut juga organisme mikroskopik. Mikroorganisme sering kali bersel tunggal (uniseluler) maupun bersel banyak (multiseluler). Namun, beberapa protista bersel tunggal masih terlihat oleh mata telanjang dan ada beberapa spesies multisel tidak terlihat mata telanjang. Virus juga termasuk ke dalam mikroorganisme meskipun tidak bersifat seluler. Kebanyakan orang beranggapan bahwa yang dapat dianggap mikroorganisme adalah semua organisme sangat kecil yang dapat dibiakkan dalam cawan petri atau inkubator di dalam laboratorium dan mampu memperbanyak diri secara mitosis. Hasil SQL terverifikasi: 33549828.0",
+      "abstained": true,
+      "citations": [
+        "wikipedia:Mikroorganisme_0",
+        "sql_result"
+      ]
+    },
+    {
+      "qid": "v8-hybrid-008",
+      "question": "Dalam artikel Rantai makanan, Dari mana energi makanan berpindah dalam rantai makanan dan bagaimana alurnya? Lalu berikan Domestic credit to private sector (% of GDP) Indonesia tahun 2021.",
+      "required_claims": [
+        "Rantai makanan memindahkan energi makanan dari sumber daya tumbuhan melalui rangkaian organisme.",
+        "Rantai makanan bergerak secara linear dari produsen ke konsumen teratas.",
+        "Nilai Domestic credit to private sector (% of GDP) Indonesia pada tahun 2021 adalah 36.9908270556254."
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Dari mana energi makanan berpindah dalam rantai makanan; bagaimana alurnya. Periksa kutipan berikut sebelum memakai jawaban. Rantai makanan atau biasa disebut Jaringan Makanan adalah suatu ekosistem makhluk hidup yaitu perpindahan energi makanan dari sumber daya tumbuhan melalui seri organisme atau melalui jenjang makan di mana suatu organisme memakan satu sama lain untuk mendapatkan energi dan nutrisi dari organisme yang dimakan. Rantai makanan merupakan bagian dari jaring-jaring makanan, di mana rantai makanan bergerak secara linear dari produsen ke konsumen teratas. Panjang rantai makanan ditentukan dari seberapa banyak titik yang menghubungkan antar tingkatan trofik. Pada setiap tahap pemindahan energi, 80%–90% energi potensial kimia hilang sebagai panas, karena itu langkah-langkah dalam rantai makanan umumnya terbatas 4-5 langkah saja. Dengan kata lain, semakin pendek rantai makanan semakin besar pula energi yang tersedia pada setiap suksesi level. Hasil SQL terverifikasi: 36.9908270556254",
+      "abstained": true,
+      "citations": [
+        "wikipedia:Rantai_makanan_0",
+        "sql_result"
+      ]
+    },
+    {
+      "qid": "v8-hybrid-015",
+      "question": "Dalam artikel Unsur kimia, Apa dua pengertian unsur kimia dan berapa banyak unsur yang telah diketahui? Lalu berikan Fertility rate, total (births per woman) Indonesia tahun 2021.",
+      "required_claims": [
+        "Unsur kimia dapat berarti atom atau zat yang merupakan kumpulan sangat banyak atom.",
+        "Sebanyak 118 unsur kimia telah diketahui.",
+        "Nilai Fertility rate, total (births per woman) Indonesia pada tahun 2021 adalah 2.166."
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa dua pengertian unsur kimia. Periksa kutipan berikut sebelum memakai jawaban. Unsur kimia bisa berarti dua hal. Kesatu, unsur sama artinya dengan atom (misal mengatakan 'unsur oksigen' sama dengan mengatakan 'atom aksigen'). Kedua, unsur berarti zat yaitu kumpulan sangat banyak atom hingga sampai pada tingkat yang bisa kita rasakan, bisa dilihat, dicium, dan berdampak pada tubuh (makhluk hidup, benda padat, cair, dan gas). Unsur jika lebih dirinci termasuk sebagai zat murni bersama dengan senyawa. perbedaan unsur dalam artian atom dan unsur dalam artian zat Unsur (dalam hal ini atom) mempunyai jumlah proton yang sama dalam inti atomnya (yaitu nomor atom, atau Z yang sama). Deskripsi Unsur kimia paling ringan adalah hidrogen dan helium, keduanya tercipta melalui nukleosintesis Big Bang selama 20 menit pertama alam semesta, dengan rasio sekitar 3:1 berdasarkan massa (atau 12:1 berdasarkan nomor atom), bersama dengan dua unsur renik berikutnya, litium dan berilium. Alkimiawan dan kimiawan secara berurutan mengidentifikasi lebih banyak lagi; seluruh unsur yang terbentuk secara alami telah diketahui pada tahun 1950.Sifat unsur kimia dirangkum dalam tabel periodik, yang menyusun unsur-unsur menurut kenaikan nomor atom dalam baris (\"periode\") yang merupakan pengulangan (\"secara periodik\") sifat-sifat kimia dan fisika kolom-kolomnya (\"golongan\"). Sebanyak 118 unsur telah diketahui, yang mana 94 di antaranya ada secara alami di bumi. Hasil SQL terverifikasi: 2.166",
+      "abstained": true,
+      "citations": [
+        "wikipedia:Unsur_kimia_0",
+        "wikipedia:Unsur_kimia_370",
+        "sql_result"
+      ]
+    },
+    {
+      "qid": "v8-hybrid-016",
+      "question": "Dalam artikel Garis lintang, Apa itu garis lintang dan bagaimana posisi lintang biasanya dinotasikan? Lalu berikan Food production index (2014-2016 = 100) Indonesia tahun 2021.",
+      "required_claims": [
+        "Garis lintang adalah garis khayal untuk menentukan lokasi di Bumi di utara atau selatan garis khatulistiwa.",
+        "Posisi lintang biasanya dinotasikan dengan simbol huruf Yunani phi.",
+        "Nilai Food production index (2014-2016 = 100) Indonesia pada tahun 2021 adalah 111.75."
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu garis lintang. Periksa kutipan berikut sebelum memakai jawaban. Menurut ilmu geografi, garis lintang adalah sebuah garis khayal yang digunakan untuk menentukan lokasi di Bumi yang berpusat pada garis khatulistiwa (utara atau selatan). Garis lintang yang melingkari bumi dari bagian ekuator hingga ke bagian kutub utara dan bagian kutub selatan. Posisi lintang biasanya dinotasikan dengan simbol huruf Yunani φ. Posisi lintang merupakan penghitungan sudut dari 0° di khatulistiwa sampai ke +90° di kutub utara dan -90° di kutub selatan. Garis yang terletak di bagian utara ekuator disebut dengan garis Lintang Utara (LU), sedangkan garis yang berada di bagian selatan ekuator disebut dengan garis Lintang Selatan (LS). Garis Khatulistiwa sendiri adalah lintang 0 derajat. Lintang Utara dan Lintang Selatan menyatakan besarnya sudut antara posisi lintang dengan garis Khatulistiwa. Hasil SQL terverifikasi: 111.75",
+      "abstained": true,
+      "citations": [
+        "wikipedia:Garis_lintang_0",
+        "sql_result"
+      ]
+    }
+  ],
+  "new_incomplete_evidence_cases": [
+    {
+      "qid": "partial-1-doc",
+      "question": "Dalam artikel Sensor, Apa itu sensor dan berapa akurasi pengukurannya?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Sensor_0",
+          "text": "Sensor adalah perangkat pendeteksi suhu."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu sensor; berapa akurasi pengukurannya. Periksa kutipan berikut sebelum memakai jawaban. Sensor adalah perangkat pendeteksi suhu.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-1-hybrid",
+      "question": "Dalam artikel Sensor, Apa itu sensor dan berapa akurasi pengukurannya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Sensor_0",
+          "text": "Sensor adalah perangkat pendeteksi suhu."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu sensor; berapa akurasi pengukurannya. Periksa kutipan berikut sebelum memakai jawaban. Sensor adalah perangkat pendeteksi suhu. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-2-doc",
+      "question": "Dalam artikel Pompa, Untuk apa pompa digunakan dan siapa penemunya?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Pompa_0",
+          "text": "Pompa digunakan untuk memindahkan cairan."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: siapa penemunya. Periksa kutipan berikut sebelum memakai jawaban. Pompa digunakan untuk memindahkan cairan.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-2-hybrid",
+      "question": "Dalam artikel Pompa, Untuk apa pompa digunakan dan siapa penemunya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Pompa_0",
+          "text": "Pompa digunakan untuk memindahkan cairan."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: siapa penemunya. Periksa kutipan berikut sebelum memakai jawaban. Pompa digunakan untuk memindahkan cairan. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-3-doc",
+      "question": "Dalam artikel Baterai, Apa yang disimpan baterai dan kapan baterai pertama dibuat?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Baterai_0",
+          "text": "Baterai menyimpan energi kimia."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa yang disimpan baterai; kapan baterai pertama dibuat. Periksa kutipan berikut sebelum memakai jawaban. Baterai menyimpan energi kimia.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-3-hybrid",
+      "question": "Dalam artikel Baterai, Apa yang disimpan baterai dan kapan baterai pertama dibuat? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Baterai_0",
+          "text": "Baterai menyimpan energi kimia."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa yang disimpan baterai; kapan baterai pertama dibuat. Periksa kutipan berikut sebelum memakai jawaban. Baterai menyimpan energi kimia. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-4-doc",
+      "question": "Dalam artikel Prisma, Apa fungsi prisma dan berapa indeks biasnya?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Prisma_0",
+          "text": "Prisma membiaskan cahaya."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa fungsi prisma; berapa indeks biasnya. Periksa kutipan berikut sebelum memakai jawaban. Prisma membiaskan cahaya.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-4-hybrid",
+      "question": "Dalam artikel Prisma, Apa fungsi prisma dan berapa indeks biasnya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Prisma_0",
+          "text": "Prisma membiaskan cahaya."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa fungsi prisma; berapa indeks biasnya. Periksa kutipan berikut sebelum memakai jawaban. Prisma membiaskan cahaya. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-5-doc",
+      "question": "Dalam artikel Terumbu, Apa itu terumbu dan berapa luasnya pada tahun 2025?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Terumbu_0",
+          "text": "Terumbu merupakan struktur di laut."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu terumbu; berapa luasnya pada tahun 2025. Periksa kutipan berikut sebelum memakai jawaban. Terumbu merupakan struktur di laut.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-5-hybrid",
+      "question": "Dalam artikel Terumbu, Apa itu terumbu dan berapa luasnya pada tahun 2025? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Terumbu_0",
+          "text": "Terumbu merupakan struktur di laut."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu terumbu; berapa luasnya pada tahun 2025. Periksa kutipan berikut sebelum memakai jawaban. Terumbu merupakan struktur di laut. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-6-doc",
+      "question": "Dalam artikel Turbin, Apa fungsi turbin dan di kota mana pabrik pertamanya?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Turbin_0",
+          "text": "Turbin mengubah energi aliran menjadi putaran."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa fungsi turbin; di kota mana pabrik pertamanya. Periksa kutipan berikut sebelum memakai jawaban. Turbin mengubah energi aliran menjadi putaran.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-6-hybrid",
+      "question": "Dalam artikel Turbin, Apa fungsi turbin dan di kota mana pabrik pertamanya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Turbin_0",
+          "text": "Turbin mengubah energi aliran menjadi putaran."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa fungsi turbin; di kota mana pabrik pertamanya. Periksa kutipan berikut sebelum memakai jawaban. Turbin mengubah energi aliran menjadi putaran. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-7-doc",
+      "question": "Dalam artikel Danau, Apa itu danau dan berapa kandungan arseniknya?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Danau_0",
+          "text": "Danau adalah cekungan berisi air."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu danau; berapa kandungan arseniknya. Periksa kutipan berikut sebelum memakai jawaban. Danau adalah cekungan berisi air.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-7-hybrid",
+      "question": "Dalam artikel Danau, Apa itu danau dan berapa kandungan arseniknya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Danau_0",
+          "text": "Danau adalah cekungan berisi air."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: Apa itu danau; berapa kandungan arseniknya. Periksa kutipan berikut sebelum memakai jawaban. Danau adalah cekungan berisi air. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-8-doc",
+      "question": "Dalam artikel Geologi, Apa yang dipelajari geologi dan berapa biaya kuliahnya?",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Geologi_0",
+          "text": "Geologi mempelajari Bumi."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa biaya kuliahnya. Periksa kutipan berikut sebelum memakai jawaban. Geologi mempelajari Bumi.",
+      "partial_expected": true,
+      "partial_detected": true
+    },
+    {
+      "qid": "partial-8-hybrid",
+      "question": "Dalam artikel Geologi, Apa yang dipelajari geologi dan berapa biaya kuliahnya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "wikipedia:Geologi_0",
+          "text": "Geologi mempelajari Bumi."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa biaya kuliahnya. Periksa kutipan berikut sebelum memakai jawaban. Geologi mempelajari Bumi. Hasil SQL terverifikasi: 273523621",
+      "partial_expected": true,
+      "partial_detected": true
+    }
+  ],
+  "partial_detection": {
+    "detected": 16,
+    "total": 16
+  }
+}

@@ -1,8 +1,10 @@
 # Portfolio: NusaLens
 
+> **Public production gate: NOT MET.** False partial warnings and topic selection were corrected in the new candidate, and the evaluation expands to 90 end-to-end questions and 40 controlled incomplete-evidence checks. Authenticated public mode and request bounds are implemented. Staging/domain, external load/recovery and actual-user validation remain unverified. See [`reports/19_public_readiness.md`](reports/19_public_readiness.md).
+
 ## CV bullet points
 
-- Designed and shipped a hybrid RAG plus text-to-SQL assistant over Indonesian public data, reaching 99.2% routing accuracy and 100% abstain recall on a 120-item evaluation set, fully local with no paid API calls (`reports/09_e2e.md`).
+- Built a local hybrid RAG and text-to-SQL assistant; v7 reached 92% claim coverage on a 40-question holdout, then v8 resolved its seven silent incomplete cases and passed a new five-topic evaluation while documenting conservative warnings (`reports/18_completeness_v8.md`).
 - Fine-tuned a 118M-parameter multilingual embedding model on 5,436 synthetic query-passage pairs with hard-negative mining, improving retrieval nDCG@10 by 65.6% over the stock baseline through the full retrieval pipeline (`reports/06_finetune_embedding.md`).
 - Built a layered SQL safety architecture (AST parsing, keyword denylist, cost-based query rejection, read-only database role) around an LLM-driven text-to-SQL agent, reaching 100% execution accuracy with zero bypasses across 20 adversarial security tests (`reports/07_text2sql.md`).
 - Exposed the system as an MCP server (6 tools, 3 resources, 2 prompts) verified end-to-end against a real client over stdio, alongside a FastAPI and Streamlit serving layer (`reports/10_mcp.md`, `reports/11_serving.md`).
@@ -21,11 +23,11 @@
 | API and UI delivery | `reports/11_serving.md` |
 | Cost-benefit engineering judgment | `reports/12_qlora.md` |
 | Testing, profiling, hardening discipline | `reports/13_quality.md` |
-| Decision documentation and traceability | `docs/DECISIONS.md` (31 entries) |
+| Decision documentation and traceability | `docs/DECISIONS.md` (36 entries) |
 
 ## Draft application paragraph
 
-Saya membangun NusaLens, sebuah asisten analitik data publik Indonesia yang menggabungkan RAG hybrid dan text-to-SQL di atas indikator Bank Dunia dan artikel Wikipedia Indonesia, seluruhnya berjalan lokal tanpa biaya API berbayar. Sistem ini mencapai akurasi eksekusi SQL 100%, recall abstain 100% pada metrik keamanan paling penting dalam proyek, serta melalui proses fine-tuning model embedding yang terukur meningkatkan kualitas retrieval sebesar 65,6%. Setiap angka yang saya laporkan dapat ditelusuri ke berkas pengukuran mentah, termasuk satu kegagalan yang belum terselesaikan yang saya dokumentasikan secara terbuka beserta analisis akar penyebabnya. Saya tertarik membawa pendekatan ini, mengukur sebelum mengklaim dan melaporkan kegagalan sejujur keberhasilan, ke tim Anda.
+Saya membangun NusaLens sebagai asisten analitik data publik Indonesia yang menggabungkan hybrid RAG dan text-to-SQL. Synthesizer v11 memperbaiki salah penandaan parsial dan pemilihan topik, lalu melewati evaluasi regresi 90 pertanyaan dengan 232/232 pemeriksaan frasa rujukan, 40/40 pemeriksaan SQL, serta tanpa salah peringatan pada 60 jawaban dokumen yang mencakup seluruh rujukan. Saya membedakan metrik tersebut dari validasi semantik dan tetap menahan status produksi publik sampai staging dan pengguna nyata terverifikasi (`reports/19_public_readiness.md`).
 
 ## Fifteen likely interview questions, with answers
 
@@ -76,10 +78,8 @@ Listed honestly below, not folded into the results table.
 
 ## What was not completed, and why
 
-- **Groundedness below target (68.6%/40.6% against an 80% target).** Root cause identified (synthesizer denies present facts, D15/D19), not fixed; the next concrete step is a milder abstain instruction, logged as future work rather than attempted under this project's time budget.
+- **Historical groundedness experiments.** Earlier baseline, prompt, and v6 runs scored below target (68.6%, 38.9%, and 77.4%). The historical v7 result is 92% on a separate holdout; its completeness limitation is documented in `reports/17_grounded_v8.md`.
 - **Fine-tuned embedding not wired into serving.** It measurably beats the stock embedding through the full pipeline (0.646 vs 0.630 nDCG@10) but switching the default was deliberately deferred until the groundedness issue above is fixed, so the retrieval gain is not spent on an still-ungrounded answer.
 - **QLoRA fine-tuning of the SQL generator skipped.** A deliberate cost-benefit decision (`reports/12_qlora.md`), not a capability gap: the prompt-only baseline already measures 100% execution accuracy on the only SQL evaluation set this project has, leaving no headroom for a fine-tuned adapter to demonstrate against.
 - **Satu Data Indonesia (S3) and the BPS web API not integrated.** S3 was scoped out for time; BPS was excluded entirely after confirming it sits behind bot protection, a finding recorded rather than silently worked around (`reports/01_data_inventory.md`).
 - **A fresh full end-to-end latency run under Phase 13's new defaults (faster reranking) was not repeated.** The retrieval-level before/after numbers are independently measured and real (`reports/13_quality.md`); the system-level latency figures quoted elsewhere in this portfolio still reflect the prior defaults, stated as such rather than silently updated without a new measurement.
-
-No git command was executed at any point in this project.

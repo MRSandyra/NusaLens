@@ -1,0 +1,491 @@
+{
+  "benchmark": "grounded_v2 deterministic extractive holdout",
+  "dataset": "eval\\grounded_v2_holdout.jsonl",
+  "n_items": 12,
+  "versions": [
+    "v6"
+  ],
+  "scoring": "Manual claim-level review against the answer, retrieved passages, and executed SQL rows. A claim passes only when present and supported for the queried entity. LLM judges and lexical proxies are not used.",
+  "results": {
+    "v6": [
+      {
+        "qid": "holdout-doc-001",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa Jawa Banyumasan, dialek itu dikenal dengan nama lain apa dan di wilayah mana dituturkan?",
+        "required_claims": [
+          "Bahasa Jawa Banyumasan juga dikenal sebagai bahasa Ngapak.",
+          "Dialek ini dituturkan di Jawa Tengah bagian barat, khususnya wilayah Banyumas dan Pekalongan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Bahasa_Jawa_Banyumasan_0",
+          "wikipedia:Kabupaten_Banyumas_0",
+          "wikipedia:Orang_Banyumasan_0",
+          "wikipedia:Bahasa_Jawa_3330",
+          "wikipedia:Bahasa_Jawa_Banyumasan_370",
+          "wikipedia:Kabupaten_Tegal_740",
+          "wikipedia:Bahasa_Jawa_Tegal_0",
+          "wikipedia:Suku_Rejang_4440"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Bahasa Jawa Banyumasan () atau yang lebih akrab disebut sebagai bahasa Ngapak adalah dialek bahasa Jawa yang dituturkan di Jawa Tengah bagian barat, lebih tepatnya di dua eks-keresidenan, Banyumas dan Pekalongan. Batas Wilayah Batas-batas Kabupaten Banyumas adalah: Sejarah Pemerintahan Daftar Bupati Dewan Perwakilan Kecamatan Ibu kota Kabupaten Banyumas adalah Purwokerto, di mana meliputi kecamatan Purwokerto Barat, Purwokerto Timur, Purwokerto Selatan, dan Purwokerto Utara. Dialek Rawas hampir tidak dapat dikenali apabila diperdengarkan kepada penutur dialek-dialek yang lain. Padu-padan kosakata dari kategori-kategori ini membentuk tiga tingkat tutur kalimat, sesuai nama leksikon utama yang digunakan, yaitu ngoko, madya, dan krama, yang masing-masingnya juga memiliki beberapa",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Both requested facts are explicit in the Banyumasan lead. The added Rawas-dialect sentence is an unrelated claim in this answer context."
+        }
+      },
+      {
+        "qid": "holdout-doc-002",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Stetoskop, apa arti unsur kata Yunani stethos dan skopeein, dan apa fungsi alat ini?",
+        "required_claims": [
+          "Stethos berarti dada dan skopeein berarti memeriksa.",
+          "Stetoskop adalah alat medis akustik untuk memeriksa suara dalam tubuh.",
+          "Stetoskop umum digunakan untuk mendengar suara jantung dan pernapasan."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Stetoskop_0",
+          "wikipedia:Mikroskop_0",
+          "wikipedia:Teleskop_0",
+          "wikipedia:Teleskop_1850",
+          "wikipedia:Teleskop_1110",
+          "wikipedia:Observatorium_0",
+          "wikipedia:Penis_0",
+          "wikipedia:Satelit_7770"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Stetoskop (bahasa Yunani: stethos, dada dan skopeein, memeriksa) adalah sebuah alat medis akustik untuk memeriksa suara dalam tubuh. Penis (dari bahasa Latin yang artinya \"ekor\", akar katanya sama dengan phallus, yang memiliki arti sama) adalah alat kelamin jantan. Teleskop atau teropong adalah sebuah instrumen pengamatan yang berfungsi mengumpulkan radiasi elektromagnetik dan sekaligus membentuk citra dari benda yang diamati.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "All requested facts are explicit in Stetoskop_0. Extra sentences about the penis and telescope are unrelated to the requested device."
+        }
+      },
+      {
+        "qid": "holdout-doc-003",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Malta, bagaimana suhu laut dan kelembapan rata-rata dijelaskan?",
+        "required_claims": [
+          "Suhu laut rata-rata melebihi 20 derajat Celsius selama enam bulan, Juni hingga November.",
+          "Kelembapan relatif rata-rata tahunan sekitar 75 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Malta_1110",
+          "wikipedia:Malta_1480",
+          "wikipedia:Malta_0",
+          "wikipedia:Samudra_Selatan_2960",
+          "wikipedia:Indonesia_14430",
+          "wikipedia:Kota_Mataram_370",
+          "wikipedia:Iklim_370",
+          "wikipedia:Kabupaten_Padang_Pariaman_0"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Suhu udara berkisar antara 24,4 °C – 25,7 °C, jadi untuk rata-rata suhu maksimum 31,08 °C dan rata-rata suhu minimum yaitu 21,34 °C, dengan kelembapan relatif 86,75 %. Etimologi Asal istilah Malta itu tidak jelas dan variasi kata modern itu diambil dari Bahasa Malta. Suhu laut rata-rata tahunan adalah 20 °C (68 °F), dari 15–16 °C (59–61 °F) pada bulan Februari hingga 26 °C (79 °F) pada bulan Agustus.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false
+          ],
+          "unsupported_claim_present": false,
+          "notes": "The answer gives an annual sea-temperature figure of 20 C, not the requested June-November period above 20 C, and omits the annual 75 percent humidity. Other Malta context is present."
+        }
+      },
+      {
+        "qid": "holdout-doc-004",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Charles Darwin, siapa yang mengundang Darwin berlayar dengan HMS Beagle dan bagaimana tawaran itu digambarkan?",
+        "required_claims": [
+          "Kapten Robert FitzRoy mengundang Darwin untuk mendampinginya di kapal HMS Beagle.",
+          "Darwin menerima tawaran yang sangat menggoda."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Charles_Darwin_1110",
+          "wikipedia:Charles_Darwin_2220",
+          "wikipedia:Charles_Darwin_1850",
+          "wikipedia:Charles_Darwin_740",
+          "wikipedia:Charles_Darwin_0",
+          "wikipedia:Charles_Darwin_3330",
+          "wikipedia:Charles_Darwin_370",
+          "wikipedia:Charles_Darwin_1480"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "ketika ia menerima tawaran yang sangat menggoda. Darwin diundang untuk mendampingi Kapten Robert FitzRoy di kapal HMS Beagle. Teman berlayar lainnya di Beagle termasuk FitzRoy juga telah mengumpulkan burung-burung ini dan menulis lebih rinci dalam catatan mereka sehingga memungkinkan Darwin menemukan dari pulau mana masing-masing spesies itu berasal. Setelah itu Darwin berkeliling ke lembaga-lembaga di London untuk mencari naturalis terbaik yang ada untuk menggambarkan koleksi-koleksinya yang lain untuk penerbitan pada waktu yang tepat. Dalam pelayaran itu, Darwin membaca buku Charles Lyell, Principles of Geology (Prinsip-prinsip Geologi), yang menjelaskan penampilan geologis sebagai akibat dari proses bertahap selama berbagai periode yang panjang, dan menulis surat kepada keluarganya bahwa ia menyaksikan bentuk-bentuk tanah \"seolah-olah ia mempunyai mata Lyell\": ia melihat dataran-dataran dari lapisan tipis (shingle) yang terjal dan kerang-kerang di Patagonia sebagai pantai-pantai yang menaik.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Both requested facts appear in the Darwin evidence. Extra expedition details are sourced but not needed."
+        }
+      },
+      {
+        "qid": "holdout-doc-005",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Paus Pius IX, siapa nama lahirnya dan kapan masa kepausannya berlangsung?",
+        "required_claims": [
+          "Nama lahir Paus Pius IX adalah Giovanni Maria Mastai-Ferretti.",
+          "Ia menjadi paus dari 16 Juni 1846 sampai wafat pada 7 Februari 1878."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Paus_Pius_IX_0",
+          "wikipedia:Paus_Pius_XI_0",
+          "wikipedia:Paus_Yohanes_Paulus_I_0",
+          "wikipedia:Paus_Pius_I_0",
+          "wikipedia:Paus_Pius_XII_0",
+          "wikipedia:Paus_Yohanes_Paulus_II_0",
+          "wikipedia:Paus_Pius_X_3330",
+          "wikipedia:Paus_Pius_X_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Paus Pius IX (; 13 Mei 1792 – 7 Februari 1878), lahir Giovanni Maria Mastai-Ferretti, adalah kepala Gereja Katolik dari 16 Juni 1846 hingga wafatnya pada 7 Februari 1878. Selama masa kepausannya, Pius IX mengadakan Konsili Vatikan Pertama (1869–70), yang menetapkan infalibilitas paus, tetapi konsili tersebut dipersingkat karena hilangnya Negara Gereja. Dia dibeatifikasi dan dikanonisasi Thérèse de Lisieux, untuk siapa dia memegang penghormatan khusus, dan memberikan kanonisasi setara kepada Albertus Magnus, menamainya Pujangga Gereja karena kekuatan spiritual tulisannya . Dua penerus langsungnya, Paus Yohanes Paulus II dan Paus Benediktus XVI, kemudian mengenang sifat-sifat hangat mendiang Paus dalam beberapa pidatonya. Dia mengambil nama Pius, setelah patronnya yang murah hati dan tahanan lama Napoleon, Pius VII.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Birth name and papacy dates are stated. Additional Pius IX history is outside the requested facts."
+        }
+      },
+      {
+        "qid": "holdout-doc-006",
+        "expected_route": "DOC",
+        "route": "DOC",
+        "route_correct": true,
+        "question": "Dalam artikel Astrofisika, siapa yang mengklasifikasikan spektrum bintang dan berapa banyak bintang tercakup dalam katalog tahun 1890?",
+        "required_claims": [
+          "Williamina Fleming, Antonia Maury, dan Annie Jump Cannon mengklasifikasikan spektrum pada pelat fotografi.",
+          "Katalog tahun 1890 mencakup lebih dari 10.000 bintang dalam tiga belas jenis spektral."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Astrofisika_370",
+          "wikipedia:Astronomi_740",
+          "wikipedia:Astrofisika_0",
+          "wikipedia:Alam_semesta_1850",
+          "wikipedia:Matahari_0",
+          "wikipedia:Astronomi_0",
+          "wikipedia:Alam_semesta_370",
+          "wikipedia:Astronomi_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Williamina Fleming, Antonia Maury, dan Annie Jump Cannon, mengklasifikasikan spektrum yang terekam pada pelat fotografi. Pada tahun 1890, tersusun katalog lebih dari 10.000 bintang yang dikelompokkan ke dalam tiga belas jenis spektral. Metode studi Astrofisika teoretis Astrofisika teoretis mencakup model analitis dan simulasi numerik komputasi. Seiring dengan semakin baiknya ukuran dan kualitas teleskop, semakin banyak pula penemuan-penemuan lebih lanjut yang terjadi.",
+        "sql": null,
+        "sql_rows": [],
+        "expected_sql_result": null,
+        "sql_value_correct": null,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "The named classifiers, photographic plates, 1890 count, and spectral classes are stated. Extra astrophysics material is outside the request."
+        }
+      },
+      {
+        "qid": "holdout-hybrid-001",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Bahasa Jawa Banyumasan, jelaskan nama lain dialek tersebut dan wilayah penuturannya, lalu berikan Maternal mortality ratio Indonesia tahun 2023.",
+        "required_claims": [
+          "Bahasa Jawa Banyumasan juga dikenal sebagai bahasa Ngapak.",
+          "Dialek ini dituturkan di Jawa Tengah bagian barat, terutama Banyumas dan Pekalongan.",
+          "Maternal mortality ratio Indonesia tahun 2023 adalah 140.0 per 100,000 live births."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Orang_Banyumasan_0",
+          "wikipedia:Bahasa_Jawa_3330",
+          "wikipedia:Bahasa_Jawa_Banyumasan_0",
+          "wikipedia:Patimuan,_Cilacap_0",
+          "wikipedia:Kabupaten_Tegal_740",
+          "wikipedia:Bahasa_Jawa_Banyumasan_370",
+          "wikipedia:Bahasa_Banjar_3700",
+          "wikipedia:Seni_tradisional_Banyumasan_740"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Jawa Banyumasan (Ngoko: Wong Jawa Banyumasan; Krama: Tiyang Jawi Toyåjênéan) adalah etnis Jawa yang berasal dari Jawa Tengah (bagian barat) yang lebih akrab disebut sebagai \"wong ngapak\" dengan slogannya yang terkenal \"Ora Ngapak Ora Kêpénak\". Bahasa utama yang digunakan di wilayah ini adalah bahasa Jawa dialek Banyumasan, selain itu dituturkan pula bahasa Sunda dialek Ciamis. Padu-padan kosakata dari kategori-kategori ini membentuk tiga tingkat tutur kalimat, sesuai nama leksikon utama yang digunakan, yaitu ngoko, madya, dan krama, yang masing-masingnya juga memiliki beberapa Di sektor kelautan dan perikanan, warga pesisir, terutama Kecamatan Suradadi mencari ikan di Laut Jawa sampai ke Laut Tiongkok Selatan (kepulauan Riau). Nilai hasil SQL: Hasil SQL terverifikasi (indikator Maternal mortality ratio (modeled estimate, per 100,000 live births); negara Indonesia; tahun 2023): 140.0.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Maternal mortality ratio (modeled estimate, per 100,000 live births)' AND year = 2023 LIMIT 200",
+        "sql_rows": [
+          [
+            "140.0"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Maternal mortality ratio Indonesia 2023 (per 100,000 live births)",
+          "value": "140.0"
+        },
+        "sql_value_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "SQL is correct. The document answer shifts from the language to the Banyumasan ethnic group, omits the requested Banyumas/Pekalongan locations, and adds unrelated fishing context."
+        }
+      },
+      {
+        "qid": "holdout-hybrid-002",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Stetoskop, jelaskan arti stethos dan skopeein serta fungsi alatnya, lalu berikan GDP per capita Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Stethos berarti dada dan skopeein berarti memeriksa.",
+          "Stetoskop adalah alat medis akustik untuk memeriksa suara tubuh.",
+          "GDP per capita Indonesia tahun 2024 sekitar US$4925.44."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Media_massa_0",
+          "wikipedia:Teleskop_0",
+          "wikipedia:Anggaran_Pendapatan_dan_Belanja_Negara_Indonesia_1110",
+          "wikipedia:Universitas_Sriwijaya_1110",
+          "wikipedia:Universitas_Negeri_Padang_2590",
+          "wikipedia:Universitas_Pendidikan_Indonesia_1110",
+          "wikipedia:Meter_1110",
+          "wikipedia:Tumbuhan_paku_0"
+        ],
+        "gold_chunk_retrieved": false,
+        "answer": "Fungsi distribusi, berarti bahwa kebijakan anggaran negara harus memperhatikan rasa keadilan dan kepatutan Fungsi stabilisasi, memiliki makna bahwa anggaran pemerintah menjadi alat kontrasespsi memelihara dan mengupayakan keseimbangan fundamental perekonomian. Teknik Mesin (S1) Arsitektur (S1) Teknik Geologi (S1) Teknik Lingkungan (S1) Teknik Geomatika (S1) Fakultas Kedokteran (FK) Pendidikan Dokter (S1) Ilmu Keperawatan (S1) Kedokteran Gigi (S1) Psikologi (S1) Kedokteran Hewan (S1) Fakultas Pertanian (FP) Agronomi (S1) Ilmu Tanah (S1) Penyuluhan Dan Komunikasi Pertanian (S1) Sosial Ekonomi Pertanian (Agribisnis) (S1) Ilmu Hama Dan Penyakit Tumbuhan (S1) Teknik Hasil Pertanian (S1) Teknik Pertanian (S1) Peternakan (S1) Budidaya Perairan (S1) Teknologi Hasil Perikanan (S1) Agroekoteknologi (S1) Fakultas Keguruan dan Ilmu Pendidikan (FKIP) Pendidikan Matematika (S1) Pendidikan Biologi (S1) Pendidikan Kimia (S1) Pendidikan Fisika (S1) Pendidikan Teknik Mesin (S1) Pendidikan Jasmani dan Kesehatan (S1) Pendidikan Pancasila & Kewarganegaraan (S1) Pendidikan Sejarah (S1) Bimbingan & Konseling (S1) Pendidikan Ekonomi (S1) Pendidikan Bahasa dan Sastra Indonesia (S1) Pendidikan Bahasa Inggris (S1) Pendidikan Guru Sekolah Dasar (S1) Pendidikan Anak Usia Dini (PAUD) (S1) Pendidikan Guru Taman Kanak-Kanak (D2) Program Kependidikan Guru dalam Jabatan (S1) Pendidikan Luar Sekolah (S1) Fakultas Ilmu Sosial dan Ilmu Politik (FISIP) Ilmu Administrasi Negara (S1) Sosiologi (S1) Ilmu Komunikasi (S1) Ilmu Hubungan Internasional (S1) Desain Komunikasi Visual (S1) Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA) Matematika (S1) Fisika (S1) Kimia (S1) Biologi (S1) Ilmu Kelautan (S1) Farmasi (S1) Fakultas Ilmu Komputer (FASILKOM) Teknik Informatika (S1) Teknik Informatika (Kelas Bilingual S1) Sistem Komputer (S1) Sistem Komputer (Kelas Profesional S1) Sistem Informasi (S1) Sistem Informasi (Kelas Bilingual S1) Sistem Informasi (Kelas Profesional S1) Teknik Komputer (S0/D3) Teknik Komputer dan Jaringan (S0/D3) Manajemen Informatika (S0/D3) Komputerisasi Akuntansi (S0/D3) Fakultas Kesehatan Masyarakat (FKM) Ilmu Kesehatan Masyarakat (S1) Ilmu Gizi (S1) Kesehatan Lingkungan (S1) Program pascasarjana Program S2 Program Studi Ilmu Tanaman Program Studi Teknik Informatika Program Studi Agribisnis Program Studi Ilmu Ekonomi Program Studi Ilmu Hukum Program Studi Pendidikan Bahasa Program Studi Teknik Kimia Program Studi Ilmu Biomedik Program Studi Teknik Sipil Program Studi Pengelolaan Lingkungan Program Studi Administrasi Publik Program Studi Pendidikan Matematika Program Studi Teknologi Pendidikan Program Studi Kependudukan Program Studi Ilmu Manajemen Program Studi Sosiologi Program Studi Teknik Mesin Program Studi Teknik Pertambangan Program Studi Ilmu Kesehatan Masyarakat Program Studi Fisika Program Studi Biologi Program Studi Kimia Program Studi Magister Manajemen Program Studi Magister Kenotariatan Program Double Degree S2 Double Master Degree Integrated Lowland Development And Management Planning (Dd-Ildm) Double Master Degree On Integrated Food Production And Management Planning (Dd-Ifp) Master of Management And Master of Business Administration Program S3 Program Studi Doktor Ilmu Pertanian Program Studi Doktor Ilmu Lingkungan Program Studi Doktor Ilmu Hukum Program Studi Doktor Ilmu Ekonomi Program Studi Doktor Ilmu Manajemen Program Studi Doktor MIPA Program Studi Doktor Ilmu Teknik Program Studi Doktor Administrasi Publik Program Studi Doktor Sains Biomedik Program studi Pendidikan Profesi Profesi Dokter (dr.) Profesi Dokter Gigi (drg.) Peofesi Keperawatan (Ns.) Pendidikan Profesi Akuntansi (PPAk) Program Pendidikan Nilai hasil SQL: Hasil SQL terverifikasi (indikator GDP per capita (current US$); negara Indonesia; tahun 2024): 4925.43644992666.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'GDP per capita (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "4925.43644992666"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "GDP per capita Indonesia 2024 (current US$)",
+          "value": "4925.43644992666"
+        },
+        "sql_value_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            false,
+            false,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "SQL is correct. The expected Stetoskop chunk was not retrieved; the answer is unrelated budget and university text and contains none of the requested device facts."
+        }
+      },
+      {
+        "qid": "holdout-hybrid-003",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Malta, sebutkan suhu laut rata-rata pada Juni sampai November serta kelembapan rata-rata tahunannya, lalu berikan Gini index Indonesia tahun 2024.",
+        "required_claims": [
+          "Suhu laut rata-rata di Malta melebihi 20 derajat Celsius selama Juni hingga November.",
+          "Kelembapan relatif rata-rata tahunan sekitar 75 persen.",
+          "Gini index Indonesia tahun 2024 adalah 34.9."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Malta_1480",
+          "wikipedia:Malta_1110",
+          "wikipedia:Musim_1850",
+          "wikipedia:Kota_Kendari_370",
+          "wikipedia:Malta_0",
+          "wikipedia:Indonesia_14430",
+          "wikipedia:Klimatologi_370",
+          "wikipedia:Kota_Malang_1110"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Dalam 6 bulan – dari Juni hingga November – suhu laut rata-rata melebihi 20 °C (68 °F). Di bawah Undang-Undang Kemerdekaan Malta yang disahkan oleh Parlemen Inggris di 1964, Malta memperoleh kemerdekaan dari Inggris Raya sebagai salah satu negara bagian dari Kerajaan Persemakmuran, yang secara resmi sejak 1964 sampai 1974 dikenal sebagai Negara Bagian Malta, dengan Ratu Elizabeth II sebagai kepala negaranya. Tamil Nadu menerima sebagian besar curah hujan tahunannya pada musim hujan timur laut. Kelembapan berkisar antara 70 hingga 90%. Nilai hasil SQL: Hasil SQL terverifikasi (indikator Gini index; negara Indonesia; tahun 2024): 34.9.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Gini index' AND year = 2024 ORDER BY year ASC LIMIT 1",
+        "sql_rows": [
+          [
+            "34.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Gini index Indonesia 2024",
+          "value": "34.9"
+        },
+        "sql_value_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            false,
+            true
+          ],
+          "unsupported_claim_present": true,
+          "notes": "Sea temperature claim and SQL are correct. The annual 75 percent humidity claim is absent; an unlinked Tamil Nadu humidity passage is misleading in the Malta answer."
+        }
+      },
+      {
+        "qid": "holdout-hybrid-004",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Charles Darwin, siapa yang mengundang Darwin ke HMS Beagle dan bagaimana tawaran itu digambarkan, lalu berikan Access to electricity (% of population) Indonesia tahun 2024.",
+        "required_claims": [
+          "Kapten Robert FitzRoy mengundang Darwin untuk mendampinginya di kapal HMS Beagle.",
+          "Darwin menerima tawaran yang sangat menggoda.",
+          "Access to electricity Indonesia tahun 2024 adalah 99.9 persen."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Charles_Darwin_1110",
+          "wikipedia:Charles_Darwin_740",
+          "wikipedia:Charles_Darwin_2220",
+          "wikipedia:Charles_Darwin_3330",
+          "wikipedia:Charles_Darwin_0",
+          "wikipedia:Charles_Darwin_1850",
+          "wikipedia:Charles_Darwin_2590",
+          "wikipedia:Charles_Darwin_2960"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "ketika ia menerima tawaran yang sangat menggoda. Darwin diundang untuk mendampingi Kapten Robert FitzRoy di kapal HMS Beagle. Darwin telah digambarkan sebagai salah satu tokoh paling berpengaruh dalam sejarah manusia, dan ia dihormati dengan penguburan di Westminster Abbey. Dalam pelayaran itu, Darwin membaca buku Charles Lyell, Principles of Geology (Prinsip-prinsip Geologi), yang menjelaskan penampilan geologis sebagai akibat dari proses bertahap selama berbagai periode yang panjang, dan menulis surat kepada keluarganya bahwa ia menyaksikan bentuk-bentuk tanah \"seolah-olah ia mempunyai mata Lyell\": ia melihat dataran-dataran dari lapisan tipis (shingle) yang terjal dan kerang-kerang di Patagonia sebagai pantai-pantai yang menaik. Nilai hasil SQL: Hasil SQL terverifikasi (indikator Access to electricity (% of population); negara Indonesia; tahun 2024): 99.9.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Access to electricity (% of population)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "99.9"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Access to electricity (% of population), Indonesia 2024",
+          "value": "99.9"
+        },
+        "sql_value_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Both Darwin facts and the SQL value are supported. Additional Darwin material is sourced but outside the requested facts."
+        }
+      },
+      {
+        "qid": "holdout-hybrid-005",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Paus Pius IX, sebutkan nama lahir dan masa kepausannya, lalu berikan Exports of goods and services Indonesia tahun 2024 dalam US$.",
+        "required_claims": [
+          "Nama lahir Paus Pius IX adalah Giovanni Maria Mastai-Ferretti.",
+          "Ia menjadi paus dari 16 Juni 1846 sampai wafat pada 7 Februari 1878.",
+          "Exports of goods and services Indonesia tahun 2024 sekitar US$311510024778.67."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Paus_Pius_IX_0",
+          "wikipedia:Paus_Pius_XI_0",
+          "wikipedia:Paus_Benediktus_XV_0",
+          "wikipedia:Paus_Pius_IX_370",
+          "wikipedia:Paus_Yohanes_Paulus_II_0",
+          "wikipedia:Paus_Pius_XII_0",
+          "wikipedia:Paus_Pius_I_0",
+          "wikipedia:Pasar_monopoli_370"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Paus Pius IX (; 13 Mei 1792 – 7 Februari 1878), lahir Giovanni Maria Mastai-Ferretti, adalah kepala Gereja Katolik dari 16 Juni 1846 hingga wafatnya pada 7 Februari 1878. Selama masa kepausannya, Pius IX mengadakan Konsili Vatikan Pertama (1869–70), yang menetapkan infalibilitas paus, tetapi konsili tersebut dipersingkat karena hilangnya Negara Gereja. Dia mengambil nama Pius, setelah patronnya yang murah hati dan tahanan lama Napoleon, Pius VII. Nilai hasil SQL: Hasil SQL terverifikasi (indikator Exports of goods and services (current US$); negara Indonesia; tahun 2024): 311510024778.671.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Exports of goods and services (current US$)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "311510024778.671"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Exports of goods and services Indonesia 2024 (current US$)",
+          "value": "311510024778.671"
+        },
+        "sql_value_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Birth name, papacy dates, and SQL value are supported. Additional Pius IX history is outside the requested facts."
+        }
+      },
+      {
+        "qid": "holdout-hybrid-006",
+        "expected_route": "HYBRID",
+        "route": "HYBRID",
+        "route_correct": true,
+        "question": "Dalam artikel Astrofisika, ringkas klasifikasi spektrum dan jumlah bintang dalam katalog 1890, lalu berikan Adolescent fertility rate Indonesia tahun 2024.",
+        "required_claims": [
+          "Fleming, Maury, dan Cannon mengklasifikasikan spektrum bintang dari pelat fotografi.",
+          "Katalog tahun 1890 berisi lebih dari 10.000 bintang yang dikelompokkan dalam tiga belas jenis spektral.",
+          "Adolescent fertility rate Indonesia tahun 2024 adalah 25.646 per 1,000 women ages 15-19."
+        ],
+        "retrieved_chunk_ids": [
+          "wikipedia:Astrofisika_370",
+          "wikipedia:Bintang_3330",
+          "wikipedia:Bintang_740",
+          "wikipedia:Demografi_370",
+          "wikipedia:Astrofisika_0",
+          "wikipedia:Medium_antarbintang_0",
+          "wikipedia:Astronomi_5180",
+          "wikipedia:Bintang_1850"
+        ],
+        "gold_chunk_retrieved": true,
+        "answer": "Williamina Fleming, Antonia Maury, dan Annie Jump Cannon, mengklasifikasikan spektrum yang terekam pada pelat fotografi. Pada tahun 1890, tersusun katalog lebih dari 10.000 bintang yang dikelompokkan ke dalam tiga belas jenis spektral. Metode studi Astrofisika teoretis Astrofisika teoretis mencakup model analitis dan simulasi numerik komputasi. Pada 1924, Cannon memperluas katalog menjadi sembilan volume dengan lebih dari 250 ribu bintang, mengembangkan Skema Klasifikasi Harvard yang digunakan di seluruh dunia pada tahun 1922. Jika dilihat dari jumlah keseluruhan energi yang dipancarkan oleh sebuah bintang, tidak semua komponen radiasi elektromagnetik bintang memiliki jumlah yang signifikan, tetapi seluruh frekuensi tersebut memberikan kita wawasan tentang fisik bintang. Nilai hasil SQL: Hasil SQL terverifikasi (indikator Adolescent fertility rate (births per 1,000 women ages 15-19); negara Indonesia; tahun 2024): 25.646.",
+        "sql": "SELECT value FROM v_indicator_series WHERE country_name = 'Indonesia' AND indicator_name = 'Adolescent fertility rate (births per 1,000 women ages 15-19)' AND year = 2024 LIMIT 200",
+        "sql_rows": [
+          [
+            "25.646"
+          ]
+        ],
+        "expected_sql_result": {
+          "label": "Adolescent fertility rate Indonesia 2024 (births per 1,000 women ages 15-19)",
+          "value": "25.646"
+        },
+        "sql_value_correct": true,
+        "review": {
+          "claim_present_and_supported": [
+            true,
+            true,
+            true
+          ],
+          "unsupported_claim_present": false,
+          "notes": "Classification details, catalog size and classes, and SQL value are supported. Additional astrophysics material is outside the requested facts."
+        }
+      }
+    ]
+  },
+  "candidate": "v6",
+  "holdout": true
+}
