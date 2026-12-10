@@ -4,6 +4,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 from pydantic import SecretStr
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if not (PROJECT_ROOT / "config" / "settings.yaml").is_file():
+    # Non-editable installs place this module in site-packages; Vercel runs at the project root.
+    PROJECT_ROOT = Path.cwd()
 
 
 class Settings(BaseSettings):

@@ -2,7 +2,7 @@
 name = "nusalens"
 version = "0.1.0"
 description = "Indonesian public data analytics assistant: hybrid RAG, text-to-SQL, and MCP server, local and free"
-requires-python = ">=3.11,<3.12"
+requires-python = ">=3.11,<3.13"
 dependencies = [
     "typer>=0.12",
     "pydantic>=2.7",
@@ -22,11 +22,13 @@ dependencies = [
     "streamlit>=1.35",
     "psutil>=5.9",
     "sqlglot>=30.20",
-    "llama-cpp-python>=0.3.35",
     "matplotlib>=3.11.2",
     "accelerate>=1.1.0",
     "mcp==2.3.0",
 ]
+
+[project.optional-dependencies]
+llama = ["llama-cpp-python>=0.3.35"]
 
 [dependency-groups]
 dev = [
@@ -49,7 +51,15 @@ packages = ["src/nusalens"]
 entrypoint = "src.nusalens.api.app:app"
 
 [tool.uv.sources]
-torch = { index = "pytorch-cu128" }
+torch = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32'" },
+    { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [[tool.uv.index]]
 name = "pytorch-cu128"
