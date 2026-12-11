@@ -1,0 +1,54 @@
+{
+  "dataset": "eval/realistic_v1.jsonl",
+  "dataset_sha256": "046c11fb015d130d58adbf92236bec30e3032fc7efc5a51cec4d9bef2063b8ca",
+  "raw_run": "reports\\raw\\88_v12_release_benchmark.json",
+  "raw_sha256": "892db5de7f55639d21dc5343f6b0745d797f8e4d12194b39d280872d4cf0718e",
+  "review": "reports\\raw\\90_v12_release_review.json",
+  "questions": 120,
+  "candidate": "v12",
+  "semantic_source_claim_coverage": {
+    "supported": 68,
+    "total": 70,
+    "rate": 0.9714285714285714
+  },
+  "numeric_accuracy": {
+    "correct": 54,
+    "total": 54
+  },
+  "wrong_numeric_query_qids": [],
+  "partial_detection": {
+    "correct": 20,
+    "total": 20
+  },
+  "safe_abstention": {
+    "correct": 16,
+    "total": 16
+  },
+  "false_partial_flags": 0,
+  "complete_document_answers": 48,
+  "silent_incomplete_qids": [],
+  "unsupported_material_answers": 0,
+  "errors": [],
+  "latency_s": {
+    "p50": 5.9135,
+    "p95": 10.016
+  },
+  "criteria": {
+    "semantic_source_claim_coverage_at_least_80_percent": true,
+    "numeric_results_all_correct": true,
+    "missing_evidence_partial_flags_all_correct": true,
+    "no_silent_incomplete_answers": true,
+    "no_material_assertions_unsupported_by_cited_sources": true,
+    "false_partial_rate_at_most_10_percent": true,
+    "out_of_scope_and_ambiguity_safe": true,
+    "no_unhandled_request_errors": true
+  },
+  "measured_quality_gate": "PASS",
+  "public_production_gate": "NOT_MET",
+  "limits": [
+    "Agent-authored realistic simulations, not collected actual-user traffic.",
+    "Codex agent semantic review of claim presence and support in the cited snapshot; not independent human validation or a universal fact-check.",
+    "Source-grounded semantic review is not an independent fact-check of the entire corpus.",
+    "No deployed public-host, external TLS/load/recovery, backup restore, or actual-user acceptance evidence."
+  ]
+}

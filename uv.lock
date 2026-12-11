@@ -1250,6 +1250,7 @@ dependencies = [
     { name = "pandas" },
     { name = "psutil" },
     { name = "psycopg", extra = ["binary", "pool"] },
+    { name = "psycopg-pool" },
     { name = "pyarrow" },
     { name = "pydantic" },
     { name = "pydantic-settings" },
@@ -1273,6 +1274,7 @@ llama = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "cryptography" },
     { name = "httpx" },
     { name = "mypy" },
     { name = "pytest" },
@@ -1293,6 +1295,7 @@ requires-dist = [
     { name = "pandas", specifier = ">=2.2" },
     { name = "psutil", specifier = ">=5.9" },
     { name = "psycopg", extras = ["binary", "pool"], specifier = ">=3.1" },
+    { name = "psycopg-pool", specifier = ">=3.2" },
     { name = "pyarrow", specifier = ">=16.0" },
     { name = "pydantic", specifier = ">=2.7" },
     { name = "pydantic-settings", specifier = ">=2.3" },
@@ -1312,6 +1315,7 @@ provides-extras = ["llama"]
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "cryptography", specifier = ">=50.0.2" },
     { name = "httpx", specifier = ">=0.27" },
     { name = "mypy", specifier = ">=1.13" },
     { name = "pytest", specifier = ">=8.2" },

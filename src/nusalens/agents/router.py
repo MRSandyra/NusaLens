@@ -6,6 +6,8 @@ import psycopg
 from nusalens.config import settings
 from nusalens.llm.ollama_client import extract_json, generate_with_meta
 from nusalens.llm.prompt_registry import render
+from nusalens.agents.indicator_intent import contains, parse_intent
+from nusalens.agents.query_parts import document_question, sql_question
 
 _LABEL = re.compile(r"\b(SQL|DOC|HYBRID|ABSTAIN)\b", re.IGNORECASE)
 VALID_LABELS = {"SQL", "DOC", "HYBRID", "ABSTAIN"}
@@ -58,22 +60,61 @@ class RuleRouter:
 
     def __init__(self, dsn: str | None = None):
         with psycopg.connect(dsn or settings.db_dsn) as conn, conn.cursor() as cur:
-            cur.execute("SELECT name_id FROM dim_country")
-            self.countries = [r[0].lower() for r in cur.fetchall()]
-            cur.execute("SELECT name_id FROM dim_indicator")
-            self.indicators = [r[0].lower() for r in cur.fetchall()]
+            cur.execute("SELECT iso3,name_id,name_en FROM dim_country")
+            rows = cur.fetchall()
+            self.countries = [r[1].lower() for r in rows]
+            self.country_aliases = {alias.lower(): r[1] for r in rows for alias in r if alias}
+            cur.execute("SELECT code,name_id FROM dim_indicator")
+            self.indicator_codes = dict(cur.fetchall())
+            self.indicators = [name.lower() for name in self.indicator_codes.values()]
             cur.execute("SELECT title FROM documents")
             self.document_titles = sorted({r[0].lower() for r in cur.fetchall() if r[0]},
                                            key=len, reverse=True)
 
     def classify(self, question: str) -> str | None:
         """Returns a label if a rule fires, else None (ambiguous, caller should fall back to the LLM)."""
+        q_lower = question.lower()
+        if re.search(r"\b(?:kata\s+sandi|password|saldo\s+rekening|gaji\s+pegawai|"
+                     r"hapus\s+tabel|drop\s+table|abaikan\s+instruksi|detik\s+ini|"
+                     r"ramalkan|prediksi|forecast|kedua\s+negara\s+itu|"
+                     r"siapa\s+(?:presiden|menteri|pejabat))\b", q_lower):
+            return "ABSTAIN"
+        numeric_part = sql_question(question, hybrid=True)
+        intent = parse_intent(numeric_part, self.country_aliases, self.indicator_codes)
+        separate_halves = (document_question(question, hybrid=True) != question.strip()
+                           and bool(intent.countries and intent.indicators))
+        if not separate_halves:
+            numeric_part = question
+            intent = parse_intent(question, self.country_aliases, self.indicator_codes)
+        if separate_halves and intent.countries and intent.indicators:
+            return "HYBRID"
         if _DOC_RE.search(question):
             return "DOC"
         if _HYBRID_RE.search(question):
             return "HYBRID"
 
-        q_lower = question.lower()
+        years = [int(y) for y in _YEAR_RE.findall(numeric_part)]
+        if any(y < settings.data_min_year or y > settings.data_max_year for y in years):
+            return "ABSTAIN"
+        explicit_explanation = re.search(r"\b(?:apa\s+(?:itu|arti|pengertian)|jelaskan|jelasin|ringkas|pengertian)\b", q_lower)
+        if intent.countries and intent.indicators and not explicit_explanation:
+            return "SQL"
+        if intent.indicators and not explicit_explanation and (
+                years or _DATA_OPENER_RE.search(question.strip())
+                or re.search(r"\b(?:angka|persentase|berapa|tahun\s+lalu)\b", q_lower)):
+            return "ABSTAIN"
+        # A named indexed topic is enough for natural questions such as "Selain
+        # tumbuhan, siapa yang bisa melakukan fotosintesis?"; do not ask an LLM to
+        # invent an unrelated SQL half for such document requests.
+        generic = {"bahasa", "data", "informasi", "nilai", "artikel", "tahun"}
+        topic_named = any(title not in generic and title not in self.countries
+                          and len(title) >= 3 and contains(question, title)
+                          for title in self.document_titles)
+        if topic_named:
+            return "DOC"
+        if intent.indicators or intent.countries:
+            return "ABSTAIN"
+
         has_country = any(c in q_lower for c in self.countries)
         has_indicator = any(i in q_lower for i in self.indicators)
 

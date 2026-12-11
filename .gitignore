@@ -19,3 +19,5 @@ htmlcov/
 *.log
 supervisor.log
 logs/
+data/user_validation/
+data/local_recovery/

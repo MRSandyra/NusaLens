@@ -41,5 +41,5 @@ data_quality:
 prompts:
   router: v1
   text2sql: v2
-  synthesizer: v11
+  synthesizer: v12
   judge: v3

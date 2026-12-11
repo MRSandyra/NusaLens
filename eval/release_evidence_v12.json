@@ -1,0 +1,11 @@
+{
+  "benchmarks": [
+    ["reports/raw/105_release_after_queue.json", "reports/raw/107_release_after_queue_review.json"],
+    ["reports/raw/106_confirmation_after_queue.json", "reports/raw/108_confirmation_after_queue_review.json"]
+  ],
+  "full_suite": "reports/raw/109_full_suite_after_queue.xml",
+  "integration_selection": "reports/raw/94_integration_selection.json",
+  "controlled_completeness": "reports/raw/73_v12_missing_evidence.json",
+  "public_http_contract": "reports/raw/114_public_contract_after_queue.json",
+  "local_operations": true
+}

@@ -71,7 +71,8 @@ def test_concurrency_rejects_excess_work_and_releases_slot_after_error():
             await request(middleware)
         middleware.app=ok
         assert await request(middleware)==200
-    with patch.object(settings,'api_public_mode',False),patch.object(settings,'api_max_concurrent',1):
+    with (patch.object(settings,'api_public_mode',False),patch.object(settings,'api_max_concurrent',1),
+          patch.object(settings,'api_max_queued',0)):
         asyncio.run(scenario())
 
 

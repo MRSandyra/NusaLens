@@ -1,0 +1,59 @@
+{
+  "health": "ok",
+  "whitespace_rejected": true,
+  "results": [
+    {
+      "question": "Berapa nilai Gini index untuk Vietnam pada tahun 2022?",
+      "route": "SQL",
+      "status": "answered",
+      "confidence": 0.9,
+      "evidence_ids": [],
+      "source_titles": [],
+      "http_status": 200
+    },
+    {
+      "question": "Apa itu inflasi dan apa faktor penyebabnya?",
+      "route": "DOC",
+      "status": "answered",
+      "confidence": 0.9842309355735779,
+      "evidence_ids": [
+        "wikipedia:Inflasi_0"
+      ],
+      "source_titles": [
+        "Inflasi"
+      ],
+      "http_status": 200
+    },
+    {
+      "question": "Jelaskan apa itu kemiskinan? Lalu berikan Population, total Indonesia tahun 2022.",
+      "route": "HYBRID",
+      "status": "answered",
+      "confidence": 0.9428883016109466,
+      "evidence_ids": [
+        "wikipedia:Kemiskinan_0"
+      ],
+      "source_titles": [
+        "Kemiskinan"
+      ],
+      "http_status": 200
+    },
+    {
+      "question": "Dalam artikel Inflasi, Apa itu inflasi dan berapa biaya layanan pada bulan depan di desa saya?",
+      "route": "DOC",
+      "status": "partial",
+      "confidence": 0.4,
+      "evidence_ids": [
+        "wikipedia:Inflasi_0",
+        "wikipedia:Inflasi_740"
+      ],
+      "source_titles": [
+        "Inflasi"
+      ],
+      "http_status": 200
+    }
+  ],
+  "trend": {
+    "rows": 13,
+    "elapsed_s": 2.172
+  }
+}

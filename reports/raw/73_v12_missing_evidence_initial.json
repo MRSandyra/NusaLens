@@ -1,0 +1,359 @@
+{
+  "scope": "Controlled synthesis-only tests; not end-to-end retrieval or independent semantic validation.",
+  "correct": 11,
+  "total": 20,
+  "results": [
+    {
+      "qid": "missing-1-doc",
+      "question": "Dalam artikel Sensor, Apa itu sensor dan berapa akurasi pengukurannya?",
+      "chunks": [
+        {
+          "chunk_id": "check:Sensor_0",
+          "title": "Sensor",
+          "text": "Sensor adalah alat pendeteksi suhu. Sensor dibuat tahun 2020."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa akurasi pengukurannya. Periksa kutipan berikut sebelum memakai jawaban. Sensor adalah alat pendeteksi suhu. Sensor dibuat tahun 2020.",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "missing-1-hybrid",
+      "question": "Dalam artikel Sensor, Apa itu sensor dan berapa akurasi pengukurannya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Sensor_0",
+          "title": "Sensor",
+          "text": "Sensor adalah alat pendeteksi suhu. Sensor dibuat tahun 2020."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa akurasi pengukurannya. Periksa kutipan berikut sebelum memakai jawaban. Sensor adalah alat pendeteksi suhu. Sensor dibuat tahun 2020. Hasil SQL terverifikasi: 273523621",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "missing-2-doc",
+      "question": "Dalam artikel Pompa, Untuk apa pompa digunakan dan siapa penemunya?",
+      "chunks": [
+        {
+          "chunk_id": "check:Pompa_0",
+          "title": "Pompa",
+          "text": "Pompa digunakan untuk memindahkan cairan."
+        }
+      ],
+      "answer": "Pompa digunakan untuk memindahkan cairan.",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-2-hybrid",
+      "question": "Dalam artikel Pompa, Untuk apa pompa digunakan dan siapa penemunya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Pompa_0",
+          "title": "Pompa",
+          "text": "Pompa digunakan untuk memindahkan cairan."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Pompa digunakan untuk memindahkan cairan. Hasil SQL terverifikasi: 273523621",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-3-doc",
+      "question": "Dalam artikel Baterai, Apa yang disimpan baterai dan kapan baterai pertama dibuat?",
+      "chunks": [
+        {
+          "chunk_id": "check:Baterai_0",
+          "title": "Baterai",
+          "text": "Baterai menyimpan energi kimia."
+        }
+      ],
+      "answer": "Baterai menyimpan energi kimia.",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-3-hybrid",
+      "question": "Dalam artikel Baterai, Apa yang disimpan baterai dan kapan baterai pertama dibuat? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Baterai_0",
+          "title": "Baterai",
+          "text": "Baterai menyimpan energi kimia."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Baterai menyimpan energi kimia. Hasil SQL terverifikasi: 273523621",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-4-doc",
+      "question": "Dalam artikel Prisma, Apa fungsi prisma dan berapa indeks biasnya?",
+      "chunks": [
+        {
+          "chunk_id": "check:Prisma_0",
+          "title": "Prisma",
+          "text": "Prisma membiaskan cahaya."
+        }
+      ],
+      "answer": "Prisma membiaskan cahaya.",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-4-hybrid",
+      "question": "Dalam artikel Prisma, Apa fungsi prisma dan berapa indeks biasnya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Prisma_0",
+          "title": "Prisma",
+          "text": "Prisma membiaskan cahaya."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Prisma membiaskan cahaya. Hasil SQL terverifikasi: 273523621",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-5-doc",
+      "question": "Dalam artikel Terumbu, Apa itu terumbu dan berapa luasnya pada tahun 2025?",
+      "chunks": [
+        {
+          "chunk_id": "check:Terumbu_0",
+          "title": "Terumbu",
+          "text": "Terumbu merupakan struktur di laut. Artikel ini ditulis tahun 2025."
+        }
+      ],
+      "answer": "Terumbu merupakan struktur di laut. Artikel ini ditulis tahun 2025.",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-5-hybrid",
+      "question": "Dalam artikel Terumbu, Apa itu terumbu dan berapa luasnya pada tahun 2025? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Terumbu_0",
+          "title": "Terumbu",
+          "text": "Terumbu merupakan struktur di laut. Artikel ini ditulis tahun 2025."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa luasnya pada tahun 2025. Periksa kutipan berikut sebelum memakai jawaban. Terumbu merupakan struktur di laut. Artikel ini ditulis tahun 2025. Hasil SQL terverifikasi: 273523621",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "missing-6-doc",
+      "question": "Dalam artikel Turbin, Apa fungsi turbin dan di kota mana pabrik pertamanya?",
+      "chunks": [
+        {
+          "chunk_id": "check:Turbin_0",
+          "title": "Turbin",
+          "text": "Turbin mengubah energi aliran menjadi putaran."
+        }
+      ],
+      "answer": "Turbin mengubah energi aliran menjadi putaran.",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-6-hybrid",
+      "question": "Dalam artikel Turbin, Apa fungsi turbin dan di kota mana pabrik pertamanya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Turbin_0",
+          "title": "Turbin",
+          "text": "Turbin mengubah energi aliran menjadi putaran."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Turbin mengubah energi aliran menjadi putaran. Hasil SQL terverifikasi: 273523621",
+      "partial": false,
+      "abstained": false,
+      "expected": "partial",
+      "correct": false
+    },
+    {
+      "qid": "missing-7-doc",
+      "question": "Dalam artikel Danau, Apa itu danau dan berapa kandungan arseniknya?",
+      "chunks": [
+        {
+          "chunk_id": "check:Danau_0",
+          "title": "Danau",
+          "text": "Danau adalah cekungan berisi air."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa kandungan arseniknya. Periksa kutipan berikut sebelum memakai jawaban. Danau adalah cekungan berisi air.",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "missing-7-hybrid",
+      "question": "Dalam artikel Danau, Apa itu danau dan berapa kandungan arseniknya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Danau_0",
+          "title": "Danau",
+          "text": "Danau adalah cekungan berisi air."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa kandungan arseniknya. Periksa kutipan berikut sebelum memakai jawaban. Danau adalah cekungan berisi air. Hasil SQL terverifikasi: 273523621",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "missing-8-doc",
+      "question": "Dalam artikel Geologi, Apa yang dipelajari geologi dan berapa biaya kuliahnya?",
+      "chunks": [
+        {
+          "chunk_id": "check:Geologi_0",
+          "title": "Geologi",
+          "text": "Geologi mempelajari Bumi."
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa biaya kuliahnya. Periksa kutipan berikut sebelum memakai jawaban. Geologi mempelajari Bumi.",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "missing-8-hybrid",
+      "question": "Dalam artikel Geologi, Apa yang dipelajari geologi dan berapa biaya kuliahnya? Lalu berikan Population, total Indonesia tahun 2020.",
+      "chunks": [
+        {
+          "chunk_id": "check:Geologi_0",
+          "title": "Geologi",
+          "text": "Geologi mempelajari Bumi."
+        },
+        {
+          "chunk_id": "sql_result",
+          "text": "Hasil SQL terverifikasi: 273523621"
+        }
+      ],
+      "answer": "Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: berapa biaya kuliahnya. Periksa kutipan berikut sebelum memakai jawaban. Geologi mempelajari Bumi. Hasil SQL terverifikasi: 273523621",
+      "partial": true,
+      "abstained": true,
+      "expected": "partial",
+      "correct": true
+    },
+    {
+      "qid": "complete-1",
+      "question": "Apa itu sensor?",
+      "chunks": [
+        {
+          "chunk_id": "check:Sensor_0",
+          "title": "Sensor",
+          "text": "Sensor adalah alat pendeteksi suhu."
+        }
+      ],
+      "answer": "Sensor adalah alat pendeteksi suhu.",
+      "partial": false,
+      "abstained": false,
+      "expected": "answered",
+      "correct": true
+    },
+    {
+      "qid": "complete-2",
+      "question": "Untuk apa pompa digunakan?",
+      "chunks": [
+        {
+          "chunk_id": "check:Pompa_0",
+          "title": "Pompa",
+          "text": "Pompa digunakan untuk memindahkan cairan."
+        }
+      ],
+      "answer": "Pompa digunakan untuk memindahkan cairan.",
+      "partial": false,
+      "abstained": false,
+      "expected": "answered",
+      "correct": true
+    },
+    {
+      "qid": "complete-3",
+      "question": "Apa yang disimpan baterai?",
+      "chunks": [
+        {
+          "chunk_id": "check:Baterai_0",
+          "title": "Baterai",
+          "text": "Baterai menyimpan energi kimia."
+        }
+      ],
+      "answer": "Baterai menyimpan energi kimia.",
+      "partial": false,
+      "abstained": false,
+      "expected": "answered",
+      "correct": true
+    },
+    {
+      "qid": "complete-4",
+      "question": "Apa yang dipelajari geologi?",
+      "chunks": [
+        {
+          "chunk_id": "check:Geologi_0",
+          "title": "Geologi",
+          "text": "Geologi mempelajari Bumi."
+        }
+      ],
+      "answer": "Geologi mempelajari Bumi.",
+      "partial": false,
+      "abstained": false,
+      "expected": "answered",
+      "correct": true
+    }
+  ]
+}

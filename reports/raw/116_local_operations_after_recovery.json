@@ -1,0 +1,5919 @@
+{
+  "scope": "Single-process loopback API, two active jobs, three queued, four CPU inference threads and preloaded real local models. Laboratory profile for five users, not a public host certification.",
+  "identity": {
+    "portable_source_sha256": "e3e04d7574bec09d756f06ecf5da82196d2422ffe4c322184dabb9851d2376b8",
+    "settings_sha256": "7eb61f55be3263c0470817f91235c32101b9cbd2a3fe1b1f2c9db50514556a58",
+    "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+    "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+  },
+  "protocol": "eval\\local_operations_v2.json",
+  "runtime_profile": {
+    "public_mode": true,
+    "active_workers": 2,
+    "queued_requests": 3,
+    "cpu_inference_threads": 4,
+    "queue_wait_seconds": 24,
+    "preload_models": true,
+    "dependency_path": "loopback TCP proxies, IPv4"
+  },
+  "protocol_sha256": "e3cb3f17daba059febf3355f6477dc26edfd2928e540f838b1053082e119a6c1",
+  "budgets": {
+    "version": "local-operations-v2",
+    "scope": "Single-process loopback API, two active jobs, three queued, four CPU inference threads and preloaded real local models. Laboratory profile for five users, not a public host certification.",
+    "soak_seconds": 600,
+    "arrival_interval_seconds": 10,
+    "concurrency_levels": [
+      2,
+      4,
+      8
+    ],
+    "burst_rounds": 3,
+    "target_concurrent_users": 5,
+    "target_user_deadline_seconds": 30,
+    "target_waves": 3,
+    "warmup_max_seconds": 60,
+    "successful_request_p95_max_seconds": 30,
+    "busy_response_p95_max_seconds": 2,
+    "recovery_max_seconds": 60,
+    "dependency_failure_max_seconds": 15,
+    "api_rss_max_mib": 4096,
+    "retained_rss_growth_max_mib": 256,
+    "unexpected_http_errors_allowed": 0,
+    "nominal_rejections_allowed": 0,
+    "rate_limit_per_minute": 30,
+    "rate_window_wait_seconds": 62
+  },
+  "host": {
+    "system": "Windows",
+    "logical_cpus": 20,
+    "ram_gib": 31.69
+  },
+  "phases": {
+    "warmup": {
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 6.516
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.141
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.046
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.5
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.047
+        }
+      ],
+      "passed": true
+    },
+    "five_users": {
+      "waves": [
+        {
+          "wave": 1,
+          "users": [
+            {
+              "case": "SQL",
+              "elapsed_s": 1.532,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 1.532
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 7.219,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 7.219
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "HYBRID",
+              "elapsed_s": 8.11,
+              "attempts": [
+                {
+                  "case": "HYBRID",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "HYBRID",
+                  "status": "answered",
+                  "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 8.11
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 11.75,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.75
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "SQL",
+              "elapsed_s": 1.235,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 1.235
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 2,
+          "users": [
+            {
+              "case": "SQL",
+              "elapsed_s": 0.422,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.422
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 11.86,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.86
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "HYBRID",
+              "elapsed_s": 8.219,
+              "attempts": [
+                {
+                  "case": "HYBRID",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "HYBRID",
+                  "status": "answered",
+                  "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 8.219
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 7.313,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 7.313
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "SQL",
+              "elapsed_s": 0.344,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.344
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 3,
+          "users": [
+            {
+              "case": "SQL",
+              "elapsed_s": 8.812,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 8.812
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 9.547,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 9.547
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "HYBRID",
+              "elapsed_s": 8.672,
+              "attempts": [
+                {
+                  "case": "HYBRID",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "HYBRID",
+                  "status": "answered",
+                  "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 8.672
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 13.672,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 13.672
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "SQL",
+              "elapsed_s": 0.875,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.875
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        }
+      ],
+      "passed": true
+    },
+    "five_document": {
+      "waves": [
+        {
+          "wave": 1,
+          "users": [
+            {
+              "case": "DOC",
+              "elapsed_s": 8.14,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 8.14
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 18.906,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 18.906
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 14.453,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 14.453
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 15.343,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 15.343
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 7.25,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 7.25
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 2,
+          "users": [
+            {
+              "case": "DOC",
+              "elapsed_s": 10.297,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 10.297
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 21.984,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 21.984
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 18.39,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 18.39
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 17.5,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 17.5
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 11.422,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.422
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 3,
+          "users": [
+            {
+              "case": "DOC",
+              "elapsed_s": 11.328,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.328
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 22.156,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 22.156
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 17.625,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 17.625
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 18.531,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 18.531
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 10.172,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 10.172
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        }
+      ],
+      "passed": true
+    },
+    "bursts": {
+      "summary": {
+        "requests": 42,
+        "http_counts": {
+          "200": 33,
+          "503": 9
+        },
+        "correct_200": 33,
+        "success_p50_s": 10.812,
+        "success_p95_s": 21.625,
+        "busy_p95_s": 0.031,
+        "by_case": {
+          "DOC": {
+            "count": 33,
+            "p95_s": 21.625
+          }
+        }
+      },
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.829,
+          "concurrency": 2,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.36,
+          "concurrency": 2,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.796,
+          "concurrency": 2,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.328,
+          "concurrency": 2,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.813,
+          "concurrency": 2,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.329,
+          "concurrency": 2,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.156,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 16.172,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 16.641,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 10.062,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.843,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 16.359,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 15.875,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.875,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.875,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 16.203,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 15.766,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.766,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 21.625,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.968,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.89,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.062,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 10.812,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.593,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 11.328,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.031,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 18.484,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 22.172,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 10.25,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.328,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 15.265,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 14.375,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 18.984,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.015,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.015,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.015,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.234,
+          "concurrency": 8,
+          "round": 3
+        }
+      ],
+      "passed": true
+    },
+    "soak": {
+      "elapsed_s": 600.0,
+      "offered_requests_per_minute": 6.0,
+      "completed_per_minute": 6.0,
+      "summary": {
+        "requests": 60,
+        "http_counts": {
+          "200": 60
+        },
+        "correct_200": 60,
+        "success_p50_s": 2.133,
+        "success_p95_s": 4.734,
+        "busy_p95_s": null,
+        "by_case": {
+          "DOC": {
+            "count": 12,
+            "p95_s": 4.734
+          },
+          "SQL": {
+            "count": 24,
+            "p95_s": 0.156
+          },
+          "HYBRID": {
+            "count": 12,
+            "p95_s": 4.344
+          },
+          "PARTIAL": {
+            "count": 6,
+            "p95_s": 4.812
+          },
+          "ABSTAIN": {
+            "count": 6,
+            "p95_s": 0.078
+          }
+        }
+      },
+      "memory": {
+        "peak_api_rss_mib": 4582.984375,
+        "retained_growth_mib": 22.984375,
+        "minimum_host_available_mib": 13907.8671875,
+        "api_cpu_seconds": 396.90625,
+        "scope": "Owned API process tree RSS/CPU including the Windows interpreter child; shared Ollama/GPU memory is excluded."
+      },
+      "rows": [
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.594
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.219
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.141
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.687
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.156
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.703
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.265
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.094
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.031
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.094
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.609
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.297
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.109
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.812
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.156
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.734
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.125
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.047
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.141
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.719
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.125
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.797
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.141
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.734
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.344
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.047
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.594
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.297
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.797
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.109
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.703
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.172
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.078
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.172
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.672
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.125
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.156
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.594
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.141
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.656
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.094
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.094
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.047
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.516
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.094
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.141
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.609
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.125
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.672
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.094
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.094
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.078
+        }
+      ],
+      "samples": [
+        {
+          "t": 0.0,
+          "rss_mib": 4509.53125,
+          "cpu_seconds": 1316.390625,
+          "host_available_mib": 14065.07421875
+        },
+        {
+          "t": 1.016,
+          "rss_mib": 4509.53125,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14051.0625
+        },
+        {
+          "t": 2.031,
+          "rss_mib": 4509.53125,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14060.7421875
+        },
+        {
+          "t": 3.031,
+          "rss_mib": 4509.53125,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14053.0
+        },
+        {
+          "t": 4.047,
+          "rss_mib": 4509.53125,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14070.55078125
+        },
+        {
+          "t": 5.062,
+          "rss_mib": 4509.515625,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14058.61328125
+        },
+        {
+          "t": 6.078,
+          "rss_mib": 4509.515625,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14075.37890625
+        },
+        {
+          "t": 7.078,
+          "rss_mib": 4509.515625,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14057.0078125
+        },
+        {
+          "t": 8.094,
+          "rss_mib": 4509.515625,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14051.35546875
+        },
+        {
+          "t": 9.109,
+          "rss_mib": 4509.515625,
+          "cpu_seconds": 1316.453125,
+          "host_available_mib": 14036.25390625
+        },
+        {
+          "t": 10.125,
+          "rss_mib": 4509.43359375,
+          "cpu_seconds": 1316.515625,
+          "host_available_mib": 14072.8125
+        },
+        {
+          "t": 11.125,
+          "rss_mib": 4550.2734375,
+          "cpu_seconds": 1318.359375,
+          "host_available_mib": 14010.53125
+        },
+        {
+          "t": 12.141,
+          "rss_mib": 4549.6484375,
+          "cpu_seconds": 1322.453125,
+          "host_available_mib": 14026.8046875
+        },
+        {
+          "t": 13.156,
+          "rss_mib": 4549.6484375,
+          "cpu_seconds": 1326.40625,
+          "host_available_mib": 14015.79296875
+        },
+        {
+          "t": 14.172,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.125,
+          "host_available_mib": 14049.140625
+        },
+        {
+          "t": 15.203,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.125,
+          "host_available_mib": 14031.50390625
+        },
+        {
+          "t": 16.219,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.125,
+          "host_available_mib": 14047.08984375
+        },
+        {
+          "t": 17.234,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.125,
+          "host_available_mib": 14038.58984375
+        },
+        {
+          "t": 18.25,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.125,
+          "host_available_mib": 14025.08984375
+        },
+        {
+          "t": 19.266,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.125,
+          "host_available_mib": 14038.69140625
+        },
+        {
+          "t": 20.281,
+          "rss_mib": 4530.546875,
+          "cpu_seconds": 1330.34375,
+          "host_available_mib": 14026.96484375
+        },
+        {
+          "t": 21.297,
+          "rss_mib": 4533.109375,
+          "cpu_seconds": 1333.640625,
+          "host_available_mib": 14042.0625
+        },
+        {
+          "t": 22.312,
+          "rss_mib": 4533.109375,
+          "cpu_seconds": 1337.65625,
+          "host_available_mib": 14029.24609375
+        },
+        {
+          "t": 23.328,
+          "rss_mib": 4533.734375,
+          "cpu_seconds": 1341.734375,
+          "host_available_mib": 14050.1328125
+        },
+        {
+          "t": 24.344,
+          "rss_mib": 4512.68359375,
+          "cpu_seconds": 1343.078125,
+          "host_available_mib": 14048.26953125
+        },
+        {
+          "t": 25.344,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.078125,
+          "host_available_mib": 14063.3125
+        },
+        {
+          "t": 26.359,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.078125,
+          "host_available_mib": 14059.1796875
+        },
+        {
+          "t": 27.375,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.078125,
+          "host_available_mib": 14051.28125
+        },
+        {
+          "t": 28.391,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.078125,
+          "host_available_mib": 14041.58203125
+        },
+        {
+          "t": 29.406,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.078125,
+          "host_available_mib": 14032.3125
+        },
+        {
+          "t": 30.422,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.09375,
+          "host_available_mib": 14065.16796875
+        },
+        {
+          "t": 31.437,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.09375,
+          "host_available_mib": 14062.5234375
+        },
+        {
+          "t": 32.453,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.09375,
+          "host_available_mib": 14055.02734375
+        },
+        {
+          "t": 33.453,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.09375,
+          "host_available_mib": 14074.55859375
+        },
+        {
+          "t": 34.469,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.125,
+          "host_available_mib": 14060.1171875
+        },
+        {
+          "t": 35.469,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.125,
+          "host_available_mib": 14046.88671875
+        },
+        {
+          "t": 36.484,
+          "rss_mib": 4512.69921875,
+          "cpu_seconds": 1343.125,
+          "host_available_mib": 14063.41015625
+        },
+        {
+          "t": 37.484,
+          "rss_mib": 4513.04296875,
+          "cpu_seconds": 1343.125,
+          "host_available_mib": 14057.72265625
+        },
+        {
+          "t": 38.516,
+          "rss_mib": 4513.04296875,
+          "cpu_seconds": 1343.125,
+          "host_available_mib": 14051.85546875
+        },
+        {
+          "t": 39.531,
+          "rss_mib": 4513.04296875,
+          "cpu_seconds": 1343.125,
+          "host_available_mib": 14039.78515625
+        },
+        {
+          "t": 40.531,
+          "rss_mib": 4513.04296875,
+          "cpu_seconds": 1343.609375,
+          "host_available_mib": 14051.02734375
+        },
+        {
+          "t": 41.547,
+          "rss_mib": 4534.421875,
+          "cpu_seconds": 1346.8125,
+          "host_available_mib": 14046.15625
+        },
+        {
+          "t": 42.562,
+          "rss_mib": 4534.421875,
+          "cpu_seconds": 1350.859375,
+          "host_available_mib": 14040.0
+        },
+        {
+          "t": 43.578,
+          "rss_mib": 4534.421875,
+          "cpu_seconds": 1354.9375,
+          "host_available_mib": 14054.80859375
+        },
+        {
+          "t": 44.609,
+          "rss_mib": 4534.42578125,
+          "cpu_seconds": 1356.375,
+          "host_available_mib": 14070.51171875
+        },
+        {
+          "t": 45.625,
+          "rss_mib": 4534.42578125,
+          "cpu_seconds": 1356.375,
+          "host_available_mib": 14077.83984375
+        },
+        {
+          "t": 46.625,
+          "rss_mib": 4534.42578125,
+          "cpu_seconds": 1356.375,
+          "host_available_mib": 14067.26171875
+        },
+        {
+          "t": 47.641,
+          "rss_mib": 4534.42578125,
+          "cpu_seconds": 1356.375,
+          "host_available_mib": 14025.5703125
+        },
+        {
+          "t": 48.656,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.375,
+          "host_available_mib": 14049.25
+        },
+        {
+          "t": 49.672,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.375,
+          "host_available_mib": 14055.96875
+        },
+        {
+          "t": 50.672,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14078.41796875
+        },
+        {
+          "t": 51.703,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14067.8203125
+        },
+        {
+          "t": 52.719,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14051.9921875
+        },
+        {
+          "t": 53.719,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14070.97265625
+        },
+        {
+          "t": 54.734,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14061.359375
+        },
+        {
+          "t": 55.75,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14085.73046875
+        },
+        {
+          "t": 56.766,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14067.4140625
+        },
+        {
+          "t": 57.766,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14039.203125
+        },
+        {
+          "t": 58.781,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14062.9453125
+        },
+        {
+          "t": 59.781,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1356.390625,
+          "host_available_mib": 14070.28125
+        },
+        {
+          "t": 60.797,
+          "rss_mib": 4534.45703125,
+          "cpu_seconds": 1357.140625,
+          "host_available_mib": 14060.1796875
+        },
+        {
+          "t": 61.812,
+          "rss_mib": 4553.20703125,
+          "cpu_seconds": 1360.890625,
+          "host_available_mib": 14055.24609375
+        },
+        {
+          "t": 62.844,
+          "rss_mib": 4553.20703125,
+          "cpu_seconds": 1364.921875,
+          "host_available_mib": 14048.66015625
+        },
+        {
+          "t": 63.859,
+          "rss_mib": 4553.20703125,
+          "cpu_seconds": 1368.921875,
+          "host_available_mib": 14063.38671875
+        },
+        {
+          "t": 64.859,
+          "rss_mib": 4534.109375,
+          "cpu_seconds": 1369.671875,
+          "host_available_mib": 14034.078125
+        },
+        {
+          "t": 65.875,
+          "rss_mib": 4534.109375,
+          "cpu_seconds": 1369.671875,
+          "host_available_mib": 14062.09765625
+        },
+        {
+          "t": 66.891,
+          "rss_mib": 4534.109375,
+          "cpu_seconds": 1369.671875,
+          "host_available_mib": 14065.421875
+        },
+        {
+          "t": 67.891,
+          "rss_mib": 4534.109375,
+          "cpu_seconds": 1369.671875,
+          "host_available_mib": 14056.078125
+        },
+        {
+          "t": 68.906,
+          "rss_mib": 4534.109375,
+          "cpu_seconds": 1369.671875,
+          "host_available_mib": 14046.63671875
+        },
+        {
+          "t": 69.922,
+          "rss_mib": 4534.109375,
+          "cpu_seconds": 1369.6875,
+          "host_available_mib": 14085.7109375
+        },
+        {
+          "t": 70.937,
+          "rss_mib": 4536.6796875,
+          "cpu_seconds": 1371.890625,
+          "host_available_mib": 14071.23046875
+        },
+        {
+          "t": 71.953,
+          "rss_mib": 4536.6796875,
+          "cpu_seconds": 1376.0,
+          "host_available_mib": 14084.43359375
+        },
+        {
+          "t": 72.969,
+          "rss_mib": 4536.6796875,
+          "cpu_seconds": 1379.984375,
+          "host_available_mib": 14070.6875
+        },
+        {
+          "t": 74.0,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.875,
+          "host_available_mib": 14103.6640625
+        },
+        {
+          "t": 75.0,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.890625,
+          "host_available_mib": 14090.94140625
+        },
+        {
+          "t": 76.016,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.890625,
+          "host_available_mib": 14097.48046875
+        },
+        {
+          "t": 77.016,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.890625,
+          "host_available_mib": 14086.40234375
+        },
+        {
+          "t": 78.031,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.890625,
+          "host_available_mib": 14079.3359375
+        },
+        {
+          "t": 79.031,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.890625,
+          "host_available_mib": 14074.859375
+        },
+        {
+          "t": 80.047,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.890625,
+          "host_available_mib": 14108.1875
+        },
+        {
+          "t": 81.078,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14089.40234375
+        },
+        {
+          "t": 82.094,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14067.0703125
+        },
+        {
+          "t": 83.094,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14030.6640625
+        },
+        {
+          "t": 84.109,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14045.078125
+        },
+        {
+          "t": 85.109,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14034.62109375
+        },
+        {
+          "t": 86.125,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14085.34765625
+        },
+        {
+          "t": 87.125,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.90625,
+          "host_available_mib": 14075.0078125
+        },
+        {
+          "t": 88.141,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14015.95703125
+        },
+        {
+          "t": 89.156,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14031.73828125
+        },
+        {
+          "t": 90.172,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14048.7109375
+        },
+        {
+          "t": 91.187,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14080.5859375
+        },
+        {
+          "t": 92.187,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14065.49609375
+        },
+        {
+          "t": 93.203,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14057.9375
+        },
+        {
+          "t": 94.219,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14078.5234375
+        },
+        {
+          "t": 95.234,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14081.9921875
+        },
+        {
+          "t": 96.25,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14093.8203125
+        },
+        {
+          "t": 97.266,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.921875,
+          "host_available_mib": 14080.28125
+        },
+        {
+          "t": 98.281,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.9375,
+          "host_available_mib": 14044.828125
+        },
+        {
+          "t": 99.281,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.9375,
+          "host_available_mib": 14066.30078125
+        },
+        {
+          "t": 100.297,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14073.5390625
+        },
+        {
+          "t": 101.312,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14090.3125
+        },
+        {
+          "t": 102.328,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14086.2578125
+        },
+        {
+          "t": 103.344,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14072.1328125
+        },
+        {
+          "t": 104.359,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14079.27734375
+        },
+        {
+          "t": 105.375,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14064.70703125
+        },
+        {
+          "t": 106.391,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14086.91796875
+        },
+        {
+          "t": 107.391,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14084.3671875
+        },
+        {
+          "t": 108.406,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14038.84375
+        },
+        {
+          "t": 109.422,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1382.984375,
+          "host_available_mib": 14082.9375
+        },
+        {
+          "t": 110.437,
+          "rss_mib": 4516.25390625,
+          "cpu_seconds": 1383.390625,
+          "host_available_mib": 14078.0390625
+        },
+        {
+          "t": 111.437,
+          "rss_mib": 4556.1953125,
+          "cpu_seconds": 1386.203125,
+          "host_available_mib": 14017.34375
+        },
+        {
+          "t": 112.453,
+          "rss_mib": 4556.1953125,
+          "cpu_seconds": 1390.203125,
+          "host_available_mib": 14047.8125
+        },
+        {
+          "t": 113.469,
+          "rss_mib": 4556.1953125,
+          "cpu_seconds": 1394.15625,
+          "host_available_mib": 14030.42578125
+        },
+        {
+          "t": 114.484,
+          "rss_mib": 4537.09765625,
+          "cpu_seconds": 1396.5,
+          "host_available_mib": 14064.6484375
+        },
+        {
+          "t": 115.5,
+          "rss_mib": 4537.09765625,
+          "cpu_seconds": 1396.5,
+          "host_available_mib": 14041.609375
+        },
+        {
+          "t": 116.516,
+          "rss_mib": 4537.09765625,
+          "cpu_seconds": 1396.5,
+          "host_available_mib": 14061.59765625
+        },
+        {
+          "t": 117.531,
+          "rss_mib": 4537.09765625,
+          "cpu_seconds": 1396.5,
+          "host_available_mib": 14054.80078125
+        },
+        {
+          "t": 118.547,
+          "rss_mib": 4537.09765625,
+          "cpu_seconds": 1396.5,
+          "host_available_mib": 14022.2421875
+        },
+        {
+          "t": 119.547,
+          "rss_mib": 4537.09765625,
+          "cpu_seconds": 1396.5,
+          "host_available_mib": 14044.921875
+        },
+        {
+          "t": 120.578,
+          "rss_mib": 4537.84765625,
+          "cpu_seconds": 1397.171875,
+          "host_available_mib": 14054.90234375
+        },
+        {
+          "t": 121.578,
+          "rss_mib": 4539.60546875,
+          "cpu_seconds": 1401.234375,
+          "host_available_mib": 14081.4921875
+        },
+        {
+          "t": 122.609,
+          "rss_mib": 4539.60546875,
+          "cpu_seconds": 1405.1875,
+          "host_available_mib": 14068.11328125
+        },
+        {
+          "t": 123.609,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.0625,
+          "host_available_mib": 14074.84765625
+        },
+        {
+          "t": 124.625,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.625,
+          "host_available_mib": 14083.3515625
+        },
+        {
+          "t": 125.656,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.625,
+          "host_available_mib": 14080.42578125
+        },
+        {
+          "t": 126.672,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.625,
+          "host_available_mib": 14102.75390625
+        },
+        {
+          "t": 127.672,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.625,
+          "host_available_mib": 14081.54296875
+        },
+        {
+          "t": 128.703,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.625,
+          "host_available_mib": 14046.90625
+        },
+        {
+          "t": 129.703,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.625,
+          "host_available_mib": 14065.89453125
+        },
+        {
+          "t": 130.719,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14078.97265625
+        },
+        {
+          "t": 131.734,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14098.828125
+        },
+        {
+          "t": 132.75,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14087.1640625
+        },
+        {
+          "t": 133.75,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14095.6875
+        },
+        {
+          "t": 134.766,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14077.26953125
+        },
+        {
+          "t": 135.781,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14093.953125
+        },
+        {
+          "t": 136.797,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14083.1796875
+        },
+        {
+          "t": 137.828,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14066.625
+        },
+        {
+          "t": 138.828,
+          "rss_mib": 4519.1796875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14059.58203125
+        },
+        {
+          "t": 139.844,
+          "rss_mib": 4519.10546875,
+          "cpu_seconds": 1409.640625,
+          "host_available_mib": 14087.296875
+        },
+        {
+          "t": 140.859,
+          "rss_mib": 4519.42578125,
+          "cpu_seconds": 1410.59375,
+          "host_available_mib": 14063.17578125
+        },
+        {
+          "t": 141.875,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1414.4375,
+          "host_available_mib": 14050.26171875
+        },
+        {
+          "t": 142.891,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1418.3125,
+          "host_available_mib": 14070.0078125
+        },
+        {
+          "t": 143.922,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.125,
+          "host_available_mib": 14057.8984375
+        },
+        {
+          "t": 144.937,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.71875,
+          "host_available_mib": 14092.4375
+        },
+        {
+          "t": 145.953,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.71875,
+          "host_available_mib": 14078.96484375
+        },
+        {
+          "t": 146.969,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.71875,
+          "host_available_mib": 14097.07421875
+        },
+        {
+          "t": 147.984,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.71875,
+          "host_available_mib": 14058.46875
+        },
+        {
+          "t": 149.0,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.71875,
+          "host_available_mib": 14081.484375
+        },
+        {
+          "t": 150.0,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.71875,
+          "host_available_mib": 14083.421875
+        },
+        {
+          "t": 151.016,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14104.07421875
+        },
+        {
+          "t": 152.031,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14091.01953125
+        },
+        {
+          "t": 153.031,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14110.23828125
+        },
+        {
+          "t": 154.047,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14096.8359375
+        },
+        {
+          "t": 155.078,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14106.9296875
+        },
+        {
+          "t": 156.078,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14095.62890625
+        },
+        {
+          "t": 157.109,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14109.05859375
+        },
+        {
+          "t": 158.125,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14069.64453125
+        },
+        {
+          "t": 159.141,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.765625,
+          "host_available_mib": 14083.81640625
+        },
+        {
+          "t": 160.156,
+          "rss_mib": 4540.29296875,
+          "cpu_seconds": 1422.859375,
+          "host_available_mib": 14089.640625
+        },
+        {
+          "t": 161.172,
+          "rss_mib": 4559.04296875,
+          "cpu_seconds": 1424.734375,
+          "host_available_mib": 14089.890625
+        },
+        {
+          "t": 162.187,
+          "rss_mib": 4559.04296875,
+          "cpu_seconds": 1428.703125,
+          "host_available_mib": 14081.078125
+        },
+        {
+          "t": 163.203,
+          "rss_mib": 4559.04296875,
+          "cpu_seconds": 1432.734375,
+          "host_available_mib": 14067.34375
+        },
+        {
+          "t": 164.219,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.171875,
+          "host_available_mib": 14062.5390625
+        },
+        {
+          "t": 165.234,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.171875,
+          "host_available_mib": 14051.0078125
+        },
+        {
+          "t": 166.25,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.171875,
+          "host_available_mib": 14073.0
+        },
+        {
+          "t": 167.25,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.171875,
+          "host_available_mib": 14064.9140625
+        },
+        {
+          "t": 168.266,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.171875,
+          "host_available_mib": 14023.3515625
+        },
+        {
+          "t": 169.281,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.171875,
+          "host_available_mib": 14054.48046875
+        },
+        {
+          "t": 170.297,
+          "rss_mib": 4539.9453125,
+          "cpu_seconds": 1436.421875,
+          "host_available_mib": 14063.8671875
+        },
+        {
+          "t": 171.297,
+          "rss_mib": 4542.4921875,
+          "cpu_seconds": 1439.796875,
+          "host_available_mib": 14074.015625
+        },
+        {
+          "t": 172.312,
+          "rss_mib": 4543.1171875,
+          "cpu_seconds": 1443.71875,
+          "host_available_mib": 14065.26171875
+        },
+        {
+          "t": 173.328,
+          "rss_mib": 4543.1171875,
+          "cpu_seconds": 1447.71875,
+          "host_available_mib": 14054.65625
+        },
+        {
+          "t": 174.328,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.0,
+          "host_available_mib": 14072.18359375
+        },
+        {
+          "t": 175.344,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.0,
+          "host_available_mib": 14068.83984375
+        },
+        {
+          "t": 176.359,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.0,
+          "host_available_mib": 14093.203125
+        },
+        {
+          "t": 177.375,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.0,
+          "host_available_mib": 14080.234375
+        },
+        {
+          "t": 178.391,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.0,
+          "host_available_mib": 14042.23046875
+        },
+        {
+          "t": 179.406,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.0,
+          "host_available_mib": 14056.80859375
+        },
+        {
+          "t": 180.406,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14066.9296875
+        },
+        {
+          "t": 181.422,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14085.31640625
+        },
+        {
+          "t": 182.437,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14080.26953125
+        },
+        {
+          "t": 183.453,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14070.48046875
+        },
+        {
+          "t": 184.469,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14081.0390625
+        },
+        {
+          "t": 185.5,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14069.94140625
+        },
+        {
+          "t": 186.5,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14089.32421875
+        },
+        {
+          "t": 187.516,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14077.10546875
+        },
+        {
+          "t": 188.531,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14033.19140625
+        },
+        {
+          "t": 189.547,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14057.17578125
+        },
+        {
+          "t": 190.547,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14068.40234375
+        },
+        {
+          "t": 191.562,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14091.671875
+        },
+        {
+          "t": 192.578,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14075.546875
+        },
+        {
+          "t": 193.594,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14091.92578125
+        },
+        {
+          "t": 194.609,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14073.92578125
+        },
+        {
+          "t": 195.625,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.03125,
+          "host_available_mib": 14091.16796875
+        },
+        {
+          "t": 196.641,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.046875,
+          "host_available_mib": 14071.00390625
+        },
+        {
+          "t": 197.656,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.046875,
+          "host_available_mib": 14084.53125
+        },
+        {
+          "t": 198.672,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.046875,
+          "host_available_mib": 14056.765625
+        },
+        {
+          "t": 199.687,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.046875,
+          "host_available_mib": 14052.984375
+        },
+        {
+          "t": 200.703,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.046875,
+          "host_available_mib": 14088.0078125
+        },
+        {
+          "t": 201.719,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14067.546875
+        },
+        {
+          "t": 202.719,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14075.5390625
+        },
+        {
+          "t": 203.75,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14082.6875
+        },
+        {
+          "t": 204.75,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14063.9375
+        },
+        {
+          "t": 205.766,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14074.8046875
+        },
+        {
+          "t": 206.781,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14059.48046875
+        },
+        {
+          "t": 207.797,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14040.77734375
+        },
+        {
+          "t": 208.812,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14055.41015625
+        },
+        {
+          "t": 209.828,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.078125,
+          "host_available_mib": 14076.68359375
+        },
+        {
+          "t": 210.844,
+          "rss_mib": 4522.06640625,
+          "cpu_seconds": 1449.859375,
+          "host_available_mib": 14063.11328125
+        },
+        {
+          "t": 211.859,
+          "rss_mib": 4562.00390625,
+          "cpu_seconds": 1453.921875,
+          "host_available_mib": 14024.53515625
+        },
+        {
+          "t": 212.859,
+          "rss_mib": 4562.62890625,
+          "cpu_seconds": 1457.828125,
+          "host_available_mib": 14017.78515625
+        },
+        {
+          "t": 213.875,
+          "rss_mib": 4562.00390625,
+          "cpu_seconds": 1461.796875,
+          "host_available_mib": 14027.06640625
+        },
+        {
+          "t": 214.891,
+          "rss_mib": 4542.90234375,
+          "cpu_seconds": 1463.03125,
+          "host_available_mib": 14058.1328125
+        },
+        {
+          "t": 215.906,
+          "rss_mib": 4542.90234375,
+          "cpu_seconds": 1463.03125,
+          "host_available_mib": 14041.65234375
+        },
+        {
+          "t": 216.922,
+          "rss_mib": 4542.90234375,
+          "cpu_seconds": 1463.03125,
+          "host_available_mib": 14060.625
+        },
+        {
+          "t": 217.937,
+          "rss_mib": 4542.90234375,
+          "cpu_seconds": 1463.03125,
+          "host_available_mib": 14039.9765625
+        },
+        {
+          "t": 218.937,
+          "rss_mib": 4542.90234375,
+          "cpu_seconds": 1463.03125,
+          "host_available_mib": 14029.37109375
+        },
+        {
+          "t": 219.953,
+          "rss_mib": 4542.90234375,
+          "cpu_seconds": 1463.03125,
+          "host_available_mib": 14053.62890625
+        },
+        {
+          "t": 220.969,
+          "rss_mib": 4545.421875,
+          "cpu_seconds": 1465.3125,
+          "host_available_mib": 14063.828125
+        },
+        {
+          "t": 221.984,
+          "rss_mib": 4545.421875,
+          "cpu_seconds": 1469.25,
+          "host_available_mib": 14062.7265625
+        },
+        {
+          "t": 223.0,
+          "rss_mib": 4545.421875,
+          "cpu_seconds": 1473.3125,
+          "host_available_mib": 14046.140625
+        },
+        {
+          "t": 224.031,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14077.79296875
+        },
+        {
+          "t": 225.047,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14059.828125
+        },
+        {
+          "t": 226.062,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14083.4296875
+        },
+        {
+          "t": 227.062,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14067.61328125
+        },
+        {
+          "t": 228.078,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14059.46484375
+        },
+        {
+          "t": 229.094,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14058.88671875
+        },
+        {
+          "t": 230.109,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14069.02734375
+        },
+        {
+          "t": 231.125,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14063.65625
+        },
+        {
+          "t": 232.141,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14074.40234375
+        },
+        {
+          "t": 233.141,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14064.875
+        },
+        {
+          "t": 234.156,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14078.46484375
+        },
+        {
+          "t": 235.172,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14047.69921875
+        },
+        {
+          "t": 236.187,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14073.1171875
+        },
+        {
+          "t": 237.187,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14060.07421875
+        },
+        {
+          "t": 238.219,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14044.34375
+        },
+        {
+          "t": 239.219,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1475.84375,
+          "host_available_mib": 14040.28125
+        },
+        {
+          "t": 240.234,
+          "rss_mib": 4525.00390625,
+          "cpu_seconds": 1476.015625,
+          "host_available_mib": 14069.75390625
+        },
+        {
+          "t": 241.25,
+          "rss_mib": 4546.85546875,
+          "cpu_seconds": 1478.234375,
+          "host_available_mib": 14034.56640625
+        },
+        {
+          "t": 242.266,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1482.28125,
+          "host_available_mib": 14045.07421875
+        },
+        {
+          "t": 243.297,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1486.25,
+          "host_available_mib": 14057.6015625
+        },
+        {
+          "t": 244.297,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.140625,
+          "host_available_mib": 14075.33984375
+        },
+        {
+          "t": 245.312,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.15625,
+          "host_available_mib": 14086.18359375
+        },
+        {
+          "t": 246.344,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.15625,
+          "host_available_mib": 14079.0234375
+        },
+        {
+          "t": 247.359,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.15625,
+          "host_available_mib": 14092.3359375
+        },
+        {
+          "t": 248.359,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.15625,
+          "host_available_mib": 14037.34765625
+        },
+        {
+          "t": 249.375,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.15625,
+          "host_available_mib": 14068.90625
+        },
+        {
+          "t": 250.391,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14068.88671875
+        },
+        {
+          "t": 251.391,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14099.0703125
+        },
+        {
+          "t": 252.406,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14071.453125
+        },
+        {
+          "t": 253.422,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14087.4921875
+        },
+        {
+          "t": 254.437,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14072.96875
+        },
+        {
+          "t": 255.453,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14088.4609375
+        },
+        {
+          "t": 256.469,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.1875,
+          "host_available_mib": 14071.96484375
+        },
+        {
+          "t": 257.484,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.203125,
+          "host_available_mib": 14091.68359375
+        },
+        {
+          "t": 258.5,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.203125,
+          "host_available_mib": 14046.578125
+        },
+        {
+          "t": 259.5,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.203125,
+          "host_available_mib": 14063.3046875
+        },
+        {
+          "t": 260.516,
+          "rss_mib": 4546.23046875,
+          "cpu_seconds": 1489.71875,
+          "host_available_mib": 14063.21875
+        },
+        {
+          "t": 261.531,
+          "rss_mib": 4564.95703125,
+          "cpu_seconds": 1492.53125,
+          "host_available_mib": 14060.69921875
+        },
+        {
+          "t": 262.531,
+          "rss_mib": 4564.95703125,
+          "cpu_seconds": 1496.53125,
+          "host_available_mib": 14041.39453125
+        },
+        {
+          "t": 263.562,
+          "rss_mib": 4564.95703125,
+          "cpu_seconds": 1500.5625,
+          "host_available_mib": 14048.58984375
+        },
+        {
+          "t": 264.578,
+          "rss_mib": 4545.85546875,
+          "cpu_seconds": 1502.59375,
+          "host_available_mib": 14018.5546875
+        },
+        {
+          "t": 265.578,
+          "rss_mib": 4545.85546875,
+          "cpu_seconds": 1502.609375,
+          "host_available_mib": 14035.828125
+        },
+        {
+          "t": 266.594,
+          "rss_mib": 4545.85546875,
+          "cpu_seconds": 1502.609375,
+          "host_available_mib": 14026.77734375
+        },
+        {
+          "t": 267.594,
+          "rss_mib": 4545.85546875,
+          "cpu_seconds": 1502.609375,
+          "host_available_mib": 14030.9609375
+        },
+        {
+          "t": 268.609,
+          "rss_mib": 4545.85546875,
+          "cpu_seconds": 1502.609375,
+          "host_available_mib": 13987.83984375
+        },
+        {
+          "t": 269.625,
+          "rss_mib": 4545.85546875,
+          "cpu_seconds": 1502.609375,
+          "host_available_mib": 14018.75390625
+        },
+        {
+          "t": 270.641,
+          "rss_mib": 4548.3828125,
+          "cpu_seconds": 1503.65625,
+          "host_available_mib": 14022.29296875
+        },
+        {
+          "t": 271.656,
+          "rss_mib": 4548.3828125,
+          "cpu_seconds": 1507.734375,
+          "host_available_mib": 14025.48828125
+        },
+        {
+          "t": 272.687,
+          "rss_mib": 4548.3828125,
+          "cpu_seconds": 1511.6875,
+          "host_available_mib": 14005.7890625
+        },
+        {
+          "t": 273.687,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1515.703125,
+          "host_available_mib": 14044.01953125
+        },
+        {
+          "t": 274.703,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.203125,
+          "host_available_mib": 14064.3984375
+        },
+        {
+          "t": 275.719,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.203125,
+          "host_available_mib": 14054.40234375
+        },
+        {
+          "t": 276.734,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.203125,
+          "host_available_mib": 14069.265625
+        },
+        {
+          "t": 277.734,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.203125,
+          "host_available_mib": 14057.78515625
+        },
+        {
+          "t": 278.75,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.203125,
+          "host_available_mib": 14040.640625
+        },
+        {
+          "t": 279.766,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.203125,
+          "host_available_mib": 14047.25390625
+        },
+        {
+          "t": 280.781,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14064.94921875
+        },
+        {
+          "t": 281.812,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14077.1484375
+        },
+        {
+          "t": 282.812,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14061.3671875
+        },
+        {
+          "t": 283.828,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14071.2734375
+        },
+        {
+          "t": 284.844,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14043.19921875
+        },
+        {
+          "t": 285.875,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14054.09765625
+        },
+        {
+          "t": 286.891,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14065.0546875
+        },
+        {
+          "t": 287.906,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14015.8046875
+        },
+        {
+          "t": 288.906,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14040.58203125
+        },
+        {
+          "t": 289.922,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14076.9453125
+        },
+        {
+          "t": 290.937,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14028.4296875
+        },
+        {
+          "t": 291.953,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14039.1015625
+        },
+        {
+          "t": 292.953,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14075.4453125
+        },
+        {
+          "t": 293.969,
+          "rss_mib": 4527.94140625,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14051.6953125
+        },
+        {
+          "t": 295.0,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14064.15625
+        },
+        {
+          "t": 296.0,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14078.9375
+        },
+        {
+          "t": 297.016,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14066.6171875
+        },
+        {
+          "t": 298.016,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.234375,
+          "host_available_mib": 14049.38671875
+        },
+        {
+          "t": 299.031,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.25,
+          "host_available_mib": 14029.02734375
+        },
+        {
+          "t": 300.047,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.28125,
+          "host_available_mib": 14066.03125
+        },
+        {
+          "t": 301.062,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.28125,
+          "host_available_mib": 14075.890625
+        },
+        {
+          "t": 302.062,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.28125,
+          "host_available_mib": 14057.546875
+        },
+        {
+          "t": 303.078,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.28125,
+          "host_available_mib": 14069.73828125
+        },
+        {
+          "t": 304.094,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.28125,
+          "host_available_mib": 14052.0234375
+        },
+        {
+          "t": 305.109,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.28125,
+          "host_available_mib": 14077.875
+        },
+        {
+          "t": 306.125,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.296875,
+          "host_available_mib": 14084.19140625
+        },
+        {
+          "t": 307.125,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.296875,
+          "host_available_mib": 14059.9140625
+        },
+        {
+          "t": 308.156,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.296875,
+          "host_available_mib": 14040.578125
+        },
+        {
+          "t": 309.172,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.296875,
+          "host_available_mib": 14064.4296875
+        },
+        {
+          "t": 310.172,
+          "rss_mib": 4527.95703125,
+          "cpu_seconds": 1516.421875,
+          "host_available_mib": 14067.8984375
+        },
+        {
+          "t": 311.187,
+          "rss_mib": 4567.89453125,
+          "cpu_seconds": 1518.296875,
+          "host_available_mib": 14037.74609375
+        },
+        {
+          "t": 312.203,
+          "rss_mib": 4567.89453125,
+          "cpu_seconds": 1522.25,
+          "host_available_mib": 14015.8828125
+        },
+        {
+          "t": 313.219,
+          "rss_mib": 4567.89453125,
+          "cpu_seconds": 1526.28125,
+          "host_available_mib": 14030.68359375
+        },
+        {
+          "t": 314.234,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1529.734375,
+          "host_available_mib": 14060.40625
+        },
+        {
+          "t": 315.25,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1529.75,
+          "host_available_mib": 14037.78125
+        },
+        {
+          "t": 316.266,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1529.75,
+          "host_available_mib": 14052.3046875
+        },
+        {
+          "t": 317.281,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1529.75,
+          "host_available_mib": 14038.43359375
+        },
+        {
+          "t": 318.297,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1529.75,
+          "host_available_mib": 14018.2890625
+        },
+        {
+          "t": 319.312,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1529.75,
+          "host_available_mib": 14048.44921875
+        },
+        {
+          "t": 320.328,
+          "rss_mib": 4548.79296875,
+          "cpu_seconds": 1530.015625,
+          "host_available_mib": 14045.203125
+        },
+        {
+          "t": 321.344,
+          "rss_mib": 4551.34375,
+          "cpu_seconds": 1533.4375,
+          "host_available_mib": 14058.90625
+        },
+        {
+          "t": 322.359,
+          "rss_mib": 4551.34375,
+          "cpu_seconds": 1537.421875,
+          "host_available_mib": 14043.01953125
+        },
+        {
+          "t": 323.391,
+          "rss_mib": 4551.34375,
+          "cpu_seconds": 1541.4375,
+          "host_available_mib": 14054.64453125
+        },
+        {
+          "t": 324.406,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1542.9375,
+          "host_available_mib": 14053.6328125
+        },
+        {
+          "t": 325.422,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1542.9375,
+          "host_available_mib": 14069.08984375
+        },
+        {
+          "t": 326.422,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1542.9375,
+          "host_available_mib": 14050.328125
+        },
+        {
+          "t": 327.437,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1542.9375,
+          "host_available_mib": 14070.125
+        },
+        {
+          "t": 328.453,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1542.9375,
+          "host_available_mib": 14023.4765625
+        },
+        {
+          "t": 329.469,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1542.9375,
+          "host_available_mib": 14064.65234375
+        },
+        {
+          "t": 330.484,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14065.921875
+        },
+        {
+          "t": 331.5,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14080.875
+        },
+        {
+          "t": 332.516,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14063.12109375
+        },
+        {
+          "t": 333.531,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14076.578125
+        },
+        {
+          "t": 334.547,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14059.328125
+        },
+        {
+          "t": 335.562,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14067.296875
+        },
+        {
+          "t": 336.594,
+          "rss_mib": 4530.91796875,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14063.50390625
+        },
+        {
+          "t": 337.594,
+          "rss_mib": 4530.97265625,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14074.35546875
+        },
+        {
+          "t": 338.609,
+          "rss_mib": 4530.97265625,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14058.16015625
+        },
+        {
+          "t": 339.625,
+          "rss_mib": 4530.97265625,
+          "cpu_seconds": 1543.0,
+          "host_available_mib": 14053.9375
+        },
+        {
+          "t": 340.641,
+          "rss_mib": 4530.97265625,
+          "cpu_seconds": 1543.5625,
+          "host_available_mib": 14092.16015625
+        },
+        {
+          "t": 341.656,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1547.21875,
+          "host_available_mib": 14026.05859375
+        },
+        {
+          "t": 342.672,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1551.109375,
+          "host_available_mib": 14044.90625
+        },
+        {
+          "t": 343.687,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1555.125,
+          "host_available_mib": 13974.33203125
+        },
+        {
+          "t": 344.703,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.875,
+          "host_available_mib": 14067.5390625
+        },
+        {
+          "t": 345.734,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.875,
+          "host_available_mib": 14054.48046875
+        },
+        {
+          "t": 346.75,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.875,
+          "host_available_mib": 14074.00390625
+        },
+        {
+          "t": 347.75,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.875,
+          "host_available_mib": 14055.4296875
+        },
+        {
+          "t": 348.766,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.875,
+          "host_available_mib": 14039.14453125
+        },
+        {
+          "t": 349.781,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.875,
+          "host_available_mib": 14053.625
+        },
+        {
+          "t": 350.797,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14069.53125
+        },
+        {
+          "t": 351.797,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14054.16015625
+        },
+        {
+          "t": 352.812,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14067.3125
+        },
+        {
+          "t": 353.828,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14058.91015625
+        },
+        {
+          "t": 354.859,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14074.4140625
+        },
+        {
+          "t": 355.859,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14054.09765625
+        },
+        {
+          "t": 356.875,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14079.9140625
+        },
+        {
+          "t": 357.906,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14032.36328125
+        },
+        {
+          "t": 358.906,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14046.2421875
+        },
+        {
+          "t": 359.922,
+          "rss_mib": 4552.23046875,
+          "cpu_seconds": 1556.9375,
+          "host_available_mib": 14060.60546875
+        },
+        {
+          "t": 360.937,
+          "rss_mib": 4555.62890625,
+          "cpu_seconds": 1558.140625,
+          "host_available_mib": 14066.4765625
+        },
+        {
+          "t": 361.953,
+          "rss_mib": 4570.98046875,
+          "cpu_seconds": 1562.09375,
+          "host_available_mib": 14037.0078125
+        },
+        {
+          "t": 362.969,
+          "rss_mib": 4570.98046875,
+          "cpu_seconds": 1566.03125,
+          "host_available_mib": 14047.58984375
+        },
+        {
+          "t": 363.984,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1569.9375,
+          "host_available_mib": 14073.06640625
+        },
+        {
+          "t": 365.0,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1570.546875,
+          "host_available_mib": 14031.39453125
+        },
+        {
+          "t": 366.0,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1570.546875,
+          "host_available_mib": 14059.734375
+        },
+        {
+          "t": 367.016,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1570.546875,
+          "host_available_mib": 14050.203125
+        },
+        {
+          "t": 368.031,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1570.546875,
+          "host_available_mib": 14029.85546875
+        },
+        {
+          "t": 369.047,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1570.546875,
+          "host_available_mib": 14046.85546875
+        },
+        {
+          "t": 370.047,
+          "rss_mib": 4551.87890625,
+          "cpu_seconds": 1570.578125,
+          "host_available_mib": 14071.2890625
+        },
+        {
+          "t": 371.078,
+          "rss_mib": 4554.67578125,
+          "cpu_seconds": 1573.125,
+          "host_available_mib": 14050.91796875
+        },
+        {
+          "t": 372.094,
+          "rss_mib": 4554.67578125,
+          "cpu_seconds": 1577.09375,
+          "host_available_mib": 14068.25390625
+        },
+        {
+          "t": 373.109,
+          "rss_mib": 4555.30078125,
+          "cpu_seconds": 1581.015625,
+          "host_available_mib": 14047.1796875
+        },
+        {
+          "t": 374.125,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.296875,
+          "host_available_mib": 14075.78125
+        },
+        {
+          "t": 375.125,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.3125,
+          "host_available_mib": 14082.48046875
+        },
+        {
+          "t": 376.141,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.3125,
+          "host_available_mib": 14063.9296875
+        },
+        {
+          "t": 377.141,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.3125,
+          "host_available_mib": 14077.55859375
+        },
+        {
+          "t": 378.156,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.3125,
+          "host_available_mib": 14029.11328125
+        },
+        {
+          "t": 379.187,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.3125,
+          "host_available_mib": 14047.203125
+        },
+        {
+          "t": 380.203,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.34375,
+          "host_available_mib": 14051.67578125
+        },
+        {
+          "t": 381.219,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.34375,
+          "host_available_mib": 14064.01953125
+        },
+        {
+          "t": 382.234,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.34375,
+          "host_available_mib": 14072.40625
+        },
+        {
+          "t": 383.25,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14012.82421875
+        },
+        {
+          "t": 384.266,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14024.46484375
+        },
+        {
+          "t": 385.281,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14034.7578125
+        },
+        {
+          "t": 386.297,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14019.9609375
+        },
+        {
+          "t": 387.312,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14061.71484375
+        },
+        {
+          "t": 388.312,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14015.546875
+        },
+        {
+          "t": 389.328,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.359375,
+          "host_available_mib": 14030.88671875
+        },
+        {
+          "t": 390.344,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14066.10546875
+        },
+        {
+          "t": 391.359,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14056.47265625
+        },
+        {
+          "t": 392.375,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14062.2265625
+        },
+        {
+          "t": 393.375,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14046.48046875
+        },
+        {
+          "t": 394.391,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14057.36328125
+        },
+        {
+          "t": 395.422,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14072.9453125
+        },
+        {
+          "t": 396.437,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14048.83203125
+        },
+        {
+          "t": 397.453,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14057.5234375
+        },
+        {
+          "t": 398.469,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14044.2890625
+        },
+        {
+          "t": 399.484,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.390625,
+          "host_available_mib": 14038.51171875
+        },
+        {
+          "t": 400.516,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.40625,
+          "host_available_mib": 14062.72265625
+        },
+        {
+          "t": 401.531,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.40625,
+          "host_available_mib": 14047.125
+        },
+        {
+          "t": 402.531,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.40625,
+          "host_available_mib": 14059.828125
+        },
+        {
+          "t": 403.547,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.40625,
+          "host_available_mib": 14048.71875
+        },
+        {
+          "t": 404.578,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.421875,
+          "host_available_mib": 14058.02734375
+        },
+        {
+          "t": 405.578,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.421875,
+          "host_available_mib": 14068.80859375
+        },
+        {
+          "t": 406.594,
+          "rss_mib": 4534.25,
+          "cpu_seconds": 1583.421875,
+          "host_available_mib": 14049.82421875
+        },
+        {
+          "t": 407.609,
+          "rss_mib": 4534.19921875,
+          "cpu_seconds": 1583.421875,
+          "host_available_mib": 14059.06640625
+        },
+        {
+          "t": 408.625,
+          "rss_mib": 4534.19921875,
+          "cpu_seconds": 1583.421875,
+          "host_available_mib": 14004.33203125
+        },
+        {
+          "t": 409.641,
+          "rss_mib": 4534.19921875,
+          "cpu_seconds": 1583.421875,
+          "host_available_mib": 14037.00390625
+        },
+        {
+          "t": 410.656,
+          "rss_mib": 4534.19921875,
+          "cpu_seconds": 1584.046875,
+          "host_available_mib": 14038.7109375
+        },
+        {
+          "t": 411.672,
+          "rss_mib": 4574.13671875,
+          "cpu_seconds": 1587.296875,
+          "host_available_mib": 14024.1484375
+        },
+        {
+          "t": 412.687,
+          "rss_mib": 4574.13671875,
+          "cpu_seconds": 1591.140625,
+          "host_available_mib": 14033.046875
+        },
+        {
+          "t": 413.703,
+          "rss_mib": 4574.13671875,
+          "cpu_seconds": 1594.9375,
+          "host_available_mib": 14019.125
+        },
+        {
+          "t": 414.719,
+          "rss_mib": 4555.03515625,
+          "cpu_seconds": 1596.421875,
+          "host_available_mib": 14061.734375
+        },
+        {
+          "t": 415.719,
+          "rss_mib": 4555.03515625,
+          "cpu_seconds": 1596.421875,
+          "host_available_mib": 14034.546875
+        },
+        {
+          "t": 416.734,
+          "rss_mib": 4555.03515625,
+          "cpu_seconds": 1596.421875,
+          "host_available_mib": 14050.17578125
+        },
+        {
+          "t": 417.75,
+          "rss_mib": 4555.03515625,
+          "cpu_seconds": 1596.421875,
+          "host_available_mib": 14031.765625
+        },
+        {
+          "t": 418.766,
+          "rss_mib": 4555.03515625,
+          "cpu_seconds": 1596.421875,
+          "host_available_mib": 14020.18359375
+        },
+        {
+          "t": 419.766,
+          "rss_mib": 4555.03515625,
+          "cpu_seconds": 1596.421875,
+          "host_available_mib": 14015.6484375
+        },
+        {
+          "t": 420.781,
+          "rss_mib": 4557.56640625,
+          "cpu_seconds": 1597.828125,
+          "host_available_mib": 14044.25390625
+        },
+        {
+          "t": 421.797,
+          "rss_mib": 4557.56640625,
+          "cpu_seconds": 1601.765625,
+          "host_available_mib": 14018.046875
+        },
+        {
+          "t": 422.812,
+          "rss_mib": 4558.19140625,
+          "cpu_seconds": 1605.671875,
+          "host_available_mib": 14050.453125
+        },
+        {
+          "t": 423.812,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.828125,
+          "host_available_mib": 14054.94140625
+        },
+        {
+          "t": 424.828,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.84375,
+          "host_available_mib": 14059.44140625
+        },
+        {
+          "t": 425.859,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.859375,
+          "host_available_mib": 14044.2890625
+        },
+        {
+          "t": 426.859,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.859375,
+          "host_available_mib": 14018.66796875
+        },
+        {
+          "t": 427.875,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.859375,
+          "host_available_mib": 14033.984375
+        },
+        {
+          "t": 428.891,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.859375,
+          "host_available_mib": 14026.5703125
+        },
+        {
+          "t": 429.906,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.859375,
+          "host_available_mib": 14025.26171875
+        },
+        {
+          "t": 430.906,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14069.4453125
+        },
+        {
+          "t": 431.922,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14040.78515625
+        },
+        {
+          "t": 432.922,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14068.4609375
+        },
+        {
+          "t": 433.937,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14052.0078125
+        },
+        {
+          "t": 434.937,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14066.6875
+        },
+        {
+          "t": 435.969,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14056.78515625
+        },
+        {
+          "t": 436.984,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14067.1640625
+        },
+        {
+          "t": 437.984,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14019.01953125
+        },
+        {
+          "t": 439.0,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14051.31640625
+        },
+        {
+          "t": 440.031,
+          "rss_mib": 4537.140625,
+          "cpu_seconds": 1608.875,
+          "host_available_mib": 14046.13671875
+        },
+        {
+          "t": 441.031,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1610.546875,
+          "host_available_mib": 14036.625
+        },
+        {
+          "t": 442.062,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1614.546875,
+          "host_available_mib": 14015.31640625
+        },
+        {
+          "t": 443.062,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1618.59375,
+          "host_available_mib": 14033.26171875
+        },
+        {
+          "t": 444.078,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.09375,
+          "host_available_mib": 14045.6328125
+        },
+        {
+          "t": 445.109,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.09375,
+          "host_available_mib": 14062.234375
+        },
+        {
+          "t": 446.109,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.109375,
+          "host_available_mib": 14046.7109375
+        },
+        {
+          "t": 447.125,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.125,
+          "host_available_mib": 13980.3515625
+        },
+        {
+          "t": 448.125,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.125,
+          "host_available_mib": 13921.7890625
+        },
+        {
+          "t": 449.141,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.140625,
+          "host_available_mib": 13972.80859375
+        },
+        {
+          "t": 450.156,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13962.02734375
+        },
+        {
+          "t": 451.172,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13971.40234375
+        },
+        {
+          "t": 452.187,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13933.21484375
+        },
+        {
+          "t": 453.203,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13960.234375
+        },
+        {
+          "t": 454.203,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13947.140625
+        },
+        {
+          "t": 455.219,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13956.72265625
+        },
+        {
+          "t": 456.234,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13941.33984375
+        },
+        {
+          "t": 457.25,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13961.703125
+        },
+        {
+          "t": 458.266,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13915.703125
+        },
+        {
+          "t": 459.266,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.1875,
+          "host_available_mib": 13945.9453125
+        },
+        {
+          "t": 460.281,
+          "rss_mib": 4558.3359375,
+          "cpu_seconds": 1622.390625,
+          "host_available_mib": 13958.23828125
+        },
+        {
+          "t": 461.297,
+          "rss_mib": 4577.0859375,
+          "cpu_seconds": 1624.53125,
+          "host_available_mib": 13950.4921875
+        },
+        {
+          "t": 462.312,
+          "rss_mib": 4577.0859375,
+          "cpu_seconds": 1628.59375,
+          "host_available_mib": 13932.53515625
+        },
+        {
+          "t": 463.328,
+          "rss_mib": 4577.0859375,
+          "cpu_seconds": 1632.703125,
+          "host_available_mib": 13961.67578125
+        },
+        {
+          "t": 464.344,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.25,
+          "host_available_mib": 13923.83203125
+        },
+        {
+          "t": 465.359,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.25,
+          "host_available_mib": 13940.6640625
+        },
+        {
+          "t": 466.375,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.25,
+          "host_available_mib": 13932.7578125
+        },
+        {
+          "t": 467.375,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.25,
+          "host_available_mib": 13950.09765625
+        },
+        {
+          "t": 468.391,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.265625,
+          "host_available_mib": 13907.8671875
+        },
+        {
+          "t": 469.391,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.265625,
+          "host_available_mib": 13927.1171875
+        },
+        {
+          "t": 470.422,
+          "rss_mib": 4557.984375,
+          "cpu_seconds": 1635.65625,
+          "host_available_mib": 13920.171875
+        },
+        {
+          "t": 471.422,
+          "rss_mib": 4560.54296875,
+          "cpu_seconds": 1639.5,
+          "host_available_mib": 13937.4453125
+        },
+        {
+          "t": 472.437,
+          "rss_mib": 4560.54296875,
+          "cpu_seconds": 1643.484375,
+          "host_available_mib": 13951.546875
+        },
+        {
+          "t": 473.453,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1647.546875,
+          "host_available_mib": 13951.3125
+        },
+        {
+          "t": 474.469,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.109375,
+          "host_available_mib": 13966.76171875
+        },
+        {
+          "t": 475.484,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.109375,
+          "host_available_mib": 13957.12109375
+        },
+        {
+          "t": 476.5,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.109375,
+          "host_available_mib": 13965.15625
+        },
+        {
+          "t": 477.5,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.109375,
+          "host_available_mib": 13949.42578125
+        },
+        {
+          "t": 478.516,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.109375,
+          "host_available_mib": 13937.1640625
+        },
+        {
+          "t": 479.516,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.109375,
+          "host_available_mib": 13933.59765625
+        },
+        {
+          "t": 480.531,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13970.8125
+        },
+        {
+          "t": 481.562,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13950.16796875
+        },
+        {
+          "t": 482.578,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13969.3984375
+        },
+        {
+          "t": 483.578,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13955.48046875
+        },
+        {
+          "t": 484.594,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13970.86328125
+        },
+        {
+          "t": 485.609,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13952.8984375
+        },
+        {
+          "t": 486.609,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.15625,
+          "host_available_mib": 13962.375
+        },
+        {
+          "t": 487.625,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.171875,
+          "host_available_mib": 13950.4375
+        },
+        {
+          "t": 488.641,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.171875,
+          "host_available_mib": 13939.88671875
+        },
+        {
+          "t": 489.656,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.1875,
+          "host_available_mib": 13938.3984375
+        },
+        {
+          "t": 490.672,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.1875,
+          "host_available_mib": 13978.14453125
+        },
+        {
+          "t": 491.672,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.1875,
+          "host_available_mib": 13964.69921875
+        },
+        {
+          "t": 492.687,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.1875,
+          "host_available_mib": 13977.93359375
+        },
+        {
+          "t": 493.703,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.1875,
+          "host_available_mib": 13967.5703125
+        },
+        {
+          "t": 494.719,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.1875,
+          "host_available_mib": 13979.95703125
+        },
+        {
+          "t": 495.75,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.203125,
+          "host_available_mib": 13962.5234375
+        },
+        {
+          "t": 496.75,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.203125,
+          "host_available_mib": 13969.26171875
+        },
+        {
+          "t": 497.766,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.203125,
+          "host_available_mib": 13954.015625
+        },
+        {
+          "t": 498.797,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.203125,
+          "host_available_mib": 13933.140625
+        },
+        {
+          "t": 499.797,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.203125,
+          "host_available_mib": 13953.52734375
+        },
+        {
+          "t": 500.812,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13967.48046875
+        },
+        {
+          "t": 501.812,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13976.203125
+        },
+        {
+          "t": 502.828,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13962.78515625
+        },
+        {
+          "t": 503.844,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13972.84375
+        },
+        {
+          "t": 504.844,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13957.046875
+        },
+        {
+          "t": 505.859,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13966.76171875
+        },
+        {
+          "t": 506.875,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13977.01953125
+        },
+        {
+          "t": 507.891,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13959.0546875
+        },
+        {
+          "t": 508.906,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13941.71875
+        },
+        {
+          "t": 509.906,
+          "rss_mib": 4540.1171875,
+          "cpu_seconds": 1648.234375,
+          "host_available_mib": 13952.30859375
+        },
+        {
+          "t": 510.937,
+          "rss_mib": 4564.703125,
+          "cpu_seconds": 1649.28125,
+          "host_available_mib": 13943.6640625
+        },
+        {
+          "t": 511.953,
+          "rss_mib": 4580.6796875,
+          "cpu_seconds": 1653.359375,
+          "host_available_mib": 13948.91015625
+        },
+        {
+          "t": 512.969,
+          "rss_mib": 4580.0546875,
+          "cpu_seconds": 1657.421875,
+          "host_available_mib": 13956.76171875
+        },
+        {
+          "t": 513.984,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.234375,
+          "host_available_mib": 13962.01171875
+        },
+        {
+          "t": 514.984,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.4375,
+          "host_available_mib": 13962.359375
+        },
+        {
+          "t": 516.0,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.4375,
+          "host_available_mib": 13984.76953125
+        },
+        {
+          "t": 517.031,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.4375,
+          "host_available_mib": 13966.03125
+        },
+        {
+          "t": 518.047,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.4375,
+          "host_available_mib": 13950.46875
+        },
+        {
+          "t": 519.047,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.4375,
+          "host_available_mib": 13926.27734375
+        },
+        {
+          "t": 520.062,
+          "rss_mib": 4560.953125,
+          "cpu_seconds": 1661.46875,
+          "host_available_mib": 13965.84765625
+        },
+        {
+          "t": 521.062,
+          "rss_mib": 4563.47265625,
+          "cpu_seconds": 1664.28125,
+          "host_available_mib": 13987.84765625
+        },
+        {
+          "t": 522.094,
+          "rss_mib": 4563.47265625,
+          "cpu_seconds": 1668.3125,
+          "host_available_mib": 13964.66796875
+        },
+        {
+          "t": 523.109,
+          "rss_mib": 4563.47265625,
+          "cpu_seconds": 1672.234375,
+          "host_available_mib": 13977.66796875
+        },
+        {
+          "t": 524.125,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.15625,
+          "host_available_mib": 14004.92578125
+        },
+        {
+          "t": 525.125,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.15625,
+          "host_available_mib": 13982.75
+        },
+        {
+          "t": 526.141,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.15625,
+          "host_available_mib": 13999.71484375
+        },
+        {
+          "t": 527.141,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.15625,
+          "host_available_mib": 13978.60546875
+        },
+        {
+          "t": 528.172,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.171875,
+          "host_available_mib": 13965.265625
+        },
+        {
+          "t": 529.172,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.171875,
+          "host_available_mib": 13983.7734375
+        },
+        {
+          "t": 530.172,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13984.41015625
+        },
+        {
+          "t": 531.187,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13999.76171875
+        },
+        {
+          "t": 532.203,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13982.921875
+        },
+        {
+          "t": 533.219,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13998.88671875
+        },
+        {
+          "t": 534.234,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13982.8125
+        },
+        {
+          "t": 535.25,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13996.7265625
+        },
+        {
+          "t": 536.266,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 14004.453125
+        },
+        {
+          "t": 537.297,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13985.85546875
+        },
+        {
+          "t": 538.297,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13975.00390625
+        },
+        {
+          "t": 539.312,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.21875,
+          "host_available_mib": 13967.140625
+        },
+        {
+          "t": 540.328,
+          "rss_mib": 4543.046875,
+          "cpu_seconds": 1674.546875,
+          "host_available_mib": 13990.96875
+        },
+        {
+          "t": 541.328,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1677.25,
+          "host_available_mib": 13967.63671875
+        },
+        {
+          "t": 542.359,
+          "rss_mib": 4564.859375,
+          "cpu_seconds": 1681.25,
+          "host_available_mib": 13982.1015625
+        },
+        {
+          "t": 543.359,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1685.234375,
+          "host_available_mib": 13973.359375
+        },
+        {
+          "t": 544.375,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.265625,
+          "host_available_mib": 14009.38671875
+        },
+        {
+          "t": 545.391,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.28125,
+          "host_available_mib": 14001.03125
+        },
+        {
+          "t": 546.406,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.28125,
+          "host_available_mib": 14015.08203125
+        },
+        {
+          "t": 547.422,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.28125,
+          "host_available_mib": 14006.36328125
+        },
+        {
+          "t": 548.437,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.28125,
+          "host_available_mib": 13984.71484375
+        },
+        {
+          "t": 549.453,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.28125,
+          "host_available_mib": 13970.390625
+        },
+        {
+          "t": 550.469,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.3125,
+          "host_available_mib": 14004.80859375
+        },
+        {
+          "t": 551.484,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.3125,
+          "host_available_mib": 13990.0546875
+        },
+        {
+          "t": 552.5,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 13998.13671875
+        },
+        {
+          "t": 553.516,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 13996.93359375
+        },
+        {
+          "t": 554.516,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 14006.1953125
+        },
+        {
+          "t": 555.531,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 13990.65234375
+        },
+        {
+          "t": 556.547,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 14008.2890625
+        },
+        {
+          "t": 557.562,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 13986.703125
+        },
+        {
+          "t": 558.578,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 13977.2265625
+        },
+        {
+          "t": 559.594,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.328125,
+          "host_available_mib": 13967.91796875
+        },
+        {
+          "t": 560.609,
+          "rss_mib": 4564.234375,
+          "cpu_seconds": 1687.890625,
+          "host_available_mib": 14002.4375
+        },
+        {
+          "t": 561.625,
+          "rss_mib": 4582.984375,
+          "cpu_seconds": 1691.125,
+          "host_available_mib": 13962.00390625
+        },
+        {
+          "t": 562.641,
+          "rss_mib": 4582.984375,
+          "cpu_seconds": 1695.15625,
+          "host_available_mib": 13979.09375
+        },
+        {
+          "t": 563.656,
+          "rss_mib": 4582.921875,
+          "cpu_seconds": 1699.203125,
+          "host_available_mib": 13963.63671875
+        },
+        {
+          "t": 564.672,
+          "rss_mib": 4562.96875,
+          "cpu_seconds": 1700.53125,
+          "host_available_mib": 13978.765625
+        },
+        {
+          "t": 565.687,
+          "rss_mib": 4562.96875,
+          "cpu_seconds": 1700.53125,
+          "host_available_mib": 13952.21875
+        },
+        {
+          "t": 566.687,
+          "rss_mib": 4562.96875,
+          "cpu_seconds": 1700.53125,
+          "host_available_mib": 13966.62109375
+        },
+        {
+          "t": 567.703,
+          "rss_mib": 4562.96875,
+          "cpu_seconds": 1700.53125,
+          "host_available_mib": 13977.3828125
+        },
+        {
+          "t": 568.719,
+          "rss_mib": 4562.96875,
+          "cpu_seconds": 1700.53125,
+          "host_available_mib": 13942.171875
+        },
+        {
+          "t": 569.719,
+          "rss_mib": 4562.96875,
+          "cpu_seconds": 1700.53125,
+          "host_available_mib": 13956.08203125
+        },
+        {
+          "t": 570.734,
+          "rss_mib": 4565.4765625,
+          "cpu_seconds": 1701.90625,
+          "host_available_mib": 13958.07421875
+        },
+        {
+          "t": 571.766,
+          "rss_mib": 4565.4765625,
+          "cpu_seconds": 1705.9375,
+          "host_available_mib": 13968.94140625
+        },
+        {
+          "t": 572.781,
+          "rss_mib": 4566.1015625,
+          "cpu_seconds": 1709.90625,
+          "host_available_mib": 13954.72265625
+        },
+        {
+          "t": 573.797,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.15625,
+          "host_available_mib": 13987.7890625
+        },
+        {
+          "t": 574.812,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.1875,
+          "host_available_mib": 13999.34765625
+        },
+        {
+          "t": 575.828,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.1875,
+          "host_available_mib": 13978.63671875
+        },
+        {
+          "t": 576.828,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.203125,
+          "host_available_mib": 13988.73046875
+        },
+        {
+          "t": 577.844,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.203125,
+          "host_available_mib": 14001.9765625
+        },
+        {
+          "t": 578.859,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.203125,
+          "host_available_mib": 13952.0859375
+        },
+        {
+          "t": 579.875,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.203125,
+          "host_available_mib": 13977.70703125
+        },
+        {
+          "t": 580.875,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.234375,
+          "host_available_mib": 13971.67578125
+        },
+        {
+          "t": 581.891,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.234375,
+          "host_available_mib": 13969.58984375
+        },
+        {
+          "t": 582.906,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.234375,
+          "host_available_mib": 13992.8125
+        },
+        {
+          "t": 583.922,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.234375,
+          "host_available_mib": 13983.12890625
+        },
+        {
+          "t": 584.937,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13985.49609375
+        },
+        {
+          "t": 585.937,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13998.1328125
+        },
+        {
+          "t": 586.953,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13981.5546875
+        },
+        {
+          "t": 587.969,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13992.02734375
+        },
+        {
+          "t": 588.969,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13945.5625
+        },
+        {
+          "t": 589.984,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13967.19140625
+        },
+        {
+          "t": 591.0,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13988.05859375
+        },
+        {
+          "t": 592.016,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13965.89453125
+        },
+        {
+          "t": 593.016,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.265625,
+          "host_available_mib": 13983.13671875
+        },
+        {
+          "t": 594.047,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.296875,
+          "host_available_mib": 13991.40234375
+        },
+        {
+          "t": 595.047,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.296875,
+          "host_available_mib": 13975.1015625
+        },
+        {
+          "t": 596.062,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.296875,
+          "host_available_mib": 13979.93359375
+        },
+        {
+          "t": 597.078,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.296875,
+          "host_available_mib": 13962.98828125
+        },
+        {
+          "t": 598.094,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.296875,
+          "host_available_mib": 13945.3046875
+        },
+        {
+          "t": 599.109,
+          "rss_mib": 4545.05078125,
+          "cpu_seconds": 1713.296875,
+          "host_available_mib": 13967.65234375
+        }
+      ],
+      "passed": false
+    },
+    "recovery": {
+      "dependency_faults": [
+        {
+          "dependency": "model",
+          "fault": "reset",
+          "health_http": 200,
+          "health_status": "degraded",
+          "during_fault": {
+            "case": "DOC",
+            "http_status": 503,
+            "retry_after": null,
+            "elapsed_s": 0.047
+          },
+          "detection_and_rejection_s": 0.078,
+          "after_restore": [
+            {
+              "case": "DOC",
+              "http_status": 200,
+              "retry_after": null,
+              "route": "DOC",
+              "status": "answered",
+              "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+              "evidence_ids": [
+                "wikipedia:Proton_0"
+              ],
+              "correct": true,
+              "elapsed_s": 4.438
+            },
+            {
+              "case": "SQL",
+              "http_status": 200,
+              "retry_after": null,
+              "correct": true,
+              "elapsed_s": 0.093
+            }
+          ],
+          "recovery_s": 4.531,
+          "api_restarted": false,
+          "passed": true
+        },
+        {
+          "dependency": "model",
+          "fault": "blackhole",
+          "health_http": 200,
+          "health_status": "degraded",
+          "during_fault": {
+            "case": "DOC",
+            "http_status": 503,
+            "retry_after": null,
+            "elapsed_s": 3.047
+          },
+          "detection_and_rejection_s": 6.11,
+          "after_restore": [
+            {
+              "case": "DOC",
+              "http_status": 200,
+              "retry_after": null,
+              "route": "DOC",
+              "status": "answered",
+              "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+              "evidence_ids": [
+                "wikipedia:Proton_0"
+              ],
+              "correct": true,
+              "elapsed_s": 4.468
+            },
+            {
+              "case": "SQL",
+              "http_status": 200,
+              "retry_after": null,
+              "correct": true,
+              "elapsed_s": 0.094
+            }
+          ],
+          "recovery_s": 4.562,
+          "api_restarted": false,
+          "passed": true
+        },
+        {
+          "dependency": "database",
+          "fault": "reset",
+          "health_http": 200,
+          "health_status": "degraded",
+          "during_fault": {
+            "case": "SQL",
+            "http_status": 503,
+            "retry_after": null,
+            "elapsed_s": 0.047
+          },
+          "detection_and_rejection_s": 0.11,
+          "after_restore": [
+            {
+              "case": "DOC",
+              "http_status": 200,
+              "retry_after": null,
+              "route": "DOC",
+              "status": "answered",
+              "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+              "evidence_ids": [
+                "wikipedia:Proton_0"
+              ],
+              "correct": true,
+              "elapsed_s": 5.5
+            },
+            {
+              "case": "SQL",
+              "http_status": 200,
+              "retry_after": null,
+              "correct": true,
+              "elapsed_s": 0.078
+            }
+          ],
+          "recovery_s": 5.578,
+          "api_restarted": false,
+          "passed": true
+        },
+        {
+          "dependency": "database",
+          "fault": "blackhole",
+          "health_http": 200,
+          "health_status": "degraded",
+          "during_fault": {
+            "case": "SQL",
+            "http_status": 503,
+            "retry_after": null,
+            "elapsed_s": 5.047
+          },
+          "detection_and_rejection_s": 10.062,
+          "after_restore": [
+            {
+              "case": "DOC",
+              "http_status": 200,
+              "retry_after": null,
+              "route": "DOC",
+              "status": "answered",
+              "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+              "evidence_ids": [
+                "wikipedia:Proton_0"
+              ],
+              "correct": true,
+              "elapsed_s": 5.547
+            },
+            {
+              "case": "SQL",
+              "http_status": 200,
+              "retry_after": null,
+              "correct": true,
+              "elapsed_s": 0.109
+            }
+          ],
+          "recovery_s": 5.656,
+          "api_restarted": false,
+          "passed": true
+        }
+      ],
+      "inflight_model_failure": {
+        "generation_connection_interrupted": true,
+        "response": {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "abstained",
+          "answer_sha256": "ec86aaa9f3208ac036b1ce327fc2d26580ff0a81645045c321ad09755b6428a9",
+          "evidence_ids": [],
+          "correct": false,
+          "elapsed_s": 3.86
+        },
+        "recovered": {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 4.422
+        },
+        "passed": true
+      },
+      "api_process_crash": {
+        "interrupted_request": {
+          "case": "DOC",
+          "http_status": 0,
+          "error_type": "ReadError",
+          "elapsed_s": 0.5
+        },
+        "after_restart": [
+          {
+            "case": "DOC",
+            "http_status": 200,
+            "retry_after": null,
+            "route": "DOC",
+            "status": "answered",
+            "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+            "evidence_ids": [
+              "wikipedia:Proton_0"
+            ],
+            "correct": true,
+            "elapsed_s": 4.64
+          },
+          {
+            "case": "SQL",
+            "http_status": 200,
+            "retry_after": null,
+            "correct": true,
+            "elapsed_s": 0.141
+          }
+        ],
+        "recovery_s": 16.781,
+        "passed": true
+      },
+      "passed": true
+    },
+    "rate_recovery": {
+      "burst_statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        429,
+        429,
+        429,
+        429
+      ],
+      "after_window_status": 200,
+      "wait_s": 62.031,
+      "passed": true
+    }
+  },
+  "cleanup": {
+    "owned_api_and_proxies_stopped": true,
+    "temporary_roles_removed": true
+  },
+  "local_operations_gate": "NOT_MET",
+  "public_production_gate": "NOT_MET",
+  "source_unchanged": true
+}

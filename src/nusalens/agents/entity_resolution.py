@@ -26,6 +26,10 @@ class EntityResolver:
             cur.execute("SELECT code, name_id, name_en FROM dim_indicator ORDER BY name_id")
             indicator_rows = cur.fetchall()
 
+        self.country_aliases = {alias.lower(): name_id for iso3, name_id, name_en in country_rows
+                                for alias in (iso3, name_id, name_en)}
+        self.indicator_codes = {r[0]: r[1] for r in indicator_rows}
+
         self.country_names = [r[1] for r in country_rows]
         self.indicator_names = [r[1] for r in indicator_rows]
         for iso3, name_id, name_en in country_rows:

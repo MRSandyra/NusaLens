@@ -1,6 +1,7 @@
 import re
 import math
 import unicodedata
+import time
 from collections import Counter
 from dataclasses import dataclass, field
 
@@ -10,7 +11,7 @@ from nusalens.llm.ollama_client import extract_json, generate_with_meta
 from nusalens.llm.prompt_registry import active_version, render
 
 _CITATION = re.compile(r"\[([^\[\]]+)\]")
-_WORD = re.compile(r"[a-z0-9]+")
+_WORD = re.compile(r"[a-z]+|[0-9]+")
 _STOP_WORDS = {
     "artikel", "bagaimana", "apa", "apakah", "berapa", "dimana", "di", "ke", "dari", "dan", "bagi",
     "atau", "yang", "dengan", "untuk", "pada", "dalam", "ini", "itu", "lalu", "serta",
@@ -83,6 +84,10 @@ class SynthesisResult:
     prompt_tokens: int = 0
     completion_tokens: int = 0
 
+    @property
+    def partial(self) -> bool:
+        return self.abstained and bool(self.citations) and bool(self.answer.strip())
+
 
 def _format_context(chunks: list[dict]) -> str:
     return "\n\n".join(f"[{c['chunk_id']}] {c['text']}" for c in chunks)
@@ -124,11 +129,10 @@ def _article_slug(question: str) -> str | None:
     return slug if slug else None
 
 
-def _chunk_article_slug(chunk_id: str) -> str | None:
-    if not chunk_id.lower().startswith("wikipedia:"):
+def _chunk_article_slug(chunk_id: str, title: str | None = None) -> str | None:
+    if not title and not chunk_id.lower().startswith("wikipedia:"):
         return None
-    slug = chunk_id.split(":", 1)[1]
-    slug = re.sub(r"_\d+$", "", slug)
+    slug = title or re.sub(r"_\d+$", "", chunk_id.split(":", 1)[1])
     normalized = unicodedata.normalize("NFKD", slug.lower()).encode(
         "ascii", "ignore"
     ).decode("ascii")
@@ -186,7 +190,7 @@ def _extractive_answer_v7(question: str, chunks: list[dict], max_sentences: int 
     doc_chunks = [chunk for chunk in chunks if chunk.get("chunk_id") != "sql_result"]
     if article_slug:
         doc_chunks = [chunk for chunk in doc_chunks
-                      if _chunk_article_slug(str(chunk.get("chunk_id", ""))) == article_slug]
+                      if _chunk_article_slug(str(chunk.get("chunk_id", "")), chunk.get("title")) == article_slug]
 
     candidates = []
     for rank, chunk in enumerate(doc_chunks):
@@ -608,7 +612,7 @@ def _extractive_answer_v8(question: str, chunks: list[dict]) -> tuple[str, bool,
     doc_question = document_question(question, hybrid=hybrid)
     slug = _article_slug(doc_question)
     lead = next((chunk for chunk in chunks
-                 if slug and _chunk_article_slug(str(chunk.get("chunk_id", ""))) == slug
+                 if slug and _chunk_article_slug(str(chunk.get("chunk_id", "")), chunk.get("title")) == slug
                  and str(chunk.get("chunk_id", "")).endswith("_0")), None)
     # Keep definitions and enumerations together rather than selecting a heading or
     # introductory sentence without the explanation that immediately follows it.
@@ -722,6 +726,92 @@ def _extractive_answer_v9(question: str, chunks: list[dict], calibrated: bool | 
 def synthesize(question: str, chunks: list[dict], version: str | None = None,
                model: str | None = None, num_predict: int = 6000) -> SynthesisResult:
     selected_version = version or active_version("synthesizer")
+    if selected_version == 'v12':
+        from nusalens.agents.completeness import supported_quote, normalized
+
+        answer, _, citations = _extractive_answer_v9(question, chunks, calibrated='v11')
+        answer = re.sub(r"^Jawaban parsial:.*?Periksa kutipan berikut sebelum memakai jawaban\.\s*",
+                        "", answer, count=1)
+        sql_suffix = ""
+        if any(c.get("chunk_id") == "sql_result" for c in chunks):
+            marker = re.search(r"Hasil SQL terverifikasi|Nilai hasil SQL:", answer)
+            if marker:
+                sql_suffix = answer[marker.start():].strip()
+                answer = answer[:marker.start()].strip()
+        if re.search(r"\b(?:(?:terbuat|terbentuk|tersusun|terdiri|dibuat)\s+(?:dari|atas)|komposisi|bahan\s+penyusun)\b", question, re.I):
+            composition = [s.strip() for c in chunks if c["chunk_id"] in citations
+                           for s in _split_sentences(c["text"])
+                           if re.search(r"\b(?:terbuat|terbentuk|tersusun|terdiri)\s+(?:dari|atas)\b", s, re.I)
+                           and s.strip() not in answer and len(s) <= 1000]
+            title = _article_title(question)
+            if title:
+                composition.sort(key=lambda sentence: not bool(re.match(
+                    rf"{re.escape(title)}\b", sentence, re.I)))
+            answer += " " + " ".join(composition[:2])
+        if re.search(r"\b(?:contoh(?:nya)?|apa\s+saja|bahan\s+apa|jenis(?:nya)?)\b", question, re.I):
+            # Examples immediately following a definition carry the actual requested
+            # members; the lead's first five sentences can end just before that list.
+            examples = [s.strip() for c in chunks if c["chunk_id"] in citations
+                        for s in _split_sentences(c["text"])
+                        if re.match(r"\s*(?:contoh(?:nya)?|misalnya|antara\s+lain)\b", s, re.I)
+                        and s.strip() not in answer and len(s) <= 1000]
+            answer += " " + " ".join(examples[:2])
+        if re.search(r"\bsatuan(?:nya)?\b", question, re.I):
+            # Units are often immediately after the introductory definition. Keep
+            # explicit unit declarations from already cited chunks, rather than
+            # a sentence that only happens to mention "per satuan waktu".
+            declarations = [s.strip() for c in chunks if c["chunk_id"] in citations
+                            for s in _split_sentences(c["text"])
+                            if re.search(r"\b(?:satuan\s+(?:SI|internasional)|satuan(?:nya)?\s+(?:adalah|ialah|merupakan)|diukur\s+dalam|dinyatakan\s+dalam)\b", s, re.I)
+                            and s.strip() not in answer and len(s) <= 800]
+            answer += " " + " ".join(declarations[:2])
+        document_answer = answer
+        extractive_answer = " ".join(part for part in [answer.strip(), sql_suffix] if part)
+        extractive_citations = citations
+        hybrid = sql_question(question, hybrid=True) != question.strip() or any(
+            c.get("chunk_id") == "sql_result" for c in chunks)
+        # The verifier checks completeness of the returned extract, not the whole
+        # retrieval window. Bound its context to source sentences present in that
+        # extract so a long corpus does not truncate the question out of context.
+        normalized_answer = re.sub(r"\s+", " ", document_answer).casefold()
+        evidence = "\n".join(s.strip() for c in chunks
+                             if c["chunk_id"] in citations and c["chunk_id"] != "sql_result"
+                             for s in _split_sentences(c["text"])
+                             if s.strip() and re.sub(r"\s+", " ", s.strip()).casefold() in normalized_answer)[:7000]
+        unresolved, quotes, verified_citations = [], [], []
+        deadline = time.monotonic() + 30.0
+        for aspect in _question_aspects(question, hybrid=hybrid):
+            quote = (supported_quote(aspect, document_answer, evidence)
+                     if evidence and time.monotonic() < deadline else None)
+            if quote:
+                if quote not in quotes:
+                    quotes.append(quote)
+                verified_citations.extend(c["chunk_id"] for c in chunks
+                                          if c["chunk_id"] in citations and c["chunk_id"] != "sql_result"
+                                          and normalized(quote) in normalized(c["text"]))
+            else:
+                unresolved.append(aspect)
+        sql_text = next((c["text"] for c in chunks if c["chunk_id"] == "sql_result"), None)
+        document_verified = bool(quotes)
+        if sql_text:
+            quotes.append(sql_text)
+            verified_citations.append("sql_result")
+        if hybrid and not any(c.get("chunk_id") == "sql_result" for c in chunks):
+            unresolved.append("hasil indikator yang diminta")
+        citations = list(dict.fromkeys(verified_citations))
+        answer = " ".join(quotes)
+        if document_verified:
+            # The verifier's short quote is a support check, not a replacement for
+            # the full extract: replacing it discarded other requested facts in
+            # multi-part questions. Preserve the original cited source context.
+            answer = extractive_answer
+            citations = extractive_citations
+        if not answer:
+            return SynthesisResult(question, "Bukti yang ditemukan belum cukup untuk menjawab pertanyaan ini.", True)
+        if unresolved:
+            answer = ("Jawaban parsial: kelengkapan bukti belum dapat dipastikan untuk: "
+                      + "; ".join(unresolved) + ". Periksa kutipan berikut sebelum memakai jawaban. " + answer)
+        return SynthesisResult(question, answer, bool(unresolved), citations=citations)
     if selected_version == 'v11':
         answer, abstained, citations = _extractive_answer_v9(question, chunks, calibrated='v11')
         return SynthesisResult(question=question, answer=answer, abstained=abstained,

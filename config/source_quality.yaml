@@ -1,0 +1,7 @@
+# Exclude known defective snapshots from generated answers until reviewed/reindexed.
+blocked_documents:
+  wikipedia:Matahari:
+    reason: "Snapshot contains a corrupted mass ('2 kilogram') and incorrectly calls the Sun the largest object in the Milky Way."
+    references:
+      - https://science.nasa.gov/sun/facts/
+      - https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html

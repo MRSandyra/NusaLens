@@ -1,0 +1,14 @@
+{
+  "sha256": "174136da914a63670ef281e918888e9b6dec2c864f4c8f667e52386f7250450f",
+  "questions": 40,
+  "origin": "Additional agent-authored simulated requests, frozen after development changes and before running this confirmation set. Not actual-user traffic or independent human validation.",
+  "source_quality_case": "Matahari snapshot is quarantined due to verified source corruption; a safe refusal is expected.",
+  "gates": {
+    "semantic_claim_coverage": 0.8,
+    "numeric_accuracy": 1.0,
+    "partial_recall": 1.0,
+    "silent_incomplete_answers": 0,
+    "unsupported_material_answers": 0,
+    "false_partial_rate_max": 0.1
+  }
+}

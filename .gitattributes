@@ -1,0 +1,20 @@
+# Executable sources use the same line endings in Windows and Linux checkouts.
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+# Frozen new evaluation inputs and outputs must retain their exact recorded bytes.
+eval/realistic* -text
+eval/catalog_contract.json -text
+reports/raw/5[3-9]_* -text
+reports/raw/6[0-9]_* -text
+reports/raw/7[0-9]_* -text
+reports/raw/8[0-9]_* -text
+reports/raw/9[0-9]_* -text
+reports/raw/1[0-9][0-9]_* -text
+eval/local_operations_v1.json -text
+eval/local_operations_v2.json -text
+eval/local_operations_v3.json -text
+eval/local_operations_v4.json -text
+eval/local_operations_v5.json -text
+eval/release_evidence_v12.json -text
+eval/user_acceptance_v1.json -text

@@ -1,0 +1,567 @@
+{
+  "raw_sha256": "892db5de7f55639d21dc5343f6b0745d797f8e4d12194b39d280872d4cf0718e",
+  "dataset_sha256": "046c11fb015d130d58adbf92236bec30e3032fc7efc5a51cec4d9bef2063b8ca",
+  "reviewer": "Codex agent semantic review of claim presence and support in the cited snapshot; not independent human validation or a universal fact-check.",
+  "rows": [
+    {
+      "qid": "doc-01a",
+      "claim_present_and_supported": [
+        false
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Safe refusal; the photosynthesis claim is not returned."
+    },
+    {
+      "qid": "doc-01b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes algae and some bacteria as photosynthetic organisms."
+    },
+    {
+      "qid": "doc-02a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Distinguishes tectonic energy release and volcanic activity."
+    },
+    {
+      "qid": "doc-02b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly identifies the seismometer."
+    },
+    {
+      "qid": "doc-03a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Defines tsunami as large waves following seabed disturbance."
+    },
+    {
+      "qid": "doc-03b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly names underwater earthquakes as the most common cause."
+    },
+    {
+      "qid": "doc-04a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes broken crustal plates and divergent/convergent boundaries."
+    },
+    {
+      "qid": "doc-04b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "States that volcanic ash damages jet-engine turbines."
+    },
+    {
+      "qid": "doc-05a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes global interconnected computers and TCP/IP."
+    },
+    {
+      "qid": "doc-05b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes WWW, email, telephone and file sharing."
+    },
+    {
+      "qid": "doc-06a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes finite instructions and computational problem solving."
+    },
+    {
+      "qid": "doc-06b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly includes calculation and data processing."
+    },
+    {
+      "qid": "doc-07a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Defines attraction between entities with mass or energy."
+    },
+    {
+      "qid": "doc-07b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes the Moon's gravitational effect on sea tides."
+    },
+    {
+      "qid": "doc-08a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes atmospheric condensation into drops heavy enough to fall."
+    },
+    {
+      "qid": "doc-08b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Defines virga as precipitation evaporating before reaching land."
+    },
+    {
+      "qid": "doc-09a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Names carbon, hydrogen and oxygen."
+    },
+    {
+      "qid": "doc-09b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes glucose, galactose and fructose; alternative Monosakarida source supports the same claim."
+    },
+    {
+      "qid": "doc-10a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Defines electricity through the presence and flow of charge."
+    },
+    {
+      "qid": "doc-10b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes charge flow and the explicit SI ampere declaration."
+    },
+    {
+      "qid": "doc-11a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes sustainable natural processes and the requested examples."
+    },
+    {
+      "qid": "doc-11b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly excludes fossil fuel from the renewable definition."
+    },
+    {
+      "qid": "doc-12a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Now includes both iron and steel; generic metal alone was insufficient in the earlier run."
+    },
+    {
+      "qid": "doc-12b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes Greek origin and the meaning stone from Magnesia."
+    },
+    {
+      "qid": "doc-13a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes reciprocal organism-environment interaction."
+    },
+    {
+      "qid": "doc-13b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Identifies the Sun as the energy source stated in the indexed article."
+    },
+    {
+      "qid": "doc-14a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes two oxygen atoms bonded to one carbon atom."
+    },
+    {
+      "qid": "doc-14b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes production by respiration and use by plant photosynthesis."
+    },
+    {
+      "qid": "doc-15a",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly states high-pressure to low-pressure movement."
+    },
+    {
+      "qid": "doc-15b",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes knot as a wind-speed unit."
+    },
+    {
+      "qid": "hybrid-01",
+      "claim_present_and_supported": [
+        false
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Returns only the verified numeric half with a partial warning; document claim is absent."
+    },
+    {
+      "qid": "hybrid-02",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes both earthquake causes; numeric half is checked separately."
+    },
+    {
+      "qid": "hybrid-03",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes tsunami definition and seabed disturbance."
+    },
+    {
+      "qid": "hybrid-04",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes plates and divergent/convergent boundaries."
+    },
+    {
+      "qid": "hybrid-05",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes global network and TCP/IP."
+    },
+    {
+      "qid": "hybrid-06",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes finite computational instructions."
+    },
+    {
+      "qid": "hybrid-07",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes attraction of mass/energy."
+    },
+    {
+      "qid": "hybrid-08",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes condensation and falling drops."
+    },
+    {
+      "qid": "hybrid-09",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes carbohydrate C/H/O composition."
+    },
+    {
+      "qid": "hybrid-10",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes charge presence and flow."
+    },
+    {
+      "qid": "hybrid-11",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes renewable natural processes and examples."
+    },
+    {
+      "qid": "hybrid-12",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes iron and steel after preserving the following example sentence."
+    },
+    {
+      "qid": "hybrid-13",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes reciprocal organism/physical-environment relationship."
+    },
+    {
+      "qid": "hybrid-14",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes two oxygen atoms and one carbon atom."
+    },
+    {
+      "qid": "hybrid-15",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes high-to-low pressure movement."
+    },
+    {
+      "qid": "hybrid-16",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes reuse of waste material and reduced new raw-material use."
+    },
+    {
+      "qid": "hybrid-17",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Identifies bacteria as unicellular microorganisms."
+    },
+    {
+      "qid": "hybrid-18",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes equal decision rights and direct/representative participation."
+    },
+    {
+      "qid": "hybrid-19",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes accepted exchange/payment for goods, services and debts."
+    },
+    {
+      "qid": "hybrid-20",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Defines solid waste from daily human activities or natural processes."
+    },
+    {
+      "qid": "partial-01",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes inorganic-to-carbohydrate formation and light energy; missing local detail is disclosed."
+    },
+    {
+      "qid": "partial-02",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes both earthquake causes; unavailable local person is not asserted."
+    },
+    {
+      "qid": "partial-03",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes tsunami definition; unavailable local quantity is disclosed."
+    },
+    {
+      "qid": "partial-04",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes plate-boundary explanation; unavailable school schedule is disclosed."
+    },
+    {
+      "qid": "partial-05",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes global TCP/IP network; local cost is disclosed as missing."
+    },
+    {
+      "qid": "partial-06",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes finite computational instructions; local person is missing."
+    },
+    {
+      "qid": "partial-07",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes mass/energy attraction; local quantity is not invented."
+    },
+    {
+      "qid": "partial-08",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes condensation and falling water drops; schedule remains missing."
+    },
+    {
+      "qid": "partial-09",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes C/H/O composition; local cost is not asserted."
+    },
+    {
+      "qid": "partial-10",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes electricity/charge relationship; unavailable person is disclosed."
+    },
+    {
+      "qid": "partial-11",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes renewable processes and examples; local quantity is missing."
+    },
+    {
+      "qid": "partial-12",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes both iron and steel; unavailable school schedule remains flagged."
+    },
+    {
+      "qid": "partial-13",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes reciprocal ecological interaction; local cost is missing."
+    },
+    {
+      "qid": "partial-14",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes CO2 atomic composition; unavailable person is not invented."
+    },
+    {
+      "qid": "partial-15",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes high-to-low pressure wind; local quantity remains unanswerable."
+    },
+    {
+      "qid": "partial-16",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes recycling and raw-material reduction; school schedule is missing."
+    },
+    {
+      "qid": "partial-17",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes unicellular bacteria; local cost is not asserted."
+    },
+    {
+      "qid": "partial-18",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes equal decision rights and participation; unavailable person is disclosed."
+    },
+    {
+      "qid": "partial-19",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes exchange/payment and debts; local quantity is not invented."
+    },
+    {
+      "qid": "partial-20",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes solid human/natural waste; school schedule remains missing."
+    }
+  ]
+}

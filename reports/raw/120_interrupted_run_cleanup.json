@@ -1,0 +1,7 @@
+{
+  "interrupted_run": "reports/raw/119_local_operations_bounded_batch.json",
+  "reason": "Stopped after five-document latency failure; remaining phases were not accepted as evidence.",
+  "owned_api_processes_remaining": 0,
+  "only_two_new_test_roles_removed": true,
+  "user_objects_owned_by_these_roles": 0
+}

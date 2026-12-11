@@ -8,6 +8,7 @@ from nusalens.agents.sql_guard import execute_readonly, validate_sql
 from nusalens.config import settings
 from nusalens.llm.ollama_client import generate_with_meta as ollama_generate_with_meta
 from nusalens.llm.prompt_registry import load_prompt
+from nusalens.agents.indicator_intent import parse_intent, plan_sql
 
 _SQL_LINE = re.compile(r"SELECT\b.*", re.IGNORECASE | re.DOTALL)
 _INDICATOR_FILTER = re.compile(r"((?:\w+\.)?indicator_name\s*=\s*)'([^']*)'", re.IGNORECASE)
@@ -92,6 +93,24 @@ class Text2SQLAgent:
         return _INDICATOR_FILTER.sub(lambda match: f"{match.group(1)}'{expected}'", sql, count=1)
 
     def ask(self, question: str) -> Text2SQLResult:
+        intent = parse_intent(question, self.resolver.country_aliases, self.resolver.indicator_codes)
+        sql, clarification = plan_sql(question, intent)
+        if clarification:
+            return Text2SQLResult(question, None, clarification, error=clarification)
+        # Compile only explicit catalog entities and periods. This avoids the model
+        # filling missing filters or translating a requested metric into a neighbor.
+        result = validate_sql(sql, self.dsn)
+        if not result.ok:
+            return Text2SQLResult(question, sql, "Kueri belum dapat dijalankan secara aman.", error=result.reason)
+        try:
+            cols, rows = execute_readonly(result.sql, self.ro_dsn, dsn_for_explain=self.dsn)
+        except Exception as exc:
+            return Text2SQLResult(question, sql, "Data belum dapat dibaca.", error=type(exc).__name__)
+        return Text2SQLResult(question, result.sql, verbalize(question, cols, rows, result.sql),
+                              rows=rows, columns=cols, attempts=1)
+
+    def _ask_generated(self, question: str) -> Text2SQLResult:
+        """Historical model-based path, retained for offline experiments only."""
         candidates = self.resolver.resolve(question)
         base_prompt = self.prompt["template"].format(
             question=question,
@@ -162,8 +181,16 @@ def verbalize(question: str, columns: list[str], rows: list[tuple], sql: str) ->
         return f"Tidak ditemukan data untuk pertanyaan ini.\n\nSQL: {sql}"
 
     if len(rows) == 1 and len(columns) == 1:
-        return f"Jawaban: {rows[0][0]}.\n\nSQL: {sql}"
+        labels = []
+        for field, pattern in (("Indikator", r"\bindicator_name\s*=\s*'([^']+)'"),
+                               ("Negara", r"\bcountry_name\s*=\s*'([^']+)'"),
+                               ("Tahun", r"\byear\s*=\s*(\d{4})\b")):
+            match = re.search(pattern, sql, re.I)
+            if match:
+                labels.append(f"{field}: {match.group(1)}")
+        context = " | ".join(labels)
+        return f"{context}\nJawaban: {rows[0][0]}.\n\nSQL: {sql}"
 
-    lines = [", ".join(f"{c}={v}" for c, v in zip(columns, row)) for row in rows[:10]]
+    lines = [", ".join(f"{c}={v}" for c, v in zip(columns, row)) for row in rows]
     body = "\n".join(f"- {line}" for line in lines)
     return f"Hasil:\n{body}\n\nSQL: {sql}"

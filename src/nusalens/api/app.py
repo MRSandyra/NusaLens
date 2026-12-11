@@ -1,6 +1,7 @@
 # Every route returns a Pydantic response model; every exception (ours or FastAPI's own) is caught
 # by the global handler below and returned as {"error", "error_type"} JSON, never a raw traceback.
 import collections
+import asyncio
 import statistics
 import time
 import hmac
@@ -8,13 +9,13 @@ import threading
 from contextlib import asynccontextmanager
 from decimal import Decimal
 from pathlib import Path
-from typing import TYPE_CHECKING, Any
+from typing import TYPE_CHECKING, Any, Literal
 
 import psycopg
 import httpx
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from nusalens.config import settings
 from nusalens.warehouse.migrations.runner import MIGRATIONS_DIR
@@ -32,6 +33,10 @@ async def lifespan(app):
         raise RuntimeError('Public mode requires replacing development database credentials')
     if settings.api_max_concurrent < 1:
         raise RuntimeError('API_MAX_CONCURRENT must be positive')
+    if not 0 <= settings.api_max_queued <= 32 or not 0 < settings.api_queue_wait_s <= 30:
+        raise RuntimeError('API queue must be bounded to 0..32 requests and at most 30 seconds')
+    if settings.api_public_mode and settings.api_preload_models:
+        get_pipeline()
     yield
 
 
@@ -60,7 +65,9 @@ def get_searcher() -> "HybridSearcher":
     global _searcher
     if _searcher is None:
         from nusalens.retrieval.hybrid_search import HybridSearcher
-        _searcher = HybridSearcher(settings.db_dsn, device="cpu")
+        with _initialization_lock:
+            if _searcher is None:
+                _searcher = HybridSearcher(settings.db_dsn, device="cpu")
     return _searcher
 
 
@@ -151,13 +158,50 @@ class PublicAccessMiddleware:
     def __init__(self, app):
         self.app = app
         self.slots = threading.BoundedSemaphore(max(1, settings.api_max_concurrent))
+        self.waiters = collections.deque()
+        self.queue_lock = threading.Lock()
+
+    async def acquire(self, receive, rejection=None):
+        with self.queue_lock:
+            if not self.waiters and self.slots.acquire(blocking=False):
+                return True
+            if len(self.waiters) >= settings.api_max_queued:
+                if rejection is not None:
+                    rejection['code'] = 'capacity_full'
+                return False
+            marker = object()
+            self.waiters.append(marker)
+        disconnected = asyncio.create_task(receive())
+        deadline = time.monotonic() + settings.api_queue_wait_s
+        try:
+            while time.monotonic() < deadline:
+                if disconnected.done() and disconnected.result().get('type') == 'http.disconnect':
+                    if rejection is not None:
+                        rejection['code'] = 'client_disconnected'
+                    return False
+                with self.queue_lock:
+                    if self.waiters[0] is marker and self.slots.acquire(blocking=False):
+                        self.waiters.popleft()
+                        return True
+                await asyncio.sleep(.01)
+            if rejection is not None:
+                rejection['code'] = 'queue_wait_expired'
+            return False
+        finally:
+            disconnected.cancel()
+            with self.queue_lock:
+                if marker in self.waiters:
+                    self.waiters.remove(marker)
 
     async def __call__(self, scope, receive, send):
         if scope['type'] != 'http':
             return await self.app(scope, receive, send)
         headers = dict(scope.get('headers', []))
-        async def reject(status, detail, retry=False):
-            response = JSONResponse(status_code=status, content={'detail':detail},
+        async def reject(status, detail, retry=False, code=None):
+            content = {'detail': detail}
+            if code is not None:
+                content['code'] = code
+            response = JSONResponse(status_code=status, content=content,
                                     headers={'Retry-After':'5'} if retry else None)
             await response(scope, receive, send)
         if settings.api_public_mode:
@@ -187,9 +231,12 @@ class PublicAccessMiddleware:
         async def replay():
             return messages.pop(0) if messages else await receive()
         guarded = scope.get('path') in {'/ask','/search','/sql'}
-        acquired = self.slots.acquire(blocking=False) if guarded else False
+        rejection = {}
+        acquired = await self.acquire(receive, rejection) if guarded else False
         if guarded and not acquired:
-            return await reject(503, 'service busy; retry later', retry=True)
+            detail = ('queue wait expired; retry later' if rejection.get('code') == 'queue_wait_expired'
+                      else 'service busy; retry later')
+            return await reject(503, detail, retry=True, code=rejection.get('code'))
         try:
             await self.app(scope, replay, send)
         finally:
@@ -206,6 +253,13 @@ async def global_error_handler(request: Request, exc: Exception) -> JSONResponse
     return JSONResponse(status_code=500, content={"error": "internal server error", "error_type": type(exc).__name__})
 
 
+@app.exception_handler(psycopg.OperationalError)
+@app.exception_handler(psycopg.InterfaceError)
+async def database_error_handler(request: Request, exc: Exception) -> JSONResponse:
+    return JSONResponse(status_code=503, content={"detail": "database temporarily unavailable; retry later", "code": "database_unavailable"},
+                        headers={"Retry-After": "5"})
+
+
 # ---------------------------------------------------------------------------
 # Models
 # ---------------------------------------------------------------------------
@@ -213,9 +267,21 @@ async def global_error_handler(request: Request, exc: Exception) -> JSONResponse
 class AskRequest(BaseModel):
     question: str = Field(min_length=1, max_length=1000, description="a question in Indonesian")
 
+    @field_validator("question", mode="before")
+    @classmethod
+    def trim_question(cls, value):
+        return value.strip() if isinstance(value, str) else value
+
 
 class SourceModel(BaseModel):
     title: str
+    url: str | None = None
+
+
+class ChunkModel(BaseModel):
+    chunk_id: str
+    text: str
+    title: str | None = None
     url: str | None = None
 
 
@@ -227,6 +293,8 @@ class AskResponse(BaseModel):
     sql: str | None = None
     confidence: float
     abstained: bool
+    status: Literal["answered", "partial", "abstained"] = "answered"
+    evidence_chunks: list[ChunkModel] = Field(default_factory=list)
     per_stage_latency_ms: dict = Field(default_factory=dict)
 
 
@@ -234,12 +302,10 @@ class SearchRequest(BaseModel):
     query: str = Field(min_length=1, max_length=1000)
     k: int = Field(default=8, ge=1, le=20)
 
-
-class ChunkModel(BaseModel):
-    chunk_id: str
-    text: str
-    title: str | None = None
-    url: str | None = None
+    @field_validator("query", mode="before")
+    @classmethod
+    def trim_query(cls, value):
+        return value.strip() if isinstance(value, str) else value
 
 
 class SearchResponse(BaseModel):
@@ -302,6 +368,8 @@ def ask(req: AskRequest) -> AskResponse:
         route=result.route, route_source=result.route_source, answer=result.summary,
         sources=[SourceModel(title=s.title, url=s.url) for s in result.sources],
         sql=result.sql, confidence=result.confidence, abstained=result.abstained,
+        status=getattr(result, "status", "abstained" if result.abstained else "answered"),
+        evidence_chunks=getattr(result, "evidence_chunks", []),
         per_stage_latency_ms=result.per_stage_latency_ms,
     )
 

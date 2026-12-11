@@ -1,0 +1,413 @@
+{
+  "dataset": "eval/realistic_v1.jsonl",
+  "dataset_sha256": "046c11fb015d130d58adbf92236bec30e3032fc7efc5a51cec4d9bef2063b8ca",
+  "results": [
+    {
+      "qid": "doc-01a",
+      "question": "Bisa jelaskan fotosintesis itu proses apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil.",
+      "sources": [
+        {
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis",
+          "doc_id": "wikipedia:Fotosintesis"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.8070634007453918,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 389.97200000449084,
+        "retrieve_ms": 123.8910000101896,
+        "rerank_ms": 2617.3028999983217,
+        "generate_ms": 2792.7156000005198
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Fotosintesis_1480",
+        "wikipedia:Fotosintesis_0",
+        "wikipedia:Reaksi_kimia_1850",
+        "wikipedia:Fotosintesis_1850",
+        "wikipedia:Fotosintesis_740",
+        "wikipedia:Fotosintesis_1110",
+        "wikipedia:Metabolisme_3700",
+        "wikipedia:Energi_terbarukan_1110"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Fotosintesis_0",
+          "text": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil. Selain yang mengandung zat hijau daun, ada juga makhluk hidup yang berfotosintesis yaitu alga, dan beberapa jenis bakteri dengan menggunakan zat hara, karbon dioksida, dan air serta dibutuhkan bantuan energi cahaya matahari. Hampir semua makhluk hidup bergantung pada energi yang dihasilkan dalam proses fotosintesis. Akibatnya fotosintesis menjadi sangat penting bagi kehidupan di bumi. Fotosintesis juga berjasa menghasilkan sebagian besar oksigen yang terdapat di atmosfer bumi. Organisme yang menghasilkan energi melalui fotosintesis (photos berarti cahaya) disebut sebagai fototrof. Fotosintesis merupakan salah satu cara asimilasi karbon karena dalam fotosintesis karbon bebas dari CO2 diikat (difiksasi) menjadi gula sebagai molekul penyimpan energi. Cara lain yang ditempuh organisme untuk mengasimilasi karbon adalah melalui kemosintesis, yang dilakukan oleh sejumlah bakteri belerang. Sejarah penemuan Meskipun masih ada langkah-langkah dalam fotosintesis yang belum dipahami, persamaan umum fotosintesis telah diketahui sejak tahun 1800-an. Pada awal tahun 1600-an, seorang dokter dan ahli kimia, Jan van Helmont, seorang Flandria (sekarang bagian dari Belgia), melakukan percobaan untuk mengetahui faktor apa yang menyebabkan massa tumbuhan bertambah dari waktu ke waktu. Dari penelitiannya, Helmont menyimpulkan bahwa massa tumbuhan bertambah hanya karena pemberian air. Namun, pada tahun 1727, ahli botani Inggris, Stephen Hales berhipotesis bahwa pasti ada faktor lain selain air yang berperan. Ia mengemukakan bahwa sebagian makanan tumbuhan berasal dari atmosfer dan cahaya yang terlibat dalam proses tertentu. Pada saat itu belum diketahui bahwa udara mengandung unsur gas yang berlainan. Pada tahun 1771, Joseph Priestley, seorang ahli kimia dan pendeta berkebangsaan Inggris, menemukan bahwa ketika ia menutupi sebuah lilin menyala dengan sebuah toples terbalik, nyalanya akan mati sebelum lilinnya habis terbakar. Ia kemudian menemukan bila ia meletakkan tikus dalam toples terbalik bersama lilin, tikus itu akan mati lemas. Dari kedua percobaan itu, Priestley menyimpulkan bahwa nyala lilin telah \"merusak\" udara dalam toples itu dan menyebabkan matinya tikus. Ia kemudian menunjukkan bahwa udara yang telah “dirusak” oleh lilin tersebut dapat “dipulihkan” oleh tumbuhan. Ia juga menunjukkan bahwa tikus dapat tetap hidup dalam toples tertutup asalkan di dalamnya juga terdapat tumbuhan. Pada tahun 1778, Jan Ingenhousz, dokter kerajaan Austria, mengulangi eksperimen Priestley. Ia memperlihatkan bahwa cahaya Matahari berpengaruh pada tumbuhan sehingga dapat \"memulihkan\" udara yang \"rusak\". Ia juga menemukan bahwa tumbuhan juga 'mengotori udara' pada keadaan gelap sehingga ia lalu menyarankan agar tumbuhan dikeluarkan dari rumah pada malam hari untuk mencegah kemungkinan meracuni penghuninya. Akhirnya pada tahun 1782, Jean Senebier, seorang pastor Prancis, menunjukkan bahwa udara yang \"dipulihkan\" dan \"merusak\" itu adalah karbon dioksida yang diserap oleh tumbuhan dalam fotosintesis. Tidak lama kemudian, Theodore de Saussure berhasil menunjukkan hubungan antara hipotesis Stephen Hale dengan percobaan-percobaan \"pemulihan\" udara. Ia menemukan bahwa peningkatan massa",
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 6.391,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-01b",
+      "question": "Selain tumbuhan, siapa yang bisa melakukan fotosintesis?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil.",
+      "sources": [
+        {
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis",
+          "doc_id": "wikipedia:Fotosintesis"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.8116798996925354,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 351.1013000024832,
+        "retrieve_ms": 325.5143999995198,
+        "rerank_ms": 2551.8928000019514,
+        "generate_ms": 5357.827499996347
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Fotosintesis_0",
+        "wikipedia:Tumbuhan_0",
+        "wikipedia:Fotosintesis_370",
+        "wikipedia:Karbon_dioksida_1480",
+        "wikipedia:Fotosintesis_1110",
+        "wikipedia:Klorofil_370",
+        "wikipedia:Daun_370",
+        "wikipedia:Fotosintesis_2590"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Fotosintesis_0",
+          "text": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil. Selain yang mengandung zat hijau daun, ada juga makhluk hidup yang berfotosintesis yaitu alga, dan beberapa jenis bakteri dengan menggunakan zat hara, karbon dioksida, dan air serta dibutuhkan bantuan energi cahaya matahari. Hampir semua makhluk hidup bergantung pada energi yang dihasilkan dalam proses fotosintesis. Akibatnya fotosintesis menjadi sangat penting bagi kehidupan di bumi. Fotosintesis juga berjasa menghasilkan sebagian besar oksigen yang terdapat di atmosfer bumi. Organisme yang menghasilkan energi melalui fotosintesis (photos berarti cahaya) disebut sebagai fototrof. Fotosintesis merupakan salah satu cara asimilasi karbon karena dalam fotosintesis karbon bebas dari CO2 diikat (difiksasi) menjadi gula sebagai molekul penyimpan energi. Cara lain yang ditempuh organisme untuk mengasimilasi karbon adalah melalui kemosintesis, yang dilakukan oleh sejumlah bakteri belerang. Sejarah penemuan Meskipun masih ada langkah-langkah dalam fotosintesis yang belum dipahami, persamaan umum fotosintesis telah diketahui sejak tahun 1800-an. Pada awal tahun 1600-an, seorang dokter dan ahli kimia, Jan van Helmont, seorang Flandria (sekarang bagian dari Belgia), melakukan percobaan untuk mengetahui faktor apa yang menyebabkan massa tumbuhan bertambah dari waktu ke waktu. Dari penelitiannya, Helmont menyimpulkan bahwa massa tumbuhan bertambah hanya karena pemberian air. Namun, pada tahun 1727, ahli botani Inggris, Stephen Hales berhipotesis bahwa pasti ada faktor lain selain air yang berperan. Ia mengemukakan bahwa sebagian makanan tumbuhan berasal dari atmosfer dan cahaya yang terlibat dalam proses tertentu. Pada saat itu belum diketahui bahwa udara mengandung unsur gas yang berlainan. Pada tahun 1771, Joseph Priestley, seorang ahli kimia dan pendeta berkebangsaan Inggris, menemukan bahwa ketika ia menutupi sebuah lilin menyala dengan sebuah toples terbalik, nyalanya akan mati sebelum lilinnya habis terbakar. Ia kemudian menemukan bila ia meletakkan tikus dalam toples terbalik bersama lilin, tikus itu akan mati lemas. Dari kedua percobaan itu, Priestley menyimpulkan bahwa nyala lilin telah \"merusak\" udara dalam toples itu dan menyebabkan matinya tikus. Ia kemudian menunjukkan bahwa udara yang telah “dirusak” oleh lilin tersebut dapat “dipulihkan” oleh tumbuhan. Ia juga menunjukkan bahwa tikus dapat tetap hidup dalam toples tertutup asalkan di dalamnya juga terdapat tumbuhan. Pada tahun 1778, Jan Ingenhousz, dokter kerajaan Austria, mengulangi eksperimen Priestley. Ia memperlihatkan bahwa cahaya Matahari berpengaruh pada tumbuhan sehingga dapat \"memulihkan\" udara yang \"rusak\". Ia juga menemukan bahwa tumbuhan juga 'mengotori udara' pada keadaan gelap sehingga ia lalu menyarankan agar tumbuhan dikeluarkan dari rumah pada malam hari untuk mencegah kemungkinan meracuni penghuninya. Akhirnya pada tahun 1782, Jean Senebier, seorang pastor Prancis, menunjukkan bahwa udara yang \"dipulihkan\" dan \"merusak\" itu adalah karbon dioksida yang diserap oleh tumbuhan dalam fotosintesis. Tidak lama kemudian, Theodore de Saussure berhasil menunjukkan hubungan antara hipotesis Stephen Hale dengan percobaan-percobaan \"pemulihan\" udara. Ia menemukan bahwa peningkatan massa",
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.078,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-02a",
+      "question": "Apa bedanya penyebab gempa bumi tektonik dan vulkanik?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan.",
+      "sources": [
+        {
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi",
+          "doc_id": "wikipedia:Gempa_bumi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9517688751220703,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 370.4823000007309,
+        "retrieve_ms": 60.70870000257855,
+        "rerank_ms": 2559.9370999989333,
+        "generate_ms": 2832.2729999999865
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gempa_bumi_0",
+        "wikipedia:Geomorfologi_370",
+        "wikipedia:Gunung_berapi_0",
+        "wikipedia:Gempa_bumi_370",
+        "wikipedia:Gelombang_seismik_0",
+        "wikipedia:Laut_3700",
+        "wikipedia:Tsunami_370",
+        "wikipedia:Gempa_bumi_740"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gempa_bumi_0",
+          "text": "Gempa bumi () adalah fenomena guncangan yang terjadi pada permukaan bumi. Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Gempa bumi memiliki intensitas yang beragam, mulai dari yang sangat lemah sehingga tidak dapat dirasakan, sampai gempa yang cukup kuat yang dapat melontarkan benda dan manusia ke udara, merusak infrastruktur penting, dan menghancurkan satu kota. Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan. Dalam pengertian yang paling umum, kata gempa bumi digunakan untuk menggambarkan peristiwa seismik apa pun, baik yang terjadi secara alami maupun yang disebabkan oleh manusia, yang menghasilkan gelombang seismik. Titik awal terjadinya gempa bumi disebut hiposentrum atau fokus. Episentrum adalah titik di permukaan tanah yang berada tepat di atas hiposentrum. Di permukaan bumi, gempa bumi ditunjukkan dengan guncangan dan pergerakan atau gangguan pada tanah. Ketika pusat gempa bumi besar terletak di lepas pantai, dasar laut dapat bergeser cukup jauh sehingga menyebabkan tsunami. Gempa bumi juga dapat memicu tanah longsor. Aktivitas seismik di suatu daerah adalah frekuensi, jenis, dan ukuran gempa bumi yang dialami dalam kurun waktu tertentu. Seismisitas di lokasi tertentu di Bumi adalah tingkat rata-rata pelepasan energi seismik per satuan volume. Kata tremor digunakan untuk gemuruh seismik non-gempa. Jenis Gempa Bumi Berdasarkan Penyebab Gempa Bumi Tektonik Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan. Permukaan bumi terdiri dari lempeng-lempeng yang berdekatan antara satu dengan yang lain. Lempeng-lempeng ini selalu mengalami pergerakan yang per tahunnya bisa mencapai 10 cm. Sisi-sisinya hanya dapat bergerak saling melewati satu sama lain secara mulus dan tanpa disertai getaran (aseismik) jika tidak adanya ketidakteraturan atau asperitas di sepanjang permukaan patahan yang meningkatkan hambatan gesekan. Sebagian besar permukaan lempeng memiliki asperitas, yang menyebabkan bentuk perilaku pergesekan yang rapat. Saat patahan terkunci, gerakan relatif yang terus berlangsung di antara lempeng-lempeng akan meningkatkan tekanan dan, oleh karenanya, menyebabkan terakumulasinya energi tegangan di dalam volume di sekitar permukaan patahan. Hal ini terus berlanjut hingga tegangan antara dua atau lebih lempeng yang terjadi mencapai tingkat yang cukup untuk membobol asperitas, yang kemudian menyebabkan terjadinya pergeseran mendadak pada bagian patahan yang terkunci dan melepaskan energi yang terakumulasi. Energi ini dilepaskan sebagai kombinasi gelombang seismik tekanan elastis yang menjalar, pemanasan gesekan pada bidang patahan, dan retakan pada",
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 6.281,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-02b",
+      "question": "Gempa bumi diukur pakai alat apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan.",
+      "sources": [
+        {
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi",
+          "doc_id": "wikipedia:Gempa_bumi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9874479174613953,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 360.2688999962993,
+        "retrieve_ms": 59.01030000677565,
+        "rerank_ms": 2493.459299999813,
+        "generate_ms": 2536.040300001332
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Seismometer_0",
+        "wikipedia:Gempa_bumi_0",
+        "wikipedia:Seismologi_370",
+        "wikipedia:Geofisika_370",
+        "wikipedia:Dinasti_Han_9620",
+        "wikipedia:Gempa_bumi_740",
+        "wikipedia:Skala_kekuatan_seismik_0",
+        "wikipedia:Hiposentrum_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gempa_bumi_0",
+          "text": "Gempa bumi () adalah fenomena guncangan yang terjadi pada permukaan bumi. Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Gempa bumi memiliki intensitas yang beragam, mulai dari yang sangat lemah sehingga tidak dapat dirasakan, sampai gempa yang cukup kuat yang dapat melontarkan benda dan manusia ke udara, merusak infrastruktur penting, dan menghancurkan satu kota. Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan. Dalam pengertian yang paling umum, kata gempa bumi digunakan untuk menggambarkan peristiwa seismik apa pun, baik yang terjadi secara alami maupun yang disebabkan oleh manusia, yang menghasilkan gelombang seismik. Titik awal terjadinya gempa bumi disebut hiposentrum atau fokus. Episentrum adalah titik di permukaan tanah yang berada tepat di atas hiposentrum. Di permukaan bumi, gempa bumi ditunjukkan dengan guncangan dan pergerakan atau gangguan pada tanah. Ketika pusat gempa bumi besar terletak di lepas pantai, dasar laut dapat bergeser cukup jauh sehingga menyebabkan tsunami. Gempa bumi juga dapat memicu tanah longsor. Aktivitas seismik di suatu daerah adalah frekuensi, jenis, dan ukuran gempa bumi yang dialami dalam kurun waktu tertentu. Seismisitas di lokasi tertentu di Bumi adalah tingkat rata-rata pelepasan energi seismik per satuan volume. Kata tremor digunakan untuk gemuruh seismik non-gempa. Jenis Gempa Bumi Berdasarkan Penyebab Gempa Bumi Tektonik Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan. Permukaan bumi terdiri dari lempeng-lempeng yang berdekatan antara satu dengan yang lain. Lempeng-lempeng ini selalu mengalami pergerakan yang per tahunnya bisa mencapai 10 cm. Sisi-sisinya hanya dapat bergerak saling melewati satu sama lain secara mulus dan tanpa disertai getaran (aseismik) jika tidak adanya ketidakteraturan atau asperitas di sepanjang permukaan patahan yang meningkatkan hambatan gesekan. Sebagian besar permukaan lempeng memiliki asperitas, yang menyebabkan bentuk perilaku pergesekan yang rapat. Saat patahan terkunci, gerakan relatif yang terus berlangsung di antara lempeng-lempeng akan meningkatkan tekanan dan, oleh karenanya, menyebabkan terakumulasinya energi tegangan di dalam volume di sekitar permukaan patahan. Hal ini terus berlanjut hingga tegangan antara dua atau lebih lempeng yang terjadi mencapai tingkat yang cukup untuk membobol asperitas, yang kemudian menyebabkan terjadinya pergeseran mendadak pada bagian patahan yang terkunci dan melepaskan energi yang terakumulasi. Energi ini dilepaskan sebagai kombinasi gelombang seismik tekanan elastis yang menjalar, pemanasan gesekan pada bidang patahan, dan retakan pada",
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 5.906,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-03a",
+      "question": "Sebenarnya tsunami itu apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi.",
+      "sources": [
+        {
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami",
+          "doc_id": "wikipedia:Tsunami"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.6042436361312866,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 402.623300004052,
+        "retrieve_ms": 48.80830000183778,
+        "rerank_ms": 2468.821399997978,
+        "generate_ms": 2768.9360000003944
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Tsunami_0",
+        "wikipedia:Tsunami_740",
+        "wikipedia:Tsunami_370",
+        "wikipedia:Laut_2960",
+        "wikipedia:Tsunami_1480",
+        "wikipedia:Bantuan_kemanusiaan_untuk_korban_gempa_bumi_Samudra_Hindia_2004_0",
+        "wikipedia:Megatsunami_0",
+        "wikipedia:Laut_3330"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Tsunami_0",
+          "text": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Awalnya gelombang tersebut memiliki amplitudo kecil (umumnya 30–60 cm) sehingga tidak terasa di laut lepas, tetapi amplitudonya membesar saat mendekati pantai. Saat mencapai pantai, tsunami kadang menghantam daratan berupa dinding air raksasa (terutama pada tsunami-tsunami besar), tetapi bentuk yang lebih umum adalah naiknya permukaan air secara tiba-tiba. Kenaikan permukaan air dapat mencapai 15–30 meter, menyebabkan banjir dengan kecepatan arus hingga 90 km/jam, menjangkau beberapa kilometer dari pantai, dan menyebabkan kerusakan dan korban jiwa yang besar. Sebab tsunami yang paling umum adalah gempa bumi bawah laut, terutama yang terjadi di zona penunjaman dengan kekuatan 7,0 skala magnitudo momen atau lebih. Penyebab lainnya adalah longsor, letusan gunung, dan jatuhnya benda besar seperti meteor ke dalam air. Secara geografis, hampir seluruh tsunami terjadi di kawasan Lingkaran Api Pasifik dan kawasan Palung Sumatra di Samudra Hindia. Risiko tsunami dapat dideteksi dengan sistem peringatan dini tsunami yang mengamati gempa-gempa berkekuatan besar dan melakukan analisis data perubahan air laut yang terjadi setelahnya. Jika dianggap ada risiko tsunami, pihak berwenang dapat memberi peringatan atau mengambil tindakan seperti evakuasi. Risiko kerusakan juga dapat dikurangi dengan rancangan tahan tsunami, seperti membuat bangunan dengan ruang luas, serta penggunaan bahan beton bertulang, maupun dengan penyuluhan kepada masyarakat tentang cara menyelamatkan diri dari tsunami, seperti pentingnya mengungsi dan menyiapkan rencana darurat dari jauh-jauh hari. Istilah Kata tsunami adalah serapan dari bahasa Jepang 津波 (tsunami): tsu berarti pelabuhan, dan nami berarti gelombang. Nama ini diperkirakan berasal dari para nelayan Jepang, yang mengamati bahwa kapal-kapal dan bangunan di pelabuhan rusak akibat fenomena ini sekalipun mereka tidak merasakan gelombang besar ketika berada di laut lepas. Oleh orang awam, tsunami kadang disebut \"gelombang pasang\". Namun, istilah yang dulunya populer ditolak para pakar karena fenomena ini tidak ada hubungannya dengan fenomena pasang surut yang diakibatkan gravitasi matahari dan bulan. Para pakar lebih menyukai istilah tsunami, walaupun sebenarnya fenomena ini tidak hanya terjadi di pelabuhan. Beberapa bahasa memiliki padanan untuk istilah tsunami. Contohnya, dalam bahasa Aceh, tsunami disebut ië beuna atau alôn buluël (tergantung daerah). Kata smong dan emong digunakan dalam bahasa-bahasa di Pulau Simeulue, yang berada sebelah barat pantai Sumatra. Dalam bahasa Tamil di pantai timur India, tsunami disebut aazhi peralai. Pemicu Tsunami dapat dipicu oleh gangguan pada dasar laut yang menyebabkan perpindahan sejumlah besar air. Dalam proses kembalinya air yang terganggu ini menuju ekuilibrium atau keadaan tenang, suatu gelombang dapat terbentuk dan menyebar meninggalkan pusat gangguan, sehingga menyebabkan tsunami. Peristiwa-peristiwa yang dapat menyebabkan perpindahan air seperti ini meliputi gempa bumi bawah laut, longsor",
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 6.157,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-03b",
+      "question": "Apa penyebab tsunami yang paling umum?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Sebab tsunami yang paling umum adalah gempa bumi bawah laut, terutama yang terjadi di zona penunjaman dengan kekuatan 7,0 skala magnitudo momen atau lebih.",
+      "sources": [
+        {
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami",
+          "doc_id": "wikipedia:Tsunami"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9925191402435303,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 420.43589999957476,
+        "retrieve_ms": 266.3336000041454,
+        "rerank_ms": 2469.255999996676,
+        "generate_ms": 2597.7656000031857
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Tsunami_740",
+        "wikipedia:Tsunami_370",
+        "wikipedia:Tsunami_0",
+        "wikipedia:Gempa_bumi_0",
+        "wikipedia:Tsunami_1480",
+        "wikipedia:Krakatau_740",
+        "wikipedia:Tsunami_1110",
+        "wikipedia:Laut_3330"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Tsunami_0",
+          "text": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Awalnya gelombang tersebut memiliki amplitudo kecil (umumnya 30–60 cm) sehingga tidak terasa di laut lepas, tetapi amplitudonya membesar saat mendekati pantai. Saat mencapai pantai, tsunami kadang menghantam daratan berupa dinding air raksasa (terutama pada tsunami-tsunami besar), tetapi bentuk yang lebih umum adalah naiknya permukaan air secara tiba-tiba. Kenaikan permukaan air dapat mencapai 15–30 meter, menyebabkan banjir dengan kecepatan arus hingga 90 km/jam, menjangkau beberapa kilometer dari pantai, dan menyebabkan kerusakan dan korban jiwa yang besar. Sebab tsunami yang paling umum adalah gempa bumi bawah laut, terutama yang terjadi di zona penunjaman dengan kekuatan 7,0 skala magnitudo momen atau lebih. Penyebab lainnya adalah longsor, letusan gunung, dan jatuhnya benda besar seperti meteor ke dalam air. Secara geografis, hampir seluruh tsunami terjadi di kawasan Lingkaran Api Pasifik dan kawasan Palung Sumatra di Samudra Hindia. Risiko tsunami dapat dideteksi dengan sistem peringatan dini tsunami yang mengamati gempa-gempa berkekuatan besar dan melakukan analisis data perubahan air laut yang terjadi setelahnya. Jika dianggap ada risiko tsunami, pihak berwenang dapat memberi peringatan atau mengambil tindakan seperti evakuasi. Risiko kerusakan juga dapat dikurangi dengan rancangan tahan tsunami, seperti membuat bangunan dengan ruang luas, serta penggunaan bahan beton bertulang, maupun dengan penyuluhan kepada masyarakat tentang cara menyelamatkan diri dari tsunami, seperti pentingnya mengungsi dan menyiapkan rencana darurat dari jauh-jauh hari. Istilah Kata tsunami adalah serapan dari bahasa Jepang 津波 (tsunami): tsu berarti pelabuhan, dan nami berarti gelombang. Nama ini diperkirakan berasal dari para nelayan Jepang, yang mengamati bahwa kapal-kapal dan bangunan di pelabuhan rusak akibat fenomena ini sekalipun mereka tidak merasakan gelombang besar ketika berada di laut lepas. Oleh orang awam, tsunami kadang disebut \"gelombang pasang\". Namun, istilah yang dulunya populer ditolak para pakar karena fenomena ini tidak ada hubungannya dengan fenomena pasang surut yang diakibatkan gravitasi matahari dan bulan. Para pakar lebih menyukai istilah tsunami, walaupun sebenarnya fenomena ini tidak hanya terjadi di pelabuhan. Beberapa bahasa memiliki padanan untuk istilah tsunami. Contohnya, dalam bahasa Aceh, tsunami disebut ië beuna atau alôn buluël (tergantung daerah). Kata smong dan emong digunakan dalam bahasa-bahasa di Pulau Simeulue, yang berada sebelah barat pantai Sumatra. Dalam bahasa Tamil di pantai timur India, tsunami disebut aazhi peralai. Pemicu Tsunami dapat dipicu oleh gangguan pada dasar laut yang menyebabkan perpindahan sejumlah besar air. Dalam proses kembalinya air yang terganggu ini menuju ekuilibrium atau keadaan tenang, suatu gelombang dapat terbentuk dan menyebar meninggalkan pusat gangguan, sehingga menyebabkan tsunami. Peristiwa-peristiwa yang dapat menyebabkan perpindahan air seperti ini meliputi gempa bumi bawah laut, longsor",
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 6.218,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-04a",
+      "question": "Kenapa gunung berapi banyak terdapat di batas lempeng?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik.",
+      "sources": [
+        {
+          "title": "Gunung berapi",
+          "url": "https://id.wikipedia.org/wiki/Gunung%20berapi",
+          "doc_id": "wikipedia:Gunung_berapi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9416046738624573,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 297.0140000034007,
+        "retrieve_ms": 298.4626000034041,
+        "rerank_ms": 2505.6485000022803,
+        "generate_ms": 2482.60609999852
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v11"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gunung_berapi_0",
+        "wikipedia:Gunung_berapi_370",
+        "wikipedia:Gunung_Merapi_370",
+        "wikipedia:Gunung_370",
+        "wikipedia:Tektonika_lempeng_1110",
+        "wikipedia:Bumi_1110",
+        "wikipedia:Tektonika_lempeng_0",
+        "wikipedia:Subduksi_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gunung_berapi_0",
+          "text": "Gunung berapi, gunung api atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus. Gunung berapi di Bumi terbentuk dikarenakan keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Oleh karena itu, gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain. Bahaya dari debu vulkanik adalah terhadap penerbangan khususnya pesawat jet karena debu tersebut dapat merusak turbin dari mesin jet. Letusan besar dapat mempengaruhi suhu dikarenakan asap dan butiran asam sulfat yang dimuntahkan letusan dapat menghalangi matahari dan mendinginkan bagian bawah atmosfer bumi seperti troposfer, tetapi material tersebut juga dapat menyerap panas yang dipancarkan dari bumi sehingga memanaskan stratosfer. Lebih lanjut, istilah \"gunung api\" juga dipakai untuk menamai fenomena pembentukan ice volcano (gunung api es) dan mud volcano (gunung api lumpur). Gunung api es biasa terjadi di daerah garis lintang tinggi yang mempunyai musim dingin bersalju. Gunung berapi terdapat di seluruh dunia, tetapi lokasi gunung berapi yang paling dikenali adalah gunung berapi yang berada di sepanjang busur Cincin Api Pasifik (Pacific Ring of Fire). Busur Cincin Api Pasifik merupakan garis bergeseknya antara dua lempengan tektonik dan lebih, dimana Lempeng Pasifik saling bergesek dengan lempeng-lempeng tetangganya. Gunung berapi dapat dijumpai dalam beberapa bentuk sepanjang masa hidupnya. Gunung berapi yang aktif mungkin berubah fase menjadi separuh aktif, istirahat, sebelum akhirnya menjadi tidak aktif atau mati. Namun gunung berapi mampu istirahat dalam waktu yang sangat lama, lebih dari ribuan tahun sebelum berubah menjadi aktif kembali. Letusan gunung berapi terjadi apabila magma naik melintasi kerak bumi dan muncul di atas permukaan. Apabila gunung berapi meletus, magma yang terkandung di dalam kamar magma di bawah gunung berapi meletus keluar sebagai lava, dimana lava ini dapat berubah menjadi lahar setelah mengalir dan bercampur dengan material-material di permukaan bumi. Selain dari aliran lava, kehancuran yang disebabkan oleh letusan gunung berapi. Ilmu yang mempelajari gunung berapi dinamakan Vulkanologi, dimana ilmu ini mempelajari letusan gunung berapi untuk tujuan memperkirakan kemungkinan letusan yang bisa terjadi dari suatu gunung berapi, sehingga dampak negatif letusan gunung berapi dapat ditekan. Wilayah pembentukan Gunung berapi di Bumi terbentuk dari aktivitas lempeng tektonik di kerak yang saling bergesekan dan menekan satu sama lain. Oleh karenanya gunung berapi banyak ditemukan dekat dengan perbatasan lempeng tektonik. Secara geologis, Wilayah dimana gunung berapi terbentuk dibagi tiga, yaitu: Batas divergen antar lempeng Apabila kedua lempeng tektonik bergerak saling menjauhi satu sama lain, maka",
+          "title": "Gunung berapi",
+          "url": "https://id.wikipedia.org/wiki/Gunung%20berapi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 6.031,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    }
+  ],
+  "implementation_sha256": "e6450bcc7e04bb70bc730bfe05b64f919689bfaf91b65aa2faf1589eec9f2d63",
+  "config_sha256": "c1f3631f74c4fc8aff07fc22455f0731b1e6107dab282ea71d2f0486476f601b",
+  "review_scope": "Results await explicit semantic review; no phrase-matching fact score.",
+  "candidate_synthesizer": "v12",
+  "total_dataset_items": 120,
+  "selected_items": 120,
+  "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+  "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+}

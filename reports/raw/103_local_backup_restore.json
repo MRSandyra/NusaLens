@@ -1,0 +1,119 @@
+{
+  "scope": "Consistent pg17 snapshot, authenticated encryption and full restore on the same local cluster into a newly created database. Not cross-host disaster recovery or retained backup/key management.",
+  "identity": {
+    "portable_source_sha256": "eb0c109101ac1428346e5696d516849be6d31a60d5f2965ac1b6fcaf6b97aa6e",
+    "settings_sha256": "7eb61f55be3263c0470817f91235c32101b9cbd2a3fe1b1f2c9db50514556a58",
+    "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+    "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+  },
+  "migrations_sha256": "af8df3e2e769ce5c78356a9570c6986cb9d427385c0cc224f7ca6626fcef4764",
+  "budgets": {
+    "restore_and_verification_max_s": 300,
+    "snapshot_row_loss_allowed": 0
+  },
+  "checks": {
+    "authenticated_decryption_matches_original_dump": true,
+    "tampered_backup_rejected": true,
+    "restored_indicator_query_correct": true,
+    "all_public_table_rows_and_values_match_snapshot": true,
+    "all_restored_indexes_valid": true,
+    "restore_within_local_budget": true,
+    "only_temporary_restore_database_removed": true,
+    "temporary_backup_files_removed": true,
+    "application_source_unchanged": true
+  },
+  "public_production_gate": "NOT_MET",
+  "source_manifest": {
+    "tables": {
+      "chunks": {
+        "rows": 41297,
+        "all_rows_multiset_md5": "48978ee2eb894f7ae0fcd90e41d6339b"
+      },
+      "dim_country": {
+        "rows": 16,
+        "all_rows_multiset_md5": "6dbf7eda5642dfb5744ab138c196a4b4"
+      },
+      "dim_dataset": {
+        "rows": 0,
+        "all_rows_multiset_md5": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "dim_indicator": {
+        "rows": 53,
+        "all_rows_multiset_md5": "49a35c28dfc1fdac2b22fcfe71d27640"
+      },
+      "documents": {
+        "rows": 15000,
+        "all_rows_multiset_md5": "3056904413f439299c7cdd129494d335"
+      },
+      "eval_run": {
+        "rows": 10,
+        "all_rows_multiset_md5": "27dd2246cacef2754bda2db5a22d11c0"
+      },
+      "fact_indicator": {
+        "rows": 38216,
+        "all_rows_multiset_md5": "dbcdbecafe8fa1a2a332b561a36d7db6"
+      },
+      "query_log": {
+        "rows": 648,
+        "all_rows_multiset_md5": "6e9e934b6ca17e1f92d448e5cb30f31d"
+      },
+      "schema_migrations": {
+        "rows": 8,
+        "all_rows_multiset_md5": "0b6ed8019eaf238a1bf591c63831ffd2"
+      }
+    },
+    "indexes": {
+      "total": 15,
+      "valid": 15
+    }
+  },
+  "dump_s": 10.891,
+  "dump_bytes": 342626096,
+  "encrypted_sha256": "41980698ef4f08eda4bea9259b7d3c568b466c715dc1f843d182d298bd240a2b",
+  "restored_manifest": {
+    "tables": {
+      "chunks": {
+        "rows": 41297,
+        "all_rows_multiset_md5": "48978ee2eb894f7ae0fcd90e41d6339b"
+      },
+      "dim_country": {
+        "rows": 16,
+        "all_rows_multiset_md5": "6dbf7eda5642dfb5744ab138c196a4b4"
+      },
+      "dim_dataset": {
+        "rows": 0,
+        "all_rows_multiset_md5": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      "dim_indicator": {
+        "rows": 53,
+        "all_rows_multiset_md5": "49a35c28dfc1fdac2b22fcfe71d27640"
+      },
+      "documents": {
+        "rows": 15000,
+        "all_rows_multiset_md5": "3056904413f439299c7cdd129494d335"
+      },
+      "eval_run": {
+        "rows": 10,
+        "all_rows_multiset_md5": "27dd2246cacef2754bda2db5a22d11c0"
+      },
+      "fact_indicator": {
+        "rows": 38216,
+        "all_rows_multiset_md5": "dbcdbecafe8fa1a2a332b561a36d7db6"
+      },
+      "query_log": {
+        "rows": 648,
+        "all_rows_multiset_md5": "6e9e934b6ca17e1f92d448e5cb30f31d"
+      },
+      "schema_migrations": {
+        "rows": 8,
+        "all_rows_multiset_md5": "0b6ed8019eaf238a1bf591c63831ffd2"
+      }
+    },
+    "indexes": {
+      "total": 15,
+      "valid": 15
+    }
+  },
+  "restore_and_verification_s": 55.187,
+  "local_backup_restore_gate": "PASS"
+}

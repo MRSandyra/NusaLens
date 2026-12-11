@@ -1,0 +1,31 @@
+{
+  "version": "local-operations-v5",
+  "scope": "User-approved 6 GiB API RSS profile, two active FP32 jobs and three queued. Five concurrent users retain a strict 30-second completion deadline. Eight offered clients test degraded overload protection, separately from the five-user SLO.",
+  "soak_seconds": 600,
+  "arrival_interval_seconds": 10,
+  "concurrency_levels": [
+    2,
+    4,
+    8
+  ],
+  "burst_rounds": 3,
+  "target_concurrent_users": 5,
+  "target_user_deadline_seconds": 30,
+  "target_waves": 3,
+  "warmup_max_seconds": 60,
+  "successful_request_p95_max_seconds": 30,
+  "busy_response_p95_max_seconds": 2,
+  "recovery_max_seconds": 60,
+  "dependency_failure_max_seconds": 15,
+  "api_rss_max_mib": 6144,
+  "retained_rss_growth_max_mib": 256,
+  "unexpected_http_errors_allowed": 0,
+  "nominal_rejections_allowed": 0,
+  "rate_limit_per_minute": 30,
+  "rate_window_wait_seconds": 62,
+  "memory_budget_authority": "User explicitly approved up to 6 GiB for the API process; earlier 4 GiB failures are preserved and are not reclassified as passing.",
+  "queue_wait_seconds": 24,
+  "queue_expiry_response_max_seconds": 26,
+  "overload_completion_max_seconds": 54,
+  "overload_budget_reason": "Prospectively distinguish immediate capacity_full (<=2s) from queue_wait_expired (24s wait +2s response margin). Accepted overload completion budget is nominal30 + bounded queue24 =54s. Earlier undifferentiated-overload failures remain preserved; they are not retrospectively rescored."
+}

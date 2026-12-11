@@ -1,0 +1,1306 @@
+{
+  "identity": {
+    "portable_source_sha256": "766953b432e07aa9dff65ba7775e53175a5146ea36e55ede4760176bda33800e",
+    "settings_sha256": "7eb61f55be3263c0470817f91235c32101b9cbd2a3fe1b1f2c9db50514556a58",
+    "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+    "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+  },
+  "protocol_sha256": "c32fe1447cd98fe57a7abaf7098097922860eb319027e3b19b1a54addb6487ca",
+  "budgets": {
+    "version": "local-operations-v1",
+    "scope": "Single-process loopback API with real local database and models; provisional laboratory budgets, not a public traffic SLO.",
+    "soak_seconds": 600,
+    "arrival_interval_seconds": 10,
+    "concurrency_levels": [
+      2,
+      4,
+      8
+    ],
+    "burst_rounds": 3,
+    "target_concurrent_users": 5,
+    "target_user_deadline_seconds": 30,
+    "target_waves": 3,
+    "warmup_max_seconds": 60,
+    "successful_request_p95_max_seconds": 30,
+    "busy_response_p95_max_seconds": 2,
+    "recovery_max_seconds": 60,
+    "dependency_failure_max_seconds": 15,
+    "api_rss_max_mib": 4096,
+    "retained_rss_growth_max_mib": 256,
+    "unexpected_http_errors_allowed": 0,
+    "nominal_rejections_allowed": 0,
+    "rate_limit_per_minute": 30,
+    "rate_window_wait_seconds": 62
+  },
+  "scope": "Real loopback capacity, prebuilt thread-safe HTTP client, one active job and four queued, preloaded models. No response cache or mocked inference.",
+  "reason_for_repetition": "The earlier generator constructed a fresh SSL context in each timed request, introducing concurrent client initialization overhead. Original failed measurements are preserved in 100_local_operations.json.",
+  "cleanup": {
+    "owned_api_and_proxies_stopped": true,
+    "temporary_roles_removed": true
+  },
+  "phases": {
+    "warmup": {
+      "passed": true,
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 414.2941000027349,
+            "retrieve_ms": 57.62919999688165,
+            "rerank_ms": 2444.5450000057463,
+            "generate_ms": 2579.958700000134
+          },
+          "correct": true,
+          "elapsed_s": 5.985
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 9.850500005995855,
+            "text2sql_ms": 64.52290000015637
+          },
+          "correct": true,
+          "elapsed_s": 0.109
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "stages": {
+            "route_ms": 0.6770000036340207,
+            "sql_and_retrieval_concurrent_ms": 2471.718000000692,
+            "retrieve_ms": 41.768400005821604,
+            "rerank_ms": 2414.4369999994524,
+            "generate_ms": 529.1587000028812
+          },
+          "correct": true,
+          "elapsed_s": 3.484
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "stages": {
+            "route_ms": 284.0552999987267,
+            "retrieve_ms": 89.79059999546735,
+            "rerank_ms": 2357.3790000009467,
+            "generate_ms": 748.8464999987627
+          },
+          "correct": true,
+          "elapsed_s": 3.938
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "stages": {
+            "route_ms": 0.2142000012099743
+          },
+          "correct": true,
+          "elapsed_s": 0.047
+        }
+      ]
+    },
+    "five_mixed": {
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 523.5854999991716,
+            "retrieve_ms": 636.4261000053375,
+            "rerank_ms": 2981.1860999980127,
+            "generate_ms": 828.5491999995429
+          },
+          "correct": true,
+          "elapsed_s": 7.656,
+          "wave": 1
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 1.0811999964062124,
+            "text2sql_ms": 422.6146000000881
+          },
+          "correct": true,
+          "elapsed_s": 1.843,
+          "wave": 1
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "stages": {
+            "route_ms": 10.408800000732299,
+            "sql_and_retrieval_concurrent_ms": 2445.158900001843,
+            "retrieve_ms": 34.445599994796794,
+            "rerank_ms": 2393.2906999980332,
+            "generate_ms": 596.9356999994488
+          },
+          "correct": true,
+          "elapsed_s": 11.172,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 404.1039000003366,
+            "retrieve_ms": 37.58749999542488,
+            "rerank_ms": 2388.050399997155,
+            "generate_ms": 733.6317000008421
+          },
+          "correct": true,
+          "elapsed_s": 15.203,
+          "wave": 1
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 10.146399996301625,
+            "text2sql_ms": 737.008700001752
+          },
+          "correct": true,
+          "elapsed_s": 1.172,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 732.6573000027565,
+            "retrieve_ms": 2147.1531000061077,
+            "rerank_ms": 4438.979099999415,
+            "generate_ms": 881.316599996353
+          },
+          "correct": true,
+          "elapsed_s": 9.453,
+          "wave": 2
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 1.4181000005919486,
+            "text2sql_ms": 34.88569999899482
+          },
+          "correct": true,
+          "elapsed_s": 15.469,
+          "wave": 2
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "stages": {
+            "route_ms": 0.6825000018579885,
+            "sql_and_retrieval_concurrent_ms": 3743.3608999999706,
+            "retrieve_ms": 715.3171999962069,
+            "rerank_ms": 2935.8446999976877,
+            "generate_ms": 706.2364000012167
+          },
+          "correct": true,
+          "elapsed_s": 15.39,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 407.23070000240114,
+            "retrieve_ms": 33.26799999922514,
+            "rerank_ms": 2410.8173999993596,
+            "generate_ms": 582.9195000042091
+          },
+          "correct": true,
+          "elapsed_s": 19.39,
+          "wave": 2
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 13.930699999036733,
+            "text2sql_ms": 382.6102999955765
+          },
+          "correct": true,
+          "elapsed_s": 10.156,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 407.870200004254,
+            "retrieve_ms": 32.25389999715844,
+            "rerank_ms": 2386.5081000039936,
+            "generate_ms": 689.308599998185
+          },
+          "correct": true,
+          "elapsed_s": 4.141,
+          "wave": 3
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 1.3504999951692298,
+            "text2sql_ms": 60.76220000250032
+          },
+          "correct": true,
+          "elapsed_s": 11.797,
+          "wave": 3
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "stages": {
+            "route_ms": 10.068000003229827,
+            "sql_and_retrieval_concurrent_ms": 2445.890499999223,
+            "retrieve_ms": 47.16320000443375,
+            "rerank_ms": 2382.6450999986264,
+            "generate_ms": 608.0766999948537
+          },
+          "correct": true,
+          "elapsed_s": 11.672,
+          "wave": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 442.6935000010417,
+            "retrieve_ms": 38.34820000338368,
+            "rerank_ms": 2401.8673000027775,
+            "generate_ms": 640.4349000004004
+          },
+          "correct": true,
+          "elapsed_s": 8.141,
+          "wave": 3
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "stages": {
+            "route_ms": 9.711300001072232,
+            "text2sql_ms": 60.30549999559298
+          },
+          "correct": true,
+          "elapsed_s": 0.11,
+          "wave": 3
+        }
+      ],
+      "summary": {
+        "requests": 15,
+        "http_counts": {
+          "200": 15
+        },
+        "correct_200": 15,
+        "success_p50_s": 10.156,
+        "success_p95_s": 19.39,
+        "busy_p95_s": null,
+        "by_case": {
+          "DOC": {
+            "count": 6,
+            "p95_s": 19.39
+          },
+          "SQL": {
+            "count": 6,
+            "p95_s": 15.469
+          },
+          "HYBRID": {
+            "count": 3,
+            "p95_s": 15.39
+          }
+        }
+      },
+      "passed": true
+    },
+    "five_document": {
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 626.0557999994489,
+            "retrieve_ms": 1709.2095000043628,
+            "rerank_ms": 3868.1606000027386,
+            "generate_ms": 864.1562999982852
+          },
+          "correct": true,
+          "elapsed_s": 19.891,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 581.9741999948747,
+            "retrieve_ms": 748.8385000033304,
+            "rerank_ms": 2902.249299993855,
+            "generate_ms": 631.1810999977752
+          },
+          "correct": true,
+          "elapsed_s": 25.563,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 24.0,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 24.0,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 670.3774999987218,
+            "retrieve_ms": 3400.4003000009106,
+            "rerank_ms": 5677.247899999202,
+            "generate_ms": 787.1311000053538
+          },
+          "correct": true,
+          "elapsed_s": 11.813,
+          "wave": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 411.94930000347085,
+            "retrieve_ms": 34.2605999976513,
+            "rerank_ms": 2377.1458999981405,
+            "generate_ms": 617.1209000021918
+          },
+          "correct": true,
+          "elapsed_s": 7.781,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 413.9169000045513,
+            "retrieve_ms": 40.7437999965623,
+            "rerank_ms": 2390.8748000030755,
+            "generate_ms": 605.5194000000483
+          },
+          "correct": true,
+          "elapsed_s": 15.594,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 414.8860000059358,
+            "retrieve_ms": 38.39299999526702,
+            "rerank_ms": 2381.347900001856,
+            "generate_ms": 662.2092999969027
+          },
+          "correct": true,
+          "elapsed_s": 19.594,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 408.7662999954773,
+            "retrieve_ms": 39.593800000147894,
+            "rerank_ms": 2373.614700001781,
+            "generate_ms": 582.1149000039441
+          },
+          "correct": true,
+          "elapsed_s": 11.672,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 411.26079999958165,
+            "retrieve_ms": 36.02679999312386,
+            "rerank_ms": 2354.0124999999534,
+            "generate_ms": 594.0368000010494
+          },
+          "correct": true,
+          "elapsed_s": 3.875,
+          "wave": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 619.3272000018624,
+            "retrieve_ms": 2466.539400003967,
+            "rerank_ms": 4994.053700000222,
+            "generate_ms": 1004.6519999959855
+          },
+          "correct": true,
+          "elapsed_s": 10.109,
+          "wave": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 525.5202000043937,
+            "retrieve_ms": 730.3801000016392,
+            "rerank_ms": 3219.3467000033706,
+            "generate_ms": 633.8781999947969
+          },
+          "correct": true,
+          "elapsed_s": 23.343,
+          "wave": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 417.888199997833,
+            "retrieve_ms": 40.174299996579066,
+            "rerank_ms": 2381.217000001925,
+            "generate_ms": 590.6033999999636
+          },
+          "correct": true,
+          "elapsed_s": 27.281,
+          "wave": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 24.031,
+          "wave": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 639.6840999950655,
+            "retrieve_ms": 1204.7478000022238,
+            "rerank_ms": 3756.8012999981875,
+            "generate_ms": 657.7347999991616
+          },
+          "correct": true,
+          "elapsed_s": 17.406,
+          "wave": 3
+        }
+      ],
+      "summary": {
+        "requests": 15,
+        "http_counts": {
+          "200": 12,
+          "503": 3
+        },
+        "correct_200": 12,
+        "success_p50_s": 16.5,
+        "success_p95_s": 27.281,
+        "busy_p95_s": 24.031,
+        "by_case": {
+          "DOC": {
+            "count": 12,
+            "p95_s": 27.281
+          }
+        }
+      },
+      "passed": false
+    },
+    "bursts": {
+      "summary": {
+        "requests": 42,
+        "http_counts": {
+          "200": 30,
+          "503": 12
+        },
+        "correct_200": 30,
+        "success_p50_s": 12.203,
+        "success_p95_s": 25.0,
+        "busy_p95_s": 24.031,
+        "by_case": {
+          "DOC": {
+            "count": 30,
+            "p95_s": 25.0
+          }
+        }
+      },
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 434.48699999862583,
+            "retrieve_ms": 36.94800000812393,
+            "rerank_ms": 2387.8295000031358,
+            "generate_ms": 660.3845999998157
+          },
+          "correct": true,
+          "elapsed_s": 7.906,
+          "concurrency": 2,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 410.074599996733,
+            "retrieve_ms": 40.19530000368832,
+            "rerank_ms": 2385.018200002378,
+            "generate_ms": 602.8737000015099
+          },
+          "correct": true,
+          "elapsed_s": 3.906,
+          "concurrency": 2,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 410.46210000058636,
+            "retrieve_ms": 40.351299998292234,
+            "rerank_ms": 2401.7607999994652,
+            "generate_ms": 628.9896999951452
+          },
+          "correct": true,
+          "elapsed_s": 7.844,
+          "concurrency": 2,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 416.5807000026689,
+            "retrieve_ms": 39.237600001797546,
+            "rerank_ms": 2354.181000002427,
+            "generate_ms": 584.5069999995758
+          },
+          "correct": true,
+          "elapsed_s": 3.891,
+          "concurrency": 2,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 413.35999999864725,
+            "retrieve_ms": 43.53570000239415,
+            "rerank_ms": 2401.126099997782,
+            "generate_ms": 667.9187999980059
+          },
+          "correct": true,
+          "elapsed_s": 4.0,
+          "concurrency": 2,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 417.21899999538437,
+            "retrieve_ms": 39.743899993482046,
+            "rerank_ms": 2386.9790000026114,
+            "generate_ms": 556.5223000012338
+          },
+          "correct": true,
+          "elapsed_s": 7.875,
+          "concurrency": 2,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 623.1464999946184,
+            "retrieve_ms": 670.7439999954659,
+            "rerank_ms": 3112.3841000007815,
+            "generate_ms": 684.8430000027292
+          },
+          "correct": true,
+          "elapsed_s": 13.172,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 416.07870000007097,
+            "retrieve_ms": 37.33759999886388,
+            "rerank_ms": 2375.1741999949445,
+            "generate_ms": 543.9360999953351
+          },
+          "correct": true,
+          "elapsed_s": 21.0,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 412.09770000568824,
+            "retrieve_ms": 39.04569999576779,
+            "rerank_ms": 2409.678399999393,
+            "generate_ms": 611.689799996384
+          },
+          "correct": true,
+          "elapsed_s": 17.156,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 550.3418000007514,
+            "retrieve_ms": 724.3830999941565,
+            "rerank_ms": 3799.142200005008,
+            "generate_ms": 641.5706999978283
+          },
+          "correct": true,
+          "elapsed_s": 7.25,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 412.6698999971268,
+            "retrieve_ms": 39.30900000705151,
+            "rerank_ms": 2381.5414999990026,
+            "generate_ms": 567.6705000005313
+          },
+          "correct": true,
+          "elapsed_s": 7.781,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 415.0184999962221,
+            "retrieve_ms": 39.87349999806611,
+            "rerank_ms": 2388.3014999955776,
+            "generate_ms": 614.3596999972942
+          },
+          "correct": true,
+          "elapsed_s": 11.75,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 414.22030000103405,
+            "retrieve_ms": 41.7031999968458,
+            "rerank_ms": 2386.8806999962544,
+            "generate_ms": 678.6616000026697
+          },
+          "correct": true,
+          "elapsed_s": 15.765,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 415.7970000014757,
+            "retrieve_ms": 36.433599998417776,
+            "rerank_ms": 2367.1633999983897,
+            "generate_ms": 619.318299999577
+          },
+          "correct": true,
+          "elapsed_s": 3.906,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 584.8668000035104,
+            "retrieve_ms": 686.1618999973871,
+            "rerank_ms": 3022.7479999957723,
+            "generate_ms": 669.8959999994258
+          },
+          "correct": true,
+          "elapsed_s": 13.688,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 422.51219999889145,
+            "retrieve_ms": 36.073299997951835,
+            "rerank_ms": 2421.4835000020685,
+            "generate_ms": 583.9597000012873
+          },
+          "correct": true,
+          "elapsed_s": 21.61,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 418.9750000005006,
+            "retrieve_ms": 41.742100002011284,
+            "rerank_ms": 2408.3094999950845,
+            "generate_ms": 621.5074000065215
+          },
+          "correct": true,
+          "elapsed_s": 17.657,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 634.9603000053321,
+            "retrieve_ms": 1200.9617000003345,
+            "rerank_ms": 4166.906300000846,
+            "generate_ms": 694.6861000033095
+          },
+          "correct": true,
+          "elapsed_s": 7.86,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 409.43089999927906,
+            "retrieve_ms": 58.198700004140846,
+            "rerank_ms": 2421.360899999854,
+            "generate_ms": 668.127299999469
+          },
+          "correct": true,
+          "elapsed_s": 4.062,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 412.7260000022943,
+            "retrieve_ms": 38.29309999855468,
+            "rerank_ms": 2415.3469000011683,
+            "generate_ms": 673.0773000017507
+          },
+          "correct": true,
+          "elapsed_s": 20.078,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 411.95190000144066,
+            "retrieve_ms": 40.92920000402955,
+            "rerank_ms": 2398.428899999999,
+            "generate_ms": 554.0970000001835
+          },
+          "correct": true,
+          "elapsed_s": 11.984,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 411.1412999991444,
+            "retrieve_ms": 41.61379999277415,
+            "rerank_ms": 2393.8540000017383,
+            "generate_ms": 731.0622999939369
+          },
+          "correct": true,
+          "elapsed_s": 16.062,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 410.55799999594456,
+            "retrieve_ms": 37.65370000473922,
+            "rerank_ms": 2410.5093000034685,
+            "generate_ms": 668.1898000024376
+          },
+          "correct": true,
+          "elapsed_s": 8.062,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 583.1781999950181,
+            "retrieve_ms": 1702.8444000025047,
+            "rerank_ms": 3992.1925000016927,
+            "generate_ms": 852.8449000004912
+          },
+          "correct": true,
+          "elapsed_s": 19.062,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.016,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 24.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 563.2972000021255,
+            "retrieve_ms": 793.2880999942427,
+            "rerank_ms": 3183.0205999940517,
+            "generate_ms": 644.6317000009003
+          },
+          "correct": true,
+          "elapsed_s": 25.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 24.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 681.5253999957349,
+            "retrieve_ms": 3339.1319000074873,
+            "rerank_ms": 4539.867300001788,
+            "generate_ms": 963.7100000036298
+          },
+          "correct": true,
+          "elapsed_s": 10.859,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 410.23370000038994,
+            "retrieve_ms": 35.36230000463547,
+            "rerank_ms": 2422.8425999972387,
+            "generate_ms": 639.6021999971708
+          },
+          "correct": true,
+          "elapsed_s": 27.906,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 578.9437999992515,
+            "retrieve_ms": 1293.2256999993115,
+            "rerank_ms": 4123.843000001216,
+            "generate_ms": 652.3300999979256
+          },
+          "correct": true,
+          "elapsed_s": 19.984,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 417.05170000204816,
+            "retrieve_ms": 39.05650000524474,
+            "rerank_ms": 2400.2344999971683,
+            "generate_ms": 598.931000000448
+          },
+          "correct": true,
+          "elapsed_s": 23.906,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 24.031,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "route": null,
+          "status": null,
+          "stages": {},
+          "correct": false,
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "stages": {
+            "route_ms": 753.0329000001075,
+            "retrieve_ms": 3364.9698000081116,
+            "rerank_ms": 5975.984899996547,
+            "generate_ms": 863.4458000015002
+          },
+          "correct": true,
+          "elapsed_s": 12.422,
+          "concurrency": 8,
+          "round": 3
+        }
+      ],
+      "passed": false
+    }
+  },
+  "public_production_gate": "NOT_MET",
+  "overall_p95_s": 25.0,
+  "source_unchanged": true,
+  "capacity_gate": "NOT_MET"
+}

@@ -9,6 +9,7 @@ User=nusalens
 Group=nusalens
 WorkingDirectory=/opt/nusalens
 EnvironmentFile=/etc/nusalens/api.env
+Environment=API_MAX_CONCURRENT=2 API_MAX_QUEUED=3 API_QUEUE_WAIT_S=24 API_PRELOAD_MODELS=true CPU_INFERENCE_THREADS=4 RERANKER_BATCH_SIZE=15
 ExecStart=/opt/nusalens/.venv/bin/uvicorn nusalens.api.app:app --host 127.0.0.1 --port 8000 --workers 1 --no-access-log --timeout-keep-alive 5
 Restart=on-failure
 RestartSec=5

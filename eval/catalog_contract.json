@@ -1,0 +1,139 @@
+{
+  "countries": [
+    {
+      "iso3": "AUS",
+      "name": "Australia",
+      "english": "Australia"
+    },
+    {
+      "iso3": "BRN",
+      "name": "Brunei Darussalam",
+      "english": "Brunei Darussalam"
+    },
+    {
+      "iso3": "CHN",
+      "name": "Tiongkok",
+      "english": "China"
+    },
+    {
+      "iso3": "IDN",
+      "name": "Indonesia",
+      "english": "Indonesia"
+    },
+    {
+      "iso3": "IND",
+      "name": "India",
+      "english": "India"
+    },
+    {
+      "iso3": "JPN",
+      "name": "Jepang",
+      "english": "Japan"
+    },
+    {
+      "iso3": "KHM",
+      "name": "Kamboja",
+      "english": "Cambodia"
+    },
+    {
+      "iso3": "KOR",
+      "name": "Korea Selatan",
+      "english": "Korea, Rep."
+    },
+    {
+      "iso3": "LAO",
+      "name": "Laos",
+      "english": "Laos"
+    },
+    {
+      "iso3": "MMR",
+      "name": "Myanmar",
+      "english": "Myanmar"
+    },
+    {
+      "iso3": "MYS",
+      "name": "Malaysia",
+      "english": "Malaysia"
+    },
+    {
+      "iso3": "NZL",
+      "name": "Selandia Baru",
+      "english": "New Zealand"
+    },
+    {
+      "iso3": "PHL",
+      "name": "Philippines",
+      "english": "Philippines"
+    },
+    {
+      "iso3": "SGP",
+      "name": "Singapore",
+      "english": "Singapore"
+    },
+    {
+      "iso3": "THA",
+      "name": "Thailand",
+      "english": "Thailand"
+    },
+    {
+      "iso3": "VNM",
+      "name": "Vietnam",
+      "english": "Vietnam"
+    }
+  ],
+  "indicators": {
+    "AG.LND.FRST.ZS": "Forest area (% of land area)",
+    "AG.LND.TOTL.K2": "Land area (sq. km)",
+    "AG.PRD.FOOD.XD": "Food production index (2014-2016 = 100)",
+    "AG.YLD.CREL.KG": "Cereal yield (kg per hectare)",
+    "BX.KLT.DINV.WD.GD.ZS": "Foreign direct investment, net inflows (% of GDP)",
+    "CM.MKT.LCAP.GD.ZS": "Market capitalization of listed domestic companies (% of GDP)",
+    "CM.MKT.TRAD.GD.ZS": "Stocks traded, total value (% of GDP)",
+    "EG.ELC.ACCS.ZS": "Access to electricity (% of population)",
+    "EG.FEC.RNEW.ZS": "Renewable energy consumption (% of total final energy consumption)",
+    "EG.USE.PCAP.KG.OE": "Energy use (kg of oil equivalent per capita)",
+    "EN.ATM.PM25.MC.M3": "PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)",
+    "EN.POP.DNST": "Population density (people per sq. km of land area)",
+    "ER.H2O.FWTL.ZS": "Annual freshwater withdrawals, total (% of internal resources)",
+    "FP.CPI.TOTL": "Consumer price index (2010 = 100)",
+    "FP.CPI.TOTL.ZG": "Inflation, consumer prices (annual %)",
+    "FR.INR.RINR": "Real interest rate (%)",
+    "FS.AST.PRVT.GD.ZS": "Domestic credit to private sector (% of GDP)",
+    "GC.DOD.TOTL.GD.ZS": "Central government debt, total (% of GDP)",
+    "GC.TAX.TOTL.GD.ZS": "Tax revenue (% of GDP)",
+    "IS.AIR.PSGR": "Air transport, passengers carried",
+    "IT.NET.USER.ZS": "Individuals using the Internet (% of population)",
+    "NE.CON.PRVT.ZS": "Households and NPISHs final consumption expenditure (% of GDP)",
+    "NE.EXP.GNFS.CD": "Exports of goods and services (current US$)",
+    "NE.GDI.TOTL.ZS": "Gross capital formation (% of GDP)",
+    "NE.IMP.GNFS.CD": "Imports of goods and services (current US$)",
+    "NE.TRD.GNFS.ZS": "Trade (% of GDP)",
+    "NV.AGR.TOTL.ZS": "Agriculture, forestry, and fishing, value added (% of GDP)",
+    "NV.IND.TOTL.ZS": "Industry (including construction), value added (% of GDP)",
+    "NV.SRV.TOTL.ZS": "Services, value added (% of GDP)",
+    "NY.GDP.DEFL.ZS": "GDP deflator (base year varies by country)",
+    "NY.GDP.MKTP.KD.ZG": "GDP growth (annual %)",
+    "NY.GDP.PCAP.CD": "GDP per capita (current US$)",
+    "NY.GDP.PCAP.KD.ZG": "GDP per capita growth (annual %)",
+    "SE.PRM.ENRR": "School enrollment, primary (% gross)",
+    "SE.SEC.ENRR": "School enrollment, secondary (% gross)",
+    "SE.TER.ENRR": "School enrollment, tertiary (% gross)",
+    "SH.DYN.MORT": "Mortality rate, under-5 (per 1,000 live births)",
+    "SH.IMM.IBCG": "Immunization, BCG (% of one-year-old children)",
+    "SH.STA.MMRT": "Maternal mortality ratio (modeled estimate, per 100,000 live births)",
+    "SH.XPD.GHED.PC.CD": "Domestic general government health expenditure per capita (current US$)",
+    "SI.POV.DDAY": "Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)",
+    "SI.POV.GINI": "Gini index",
+    "SL.AGR.EMPL.ZS": "Employment in agriculture (% of total employment) (modeled ILO estimate)",
+    "SL.IND.EMPL.ZS": "Employment in industry (% of total employment) (modeled ILO estimate)",
+    "SL.SRV.EMPL.ZS": "Employment in services (% of total employment) (modeled ILO estimate)",
+    "SL.UEM.TOTL.ZS": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+    "SP.ADO.TFRT": "Adolescent fertility rate (births per 1,000 women ages 15-19)",
+    "SP.DYN.IMRT.IN": "Mortality rate, infant (per 1,000 live births)",
+    "SP.DYN.LE00.IN": "Life expectancy at birth, total (years)",
+    "SP.DYN.TFRT.IN": "Fertility rate, total (births per woman)",
+    "SP.POP.GROW": "Population growth (annual %)",
+    "SP.POP.TOTL": "Population, total",
+    "SP.URB.TOTL.IN.ZS": "Urban population (% of total population)"
+  }
+}

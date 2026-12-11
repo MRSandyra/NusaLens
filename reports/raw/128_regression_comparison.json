@@ -1,0 +1,21 @@
+{
+  "purpose": "Manual review aid. No semantic, factual or human-acceptance labels are inferred.",
+  "cohorts": [
+    {
+      "old_run": "88_v12_release_benchmark.json",
+      "new_run": "105_release_after_queue.json",
+      "new_raw_sha256": "fead216e9765a6f3478552f58fdaf162c8be1a5e5cbc0036dd5106c9800bc500",
+      "questions": 120,
+      "identical_answer_and_evidence_rows": 120,
+      "differences": []
+    },
+    {
+      "old_run": "89_v12_confirmation.json",
+      "new_run": "106_confirmation_after_queue.json",
+      "new_raw_sha256": "38dd16ba9849708fa7fed6743334a51770984b7788680eab0e724234ce30b003",
+      "questions": 40,
+      "identical_answer_and_evidence_rows": 40,
+      "differences": []
+    }
+  ]
+}

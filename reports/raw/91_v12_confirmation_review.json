@@ -1,0 +1,199 @@
+{
+  "raw_sha256": "247190b6e1588d77c14211c64bc3c1fc09406400cb10eee75257b88b5be248db",
+  "dataset_sha256": "174136da914a63670ef281e918888e9b6dec2c864f4c8f667e52386f7250450f",
+  "reviewer": "Codex agent semantic review; not independent human or actual-user validation. Rerun after repairs is a regression check, not a blind holdout.",
+  "rows": [
+    {
+      "qid": "confirm-doc-01",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Electron's negative charge is explicit."
+    },
+    {
+      "qid": "confirm-doc-02",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Moon is explicitly Earth's natural satellite."
+    },
+    {
+      "qid": "confirm-doc-03",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes two hydrogen atoms and one oxygen atom."
+    },
+    {
+      "qid": "confirm-doc-04",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly identifies chemical bonds."
+    },
+    {
+      "qid": "confirm-doc-05",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Proton's positive charge is explicit."
+    },
+    {
+      "qid": "confirm-doc-06",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes protons/neutrons and the hydrogen-1 exception."
+    },
+    {
+      "qid": "confirm-doc-07",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes iron(III) oxide causing the red appearance."
+    },
+    {
+      "qid": "confirm-doc-08",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Explicitly identifies Saturn as the sixth planet."
+    },
+    {
+      "qid": "confirm-doc-09",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Now includes ice and dust and the separate frozen-dust/gas composition sentence."
+    },
+    {
+      "qid": "confirm-doc-10",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Uses Enzim evidence and explicitly states catalysis, faster reactions and no consumption."
+    },
+    {
+      "qid": "confirm-doc-11",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Anaerobic/no-oxygen condition is explicit."
+    },
+    {
+      "qid": "confirm-doc-12",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Positron is identified as the antiparticle."
+    },
+    {
+      "qid": "confirm-hybrid-1",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Negative charge is present; unavailable numeric data is correctly disclosed."
+    },
+    {
+      "qid": "confirm-hybrid-2",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Earth's natural satellite is explicit; numeric half is checked separately."
+    },
+    {
+      "qid": "confirm-hybrid-3",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Two hydrogen and one oxygen atom are explicit."
+    },
+    {
+      "qid": "confirm-hybrid-4",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Chemical bonding is explicit."
+    },
+    {
+      "qid": "confirm-hybrid-5",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Positive proton charge is explicit."
+    },
+    {
+      "qid": "confirm-hybrid-6",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes nucleus composition and hydrogen-1 exception."
+    },
+    {
+      "qid": "confirm-hybrid-7",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes iron(III) oxide and red appearance."
+    },
+    {
+      "qid": "confirm-hybrid-8",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Sixth-planet position is explicit."
+    },
+    {
+      "qid": "confirm-partial-1",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes ice, dust and frozen gas; unavailable school cost is disclosed."
+    },
+    {
+      "qid": "confirm-partial-2",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Includes enzyme catalysis without consumption; unavailable local cost remains flagged."
+    },
+    {
+      "qid": "confirm-partial-3",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "No-oxygen fermentation is returned; unavailable local cost remains flagged."
+    },
+    {
+      "qid": "confirm-partial-4",
+      "claim_present_and_supported": [
+        true
+      ],
+      "unsupported_material_claim_present": false,
+      "notes": "Positron is returned; unavailable local cost remains flagged."
+    }
+  ]
+}

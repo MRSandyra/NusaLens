@@ -230,6 +230,8 @@ def answer_question(params: AnswerQuestionParams) -> dict:
             "sql": result.sql,
             "confidence": result.confidence,
             "abstained": result.abstained,
+            "status": getattr(result, "status", "abstained" if result.abstained else "answered"),
+            "evidence_chunks": getattr(result, "evidence_chunks", []),
         }
     except Exception as exc:
         return _error(exc)

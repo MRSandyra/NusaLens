@@ -2,6 +2,7 @@ import time
 from dataclasses import dataclass
 
 from sentence_transformers import CrossEncoder
+from nusalens.config import settings
 
 from nusalens.retrieval.query_expand import expand_query, load_acronyms
 from nusalens.retrieval.search_dense import DenseSearcher
@@ -87,7 +88,7 @@ class HybridSearcher:
         if not to_rerank:
             return to_rerank[:k]
         pairs = [[query, h.text] for h in to_rerank]
-        scores = self.reranker.predict(pairs)
+        scores = self.reranker.predict(pairs, batch_size=settings.reranker_batch_size)
         reranked = sorted(
             zip(to_rerank, scores),
             key=lambda kv: kv[1],

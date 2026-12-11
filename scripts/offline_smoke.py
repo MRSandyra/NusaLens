@@ -33,6 +33,37 @@ EVIDENCE_PATHS = (
     ROOT / "reports" / "raw" / "51_public_completeness_v11.json",
     ROOT / "eval" / "public_v2_holdout.jsonl",
     ROOT / "eval" / "public_v2_holdout.meta.json",
+    ROOT / "eval/realistic_v1.jsonl",
+    ROOT / "eval/realistic_confirmation_v1.jsonl",
+    ROOT / "reports/raw/88_v12_release_benchmark.json",
+    ROOT / "reports/raw/89_v12_confirmation.json",
+    ROOT / "reports/raw/90_v12_release_review.json",
+    ROOT / "reports/raw/91_v12_confirmation_review.json",
+    ROOT / "reports/raw/93_full_suite_v12.xml",
+    ROOT / "reports/raw/72_local_public_contract.json",
+    ROOT / "reports/raw/73_v12_missing_evidence.json",
+    ROOT / "reports/raw/96_release_integrity.json",
+    ROOT / "eval/release_evidence_v12.json",
+    ROOT / "eval/local_operations_v1.json",
+    ROOT / "eval/local_operations_v2.json",
+    ROOT / "eval/local_operations_v3.json",
+    ROOT / "eval/local_operations_v4.json",
+    ROOT / "eval/local_operations_v5.json",
+    ROOT / "eval/local_operations_v5.json",
+    ROOT / "eval/user_acceptance_v1.json",
+    *(ROOT / path for path in (
+        "reports/raw/100_local_operations.json", "reports/raw/102_local_capacity.json",
+        "reports/raw/103_local_backup_restore.json", "reports/raw/104_user_acceptance_preparation.json",
+        "reports/raw/105_release_after_queue.json", "reports/raw/106_confirmation_after_queue.json",
+        "reports/raw/107_release_after_queue_review.json", "reports/raw/108_confirmation_after_queue_review.json",
+        "reports/raw/109_full_suite_after_queue.xml", "reports/raw/110_release_integrity.json",
+        "reports/raw/114_public_contract_after_queue.json")),
+    ROOT / "reports/raw/116_local_operations_after_recovery.json",
+    ROOT / "reports/raw/119_local_operations_bounded_batch.json",
+    ROOT / "reports/raw/123_local_operations_batch8_threads6.json",
+    ROOT / "reports/raw/125_local_operations_6gib_profile.json",
+    ROOT / "reports/raw/127_local_operations_nominal_overload.json",
+    ROOT / "reports/raw/127_local_operations_nominal_overload.json",
 )
 
 
@@ -58,6 +89,18 @@ def _check_cli_and_config() -> None:
         raise RuntimeError("application settings resolved an unexpected config directory")
     for role in ("router", "text2sql", "synthesizer", "judge"):
         version = active_version(role)
+        if role == "synthesizer" and version == "v12":
+            from nusalens.agents.synthesizer import synthesize
+            text = "Aksara adalah sistem simbol visual untuk mengungkapkan unsur bahasa."
+            # Offline smoke exercises extraction/contract only; real model behavior
+            # is measured separately in the stored end-to-end benchmark artifacts.
+            with patch("nusalens.agents.completeness.generate", return_value=json.dumps(
+                    {"supported": True, "quote": text})):
+                result = synthesize("Dalam artikel Aksara, Apa itu aksara?", [
+                    {"chunk_id": "wikipedia:Aksara_0", "text": text}])
+            if result.abstained or result.citations != ["wikipedia:Aksara_0"]:
+                raise RuntimeError("v12 extraction/verification contract failed")
+            continue
         if role == "synthesizer" and version in {"v7", "v8", "v11"}:
             from nusalens.agents.synthesizer import synthesize
 
@@ -87,6 +130,16 @@ def _check_recorded_evidence_is_read_only() -> dict:
     if exit_code != 0:
         raise RuntimeError(f"recorded-evidence verification exited {exit_code}")
     summary = json.loads(stdout.getvalue())
+    if summary.get('candidate') == 'v12':
+        if summary['measured_gate'] != 'PASS':
+            raise RuntimeError('current measured quality gate does not pass')
+        if summary.get('local_operations', {}).get('local_operations_gate') != 'PASS':
+            raise RuntimeError('current local operational evidence does not pass')
+        if summary['public_production_gate'] != 'NOT_MET':
+            raise RuntimeError('local benchmark evidence cannot certify a public deployment')
+        if {path: _sha256(path) for path in EVIDENCE_PATHS} != before:
+            raise RuntimeError('stored evaluation artifacts changed during verification')
+        return summary
     if summary.get('candidate') == 'v11':
         if summary['measured_gate'] != 'PASS' or summary['public_production_gate'] != 'NOT_MET':
             raise RuntimeError('current measured/public gate status differs from reviewed scope')
@@ -134,6 +187,13 @@ def main() -> int:
     _check_cli_and_config()
     summary = _check_recorded_evidence_is_read_only()
     _check_failure_states()
+    if summary.get('candidate') == 'v12':
+        print(json.dumps({'status': 'OK', 'scope': 'offline contracts and recorded-evidence checks',
+                          'semantic_source_claim_coverage': summary['semantic_source_claim_coverage'],
+                          'measured_quality_gate': summary['measured_gate'],
+                          'public_production_gate': summary['public_production_gate'],
+                          'artifacts_changed': False}, indent=2))
+        return 0
     if summary.get('candidate') == 'v11':
         print(json.dumps({'status':'OK', 'scope':'offline recorded-evidence and API handler checks',
                           'reference_phrase_coverage':summary['reference_phrase_coverage'],

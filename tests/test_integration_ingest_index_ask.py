@@ -135,5 +135,12 @@ def test_ask_answers_from_the_fixture_corpus():
         "Mendelsohn dan populasi?"
     )
     assert result.route == "DOC"
-    assert not result.abstained
+    # A conservative partial response is valid for an open-ended relationship
+    # question. Verify the facts and original evidence instead of requiring the
+    # system to claim semantic completeness for this fixture.
+    assert result.status in {"answered", "partial"}
+    assert mineral in result.summary
+    assert "Mendelsohn07" in result.summary
+    assert "100959" in result.summary
+    assert any(c["chunk_id"] == f"{FIXTURE_PREFIX}doc07_0" for c in result.evidence_chunks)
     assert any(c.startswith(f"{FIXTURE_PREFIX}doc07") for c in result.retrieved_chunk_ids)

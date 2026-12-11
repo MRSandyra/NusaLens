@@ -13,6 +13,9 @@ def normalized(value):
 
 
 def summarize(version='v11'):
+    if version == 'v12':
+        import runpy
+        return runpy.run_path(str(ROOT/'scripts/verify_v12_readiness.py'))['summarize']()
     dataset_path=ROOT/'eval/public_v2_holdout.jsonl'
     meta=json.loads((ROOT/'eval/public_v2_holdout.meta.json').read_text(encoding='utf-8'))
     if hashlib.sha256(dataset_path.read_bytes()).hexdigest()!=meta['dataset_sha256']:
@@ -92,7 +95,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--require-public-ready',action='store_true')
     parser.add_argument('--out',type=Path)
-    parser.add_argument('--version',choices=['v10','v11'],default='v11')
+    parser.add_argument('--version',choices=['v10','v11','v12'],default='v12')
     args=parser.parse_args()
     result=summarize(args.version)
     if args.out:

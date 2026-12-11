@@ -14,16 +14,23 @@ Linux installations use PyTorch CPU wheels. Windows retains the existing CUDA 12
 
 The reported Vercel build installs the Python 3.12 dependencies, then fails with a 1395.71 MB function bundle against the standard 500 MB Python limit. Excluding repository data does not remove required installed ML libraries.
 
-For a project eligible for Large Functions, open the Vercel project's Settings, then Environment Variables, and set:
+The user's actual dashboard rejects `VERCEL_SUPPORT_LARGE_FUNCTIONS` as invalid and presents its value as system-populated. The previously suggested variables must be removed from the pending form. Large Functions is described in Vercel's public documentation, but its availability and activation cannot be assumed for this project. Provider confirmation is needed before retrying that route. This workspace has not enabled it or established a working dashboard/CLI bypass.
 
-| Name | Value | Purpose |
-|---|---|---|
-| `VERCEL_SUPPORT_LARGE_FUNCTIONS` | `1` | Opt into the Large Functions beta, which supports bundles up to 5 GB |
-| `VERCEL_ANALYZE_BUILD_OUTPUT` | `1` | List the bundle's largest files in subsequent build output |
-
-Apply the variables to Production and Preview if both environments are deployed, save them, and create a new deployment. Large Functions requires Fluid Compute with Active CPU enabled. These must be Vercel project environment variables; a local `.env` file does not enable the build-system feature. A successful rebuild and runtime verification remain necessary; the larger bundle allowance does not establish memory or latency suitability.
+Until Vercel confirms a larger allowance, the observed project limit remains 500 MB. No application setting or local environment file overrides that host-enforced limit.
 
 If the project cannot use Large Functions, the full local ML pipeline must run outside the 500 MB function, with a lightweight Vercel API/frontend calling that backend. That requires a reachable backend endpoint and credentials; the current application must not remove Torch or other required inference libraries just to make the build pass.
+
+The alternative architecture to implement is:
+
+```mermaid
+flowchart LR
+    User[Client] --> Vercel[Lightweight Vercel UI/API]
+    Vercel --> Backend[Authenticated NusaLens ML backend]
+    Backend --> DB[Postgres and indexed data]
+    Backend --> Ollama[Model service]
+```
+
+This split is a proposed fallback, not an implemented or deployed proxy. It requires an external backend host, its HTTPS endpoint and credentials, a runtime-only Vercel dependency profile, and end-to-end verification before release. There is no external backend endpoint configured in this workspace.
 
 Reference: [Vercel Large Functions and build output analysis](https://vercel.com/docs/functions/limitations#large-functions).
 

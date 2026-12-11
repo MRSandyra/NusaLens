@@ -1,0 +1,1324 @@
+{
+  "scope": "User-approved 6 GiB API RSS profile on the local 32 GiB machine, two active jobs, three queued, CPU threads4, FP32 reranker batch15 and preloaded real models. Five-user 30-second target unchanged; no public host certification.",
+  "identity": {
+    "portable_source_sha256": "fbefb4debf2f0acda90bf26f1e27a5f42da131e764e25cb95d9aa8ed0ae6d279",
+    "settings_sha256": "7eb61f55be3263c0470817f91235c32101b9cbd2a3fe1b1f2c9db50514556a58",
+    "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+    "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+  },
+  "protocol": "eval\\local_operations_v4.json",
+  "runtime_profile": {
+    "public_mode": true,
+    "active_workers": 2,
+    "queued_requests": 3,
+    "cpu_inference_threads": 4,
+    "reranker_batch_size": 15,
+    "queue_wait_seconds": 24,
+    "preload_models": true,
+    "dependency_path": "loopback TCP proxies, IPv4"
+  },
+  "protocol_sha256": "7ee7879372e75e7d76cd1c32780e9880b2a48d522fd867b091dfbe76800d48bf",
+  "budgets": {
+    "version": "local-operations-v4",
+    "scope": "User-approved 6 GiB API RSS profile on the local 32 GiB machine, two active jobs, three queued, CPU threads4, FP32 reranker batch15 and preloaded real models. Five-user 30-second target unchanged; no public host certification.",
+    "soak_seconds": 600,
+    "arrival_interval_seconds": 10,
+    "concurrency_levels": [
+      2,
+      4,
+      8
+    ],
+    "burst_rounds": 3,
+    "target_concurrent_users": 5,
+    "target_user_deadline_seconds": 30,
+    "target_waves": 3,
+    "warmup_max_seconds": 60,
+    "successful_request_p95_max_seconds": 30,
+    "busy_response_p95_max_seconds": 2,
+    "recovery_max_seconds": 60,
+    "dependency_failure_max_seconds": 15,
+    "api_rss_max_mib": 6144,
+    "retained_rss_growth_max_mib": 256,
+    "unexpected_http_errors_allowed": 0,
+    "nominal_rejections_allowed": 0,
+    "rate_limit_per_minute": 30,
+    "rate_window_wait_seconds": 62,
+    "memory_budget_authority": "User explicitly approved up to 6 GiB for the API process; earlier 4 GiB failures are preserved and are not reclassified as passing."
+  },
+  "host": {
+    "system": "Windows",
+    "logical_cpus": 20,
+    "ram_gib": 31.69
+  },
+  "phases": {
+    "warmup": {
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.437
+        },
+        {
+          "case": "SQL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "SQL",
+          "status": "answered",
+          "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.157
+        },
+        {
+          "case": "HYBRID",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "HYBRID",
+          "status": "answered",
+          "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 5.406
+        },
+        {
+          "case": "PARTIAL",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "partial",
+          "answer_sha256": "a8584a8d2b113fa522be3b0003926529d019109b23aca0374831373b54caa971",
+          "evidence_ids": [
+            "wikipedia:Enzim_0"
+          ],
+          "correct": true,
+          "elapsed_s": 7.203
+        },
+        {
+          "case": "ABSTAIN",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "ABSTAIN",
+          "status": "abstained",
+          "answer_sha256": "71b299e9d4f59d459b20464a02c9913429ea90953c64bf3b668e9eb0bedfaf87",
+          "evidence_ids": [],
+          "correct": true,
+          "elapsed_s": 0.109
+        }
+      ],
+      "passed": true
+    },
+    "five_users": {
+      "waves": [
+        {
+          "wave": 1,
+          "users": [
+            {
+              "case": "SQL",
+              "elapsed_s": 0.344,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.344
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 9.11,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 9.11
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "HYBRID",
+              "elapsed_s": 15.329,
+              "attempts": [
+                {
+                  "case": "HYBRID",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "HYBRID",
+                  "status": "answered",
+                  "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 15.329
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 9.688,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 9.688
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "SQL",
+              "elapsed_s": 0.344,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.344
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 2,
+          "users": [
+            {
+              "case": "SQL",
+              "elapsed_s": 0.296,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.296
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 15.171,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 15.171
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "HYBRID",
+              "elapsed_s": 9.265,
+              "attempts": [
+                {
+                  "case": "HYBRID",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "HYBRID",
+                  "status": "answered",
+                  "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 9.265
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 8.203,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 8.203
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "SQL",
+              "elapsed_s": 0.234,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.234
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 3,
+          "users": [
+            {
+              "case": "SQL",
+              "elapsed_s": 0.313,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.313
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 8.454,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 8.454
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "HYBRID",
+              "elapsed_s": 9.454,
+              "attempts": [
+                {
+                  "case": "HYBRID",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "HYBRID",
+                  "status": "answered",
+                  "answer_sha256": "b824e56a18858dd67747e36b5cfd75e12b84d5ea7cb0c78be71c2159cbd03470",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 9.454
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 15.032,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 15.032
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "SQL",
+              "elapsed_s": 0.313,
+              "attempts": [
+                {
+                  "case": "SQL",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "SQL",
+                  "status": "answered",
+                  "answer_sha256": "8cf9b239c599b3a92bd719381d89b17715c9743f9dea4fb161300fb4e5b17d2c",
+                  "evidence_ids": [],
+                  "correct": true,
+                  "elapsed_s": 0.313
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        }
+      ],
+      "passed": true
+    },
+    "five_document": {
+      "waves": [
+        {
+          "wave": 1,
+          "users": [
+            {
+              "case": "DOC",
+              "elapsed_s": 19.64,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 19.64
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 10.422,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 10.422
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 18.609,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 18.609
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 24.984,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 24.984
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 11.531,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.531
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 2,
+          "users": [
+            {
+              "case": "DOC",
+              "elapsed_s": 18.875,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 18.875
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 19.906,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 19.906
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 11.781,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.781
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 25.078,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 25.078
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 10.672,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 10.672
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        },
+        {
+          "wave": 3,
+          "users": [
+            {
+              "case": "DOC",
+              "elapsed_s": 24.985,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 24.985
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 11.828,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 11.828
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 19.813,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 19.813
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 18.766,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 18.766
+                }
+              ],
+              "completed_within_budget": true
+            },
+            {
+              "case": "DOC",
+              "elapsed_s": 10.735,
+              "attempts": [
+                {
+                  "case": "DOC",
+                  "http_status": 200,
+                  "retry_after": null,
+                  "route": "DOC",
+                  "status": "answered",
+                  "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+                  "evidence_ids": [
+                    "wikipedia:Proton_0"
+                  ],
+                  "correct": true,
+                  "elapsed_s": 10.735
+                }
+              ],
+              "completed_within_budget": true
+            }
+          ]
+        }
+      ],
+      "passed": true
+    },
+    "bursts": {
+      "summary": {
+        "requests": 42,
+        "http_counts": {
+          "200": 30,
+          "503": 12
+        },
+        "correct_200": 30,
+        "success_p50_s": 16.648,
+        "success_p95_s": 30.297,
+        "busy_p95_s": 24.015,
+        "by_case": {
+          "DOC": {
+            "count": 30,
+            "p95_s": 30.297
+          }
+        }
+      },
+      "rows": [
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.312,
+          "concurrency": 2,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.828,
+          "concurrency": 2,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.875,
+          "concurrency": 2,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.375,
+          "concurrency": 2,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.797,
+          "concurrency": 2,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 8.297,
+          "concurrency": 2,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 10.296,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.89,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.296,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.312,
+          "concurrency": 4,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.563,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.625,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 18.11,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 10.578,
+          "concurrency": 4,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 9.516,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 18.156,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.469,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 10.484,
+          "concurrency": 4,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 25.985,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 26.516,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 24.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 11.454,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 12.625,
+          "concurrency": 8,
+          "round": 1
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 16.25,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 29.781,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 24.0,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 30.297,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.328,
+          "concurrency": 8,
+          "round": 2
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 17.046,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 24.015,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.031,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 29.718,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.031,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 30.468,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 503,
+          "retry_after": "5",
+          "elapsed_s": 0.0,
+          "concurrency": 8,
+          "round": 3
+        },
+        {
+          "case": "DOC",
+          "http_status": 200,
+          "retry_after": null,
+          "route": "DOC",
+          "status": "answered",
+          "answer_sha256": "173432b3aa5c62174164f0eda42ff1acfc35a938f2ce38c2dfa954a93eebde50",
+          "evidence_ids": [
+            "wikipedia:Proton_0"
+          ],
+          "correct": true,
+          "elapsed_s": 18.828,
+          "concurrency": 8,
+          "round": 3
+        }
+      ],
+      "passed": false
+    }
+  },
+  "cleanup": {
+    "owned_api_and_proxies_stopped": true,
+    "temporary_roles_removed": true
+  },
+  "local_operations_gate": "NOT_MET",
+  "public_production_gate": "NOT_MET",
+  "source_unchanged": true
+}

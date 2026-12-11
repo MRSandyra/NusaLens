@@ -1,0 +1,21 @@
+{
+  "version": "user-acceptance-v1",
+  "origin_required": "participant",
+  "minimum_participants": 5,
+  "minimum_questions": 50,
+  "minimum_distinct_questions": 30,
+  "minimum_questions_per_participant": 10,
+  "maximum_participant_share": 0.4,
+  "minimum_cases_per_route": 5,
+  "minimum_partial_cases": 5,
+  "minimum_abstention_cases": 5,
+  "minimum_required_claims": 40,
+  "semantic_coverage_target": 0.8,
+  "task_success_target": 0.8,
+  "minimum_mean_usefulness": 4,
+  "maximum_false_partial_rate": 0.1,
+  "response_p95_seconds": 30,
+  "human_reviewers_per_question": 2,
+  "reviewer_attestation": "Saya menilai sendiri jawaban, sumber, dan angka; bukan keluaran penilai otomatis.",
+  "scope": "Acceptance of actual participants' own questions and captured local API answers. Not proof of identity, public hosting, external HTTPS, or live UI usability."
+}

@@ -38,6 +38,21 @@ def test_execution_boundary_revalidates_unsafe_sql():
         execute_readonly("DROP TABLE documents", "postgresql://unused")
 
 
+@pytest.mark.parametrize("query", [
+    "SELECT repeat('x', 1000000000) FROM v_indicator_series LIMIT 1",
+    "SELECT set_config('statement_timeout','0',true) FROM v_indicator_series LIMIT 1",
+    "SELECT value FROM v_indicator_series LIMIT 1000000",
+    "SELECT value FROM v_indicator_series LIMIT ALL",
+    "SELECT value FROM other_schema.v_indicator_series LIMIT 1",
+])
+def test_expensive_functions_and_unbounded_results_rejected_before_database_work(monkeypatch, query):
+    import psycopg
+    def must_not_connect(*a, **k):
+        pytest.fail("Unsupported SQL must be rejected before EXPLAIN or execution")
+    monkeypatch.setattr(psycopg, "connect", must_not_connect)
+    assert not validate_sql(query, "unused").ok
+
+
 @pytest.mark.integration
 def test_safe_select_is_accepted_and_gets_a_limit():
     result = validate_sql(

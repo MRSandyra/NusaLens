@@ -1,0 +1,9 @@
+{
+  "original_implementation_sha256": "7d01de3ebccba21254b963a760ee9fa52700250f91e752e2c1ed89a4effe99a9",
+  "portable_implementation_sha256": "d6bea6773998d3773847f2d61b690db08eb20c29d8eeaa45d927e56c12a45a31",
+  "raw_runs": {
+    "88_v12_release_benchmark.json": "1c2dd33465bf8473410b0f947eb053a1cbb7e080a1aa2f0865b2453589dd464a",
+    "89_v12_confirmation.json": "247190b6e1588d77c14211c64bc3c1fc09406400cb10eee75257b88b5be248db"
+  },
+  "note": "The original byte-level source digest matched both runs at recording time. This mapping normalizes only source line endings and binds module paths for cross-platform checkout verification. No raw answers or metrics were rewritten."
+}

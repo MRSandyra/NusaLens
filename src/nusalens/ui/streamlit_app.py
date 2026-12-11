@@ -1,150 +1,184 @@
-# UI labels are Indonesian per convention O7; retrieved evidence stays as-is.
 import os
-import re
 
-import httpx
 import pandas as pd
 import streamlit as st
+
 from nusalens.config import settings
+from nusalens.ui.client import APIClient, APIError, series_filters
 
-API_BASE = os.environ.get("NUSALENS_API_BASE", "http://localhost:8000")
-API_HEADERS = ({'Authorization': 'Bearer ' + settings.api_key.get_secret_value()}
-               if settings.api_key.get_secret_value() else {})
 
-_COUNTRY_RE = re.compile(r"country_name\s*=\s*'([^']+)'")
-_INDICATOR_RE = re.compile(r"indicator_name\s*=\s*'([^']+)'")
+st.set_page_config(page_title="NusaLens", layout="centered")
+st.html("""<style>
+[data-testid="stCaptionContainer"] { color: inherit; opacity: 0.85; }
+textarea::placeholder { color: inherit; opacity: 0.75; }
+</style>""")
+client = APIClient(os.environ.get("NUSALENS_API_BASE", "http://localhost:8000"),
+                   settings.api_key.get_secret_value())
 
-st.set_page_config(page_title="NusaLens", page_icon="\U0001F1EE\U0001F1E9", layout="wide")
-st.title("NusaLens")
-st.caption("Asisten analitik data publik Indonesia -- indikator Bank Dunia dan artikel Wikipedia Indonesia.")
-
-if "history" not in st.session_state:
-    st.session_state.history = []
+EXAMPLES = {
+    "Angka indikator": "Berapa nilai Gini index untuk Vietnam pada tahun 2022?",
+    "Penjelasan topik": "Apa itu inflasi dan apa faktor penyebabnya?",
+    "Gabungan": "Jelaskan apa itu kemiskinan? Lalu berikan Population, total Indonesia tahun 2022.",
+}
+ROUTE_LABELS = {"SQL": "Data indikator", "DOC": "Penjelasan dokumen",
+                "HYBRID": "Dokumen dan data", "ABSTAIN": "Bukti belum tersedia"}
 
 
 @st.cache_data(ttl=5, show_spinner=False)
 def api_health() -> dict:
-    try:
-        response = httpx.get(f"{API_BASE}/health", headers=API_HEADERS, timeout=3.0)
-        response.raise_for_status()
-        return response.json()
-    except httpx.HTTPError:
-        return {"status": "unreachable"}
+    return client.health()
 
 
-def api_error(response: httpx.Response) -> str:
-    """Preserve actionable API errors instead of Streamlit's opaque HTTP status string."""
-    try:
-        body = response.json()
-        return body.get("detail") or body.get("error") or response.text
-    except ValueError:
-        return response.text
-
-
-health = api_health()
-if health["status"] != "ok":
-    if health["status"] == "unreachable":
-        st.error("API tidak dapat dihubungi. Jalankan `nusalens serve` setelah bootstrap selesai.")
-    else:
-        problems = [f"{name}: {value}" for name, value in health.items() if name != "status" and value != "ok"]
-        st.warning("Layanan belum siap (" + "; ".join(problems) + "). "
-                   "Jalankan `make bootstrap` atau lihat README sebelum mengirim pertanyaan.")
-
-
+@st.cache_data(ttl=300, show_spinner=False)
 def fetch_series(country: str, indicator: str) -> pd.DataFrame | None:
-    sql = (
-        f"SELECT year, value FROM v_indicator_series WHERE country_name = '{country}' "
-        f"AND indicator_name = '{indicator}' ORDER BY year"
-    )
     try:
-        resp = httpx.post(f"{API_BASE}/sql", headers=API_HEADERS, json={"sql": sql}, timeout=10.0)
-        resp.raise_for_status()
-        body = resp.json()
-        df = pd.DataFrame(body["rows"], columns=body["columns"])
-        # /sql returns NUMERIC values as JSON strings (Decimal is not a native JSON type); cast
-        # back to numeric or st.line_chart renders a garbled, out-of-range x axis.
-        df["year"] = df["year"].astype(int)
-        df["value"] = df["value"].astype(float)
-        return df.set_index("year")
-    except (httpx.HTTPError, KeyError, TypeError, ValueError):
+        body = client.series(country, indicator)
+        frame = pd.DataFrame(body["rows"], columns=body["columns"])
+        frame["year"] = pd.to_numeric(frame["year"], errors="coerce")
+        frame["value"] = pd.to_numeric(frame["value"], errors="coerce")
+        frame = frame.dropna(subset=["year", "value"]).sort_values("year")
+        frame["year"] = frame["year"].astype(int)
+        return frame.set_index("year")[["value"]]
+    except (APIError, KeyError, TypeError, ValueError):
         return None
 
 
-question = st.text_input("Pertanyaan", placeholder="Contoh: Berapa nilai Gini index untuk Vietnam pada tahun 2022?")
-ask_clicked = st.button("Tanya", type="primary")
+def set_question(value: str) -> None:
+    st.session_state.question_input = value
 
-if ask_clicked and question.strip():
-    with st.spinner("Memproses pertanyaan..."):
-        try:
-            resp = httpx.post(f"{API_BASE}/ask", headers=API_HEADERS, json={"question": question}, timeout=120.0)
-            if resp.is_error:
-                result = {"error": api_error(resp), "status_code": resp.status_code}
-            else:
-                result = resp.json()
-        except httpx.HTTPError as exc:
-            result = {"error": str(exc)}
-    st.session_state.history.insert(0, {"question": question, "result": result})
 
-if st.session_state.history:
+def download_text(question: str, result: dict) -> str:
+    status = result.get("status", "abstained" if result.get("abstained") else "answered")
+    label = {"answered": "Jawaban tersedia", "partial": "Jawaban sebagian",
+             "abstained": "Belum dapat dijawab"}.get(status, "Periksa kelengkapan jawaban")
+    lines = [question, f"Status: {label}", "", result["answer"]]
+    if result.get("sources"):
+        lines.extend(["", "Sumber:"])
+        lines.extend(f"- {s['title']}" + (f" ({s['url']})" if s.get("url") else "")
+                     for s in result["sources"])
+    if result.get("sql"):
+        lines.extend(["", "SQL:", result["sql"]])
+    return "\n".join(lines)
+
+
+if "history" not in st.session_state:
+    st.session_state.history = []
+
+with st.sidebar:
+    st.header("Status layanan")
+    if st.button("Periksa koneksi", key="refresh_health"):
+        api_health.clear()
+    health = api_health()
+    ready = health["status"] == "ok"
+    if ready:
+        st.success("Layanan siap")
+    elif health["status"] == "degraded":
+        st.warning("Sebagian layanan belum siap")
+        names = {"database": "Sumber data", "migrations": "Struktur data",
+                 "index": "Pencarian dokumen", "ollama": "Model bahasa"}
+        for name, label in names.items():
+            if health.get(name) != "ok":
+                st.caption(f"{label} belum tersedia.")
+    else:
+        st.error("Layanan belum terhubung")
+        st.caption(health.get("message", "Periksa apakah API lokal sudah berjalan."))
+    st.divider()
+    st.subheader("Tentang sumber")
+    st.caption("Angka indikator berasal dari Bank Dunia. Konteks dokumen berasal dari Wikipedia Indonesia. "
+               "Sebutkan negara, indikator, dan tahun untuk pertanyaan angka.")
+
+st.title("NusaLens")
+st.caption("Telusuri data publik dan pahami konteksnya, dengan bukti yang dapat diperiksa.")
+st.subheader("Apa yang ingin Anda ketahui?")
+st.caption("Coba contoh berikut, atau tulis pertanyaan Anda sendiri.")
+for column, (label, example) in zip(st.columns(3), EXAMPLES.items()):
+    column.button(label, on_click=set_question, args=(example,), key=f"example_{label}")
+
+if not ready:
+    st.info("Layanan belum siap menerima pertanyaan. Buka panel Status layanan untuk memeriksa koneksi.")
+
+with st.form("question_form"):
+    question = st.text_area("Pertanyaan Anda", key="question_input", max_chars=1000, height=115,
+                            placeholder="Contoh: Berapa nilai Gini index Vietnam pada tahun 2022?",
+                            help="Maksimal 1.000 karakter. Anda dapat menggabungkan penjelasan topik dengan angka indikator.")
+    submitted = st.form_submit_button("Cari jawaban", type="primary", disabled=not ready,
+                                      help=None if ready else "Periksa status layanan di panel samping.")
+
+if submitted:
+    if not question.strip():
+        st.warning("Tulis pertanyaan terlebih dahulu.")
+    else:
+        with st.spinner("Menelusuri data dan menyusun jawaban..."):
+            try:
+                result = client.ask(question)
+            except APIError as exc:
+                result = {"error": str(exc), "status_code": exc.status_code}
+        st.session_state.history = ([{"question": question.strip(), "result": result}]
+                                    + st.session_state.history)[:20]
+
+if not st.session_state.history:
+    st.caption("Jawaban, sumber, dan bukti akan tampil di sini setelah Anda mengirim pertanyaan.")
+else:
     latest = st.session_state.history[0]
     result = latest["result"]
-
+    st.divider()
+    st.subheader("Jawaban")
+    st.caption(latest["question"])
     if "error" in result:
-        st.error(f"Gagal menjawab: {result['error']}")
-        if result.get("status_code") == 503:
-            st.info("Tidak ada inferensi yang dijalankan. Periksa Ollama, migration database, dan index terlebih dahulu.")
+        st.error(result["error"])
     else:
-        route_label = {"SQL": "Data terstruktur (SQL)", "DOC": "Dokumen (pencarian)",
-                       "HYBRID": "Gabungan (SQL + dokumen)", "ABSTAIN": "Tidak dijawab"}.get(result["route"], result["route"])
-        col1, col2, col3 = st.columns(3)
-        col1.metric("Rute", route_label)
-        col2.metric("Keyakinan", f"{result['confidence']:.2f}")
-        partial = result["answer"].startswith("Jawaban parsial:")
-        col3.metric("Status", "Parsial" if partial else ("Abstain" if result["abstained"] else "Terjawab"))
-
-        st.subheader("Jawaban")
+        status = result.get("status")
+        if status is None:  # Compatibility with an older local API.
+            status = ("partial" if result["answer"].startswith("Jawaban parsial:") else
+                      "abstained" if result["abstained"] else "answered")
+        st.caption(ROUTE_LABELS.get(result["route"], result["route"]))
+        if status == "partial":
+            st.warning("Jawaban sebagian. Periksa bagian yang belum didukung bukti sebelum digunakan.")
+        elif status == "abstained":
+            st.info("Bukti belum cukup untuk menjawab pertanyaan ini.")
         st.write(result["answer"])
-        if partial:
-            st.warning("Kelengkapan jawaban belum dapat dipastikan. Periksa aspek yang ditandai dan sumbernya sebelum digunakan.")
-        elif result["abstained"]:
-            st.warning("NusaLens menahan jawaban karena bukti yang tersedia tidak mencukupi.")
-
         if result.get("sources"):
-            st.subheader("Sumber")
-            for s in result["sources"]:
-                if s.get("url"):
-                    st.markdown(f"- [{s['title']}]({s['url']})")
+            st.subheader("Sumber jawaban")
+            for source in result["sources"]:
+                if source.get("url"):
+                    st.markdown(f"- [{source['title']}]({source['url']})")
                 else:
-                    st.markdown(f"- {s['title']}")
-
+                    st.write(source["title"])
+        if result["route"] in {"DOC", "HYBRID"}:
+            evidence = result.get("evidence_chunks", [])
+            with st.expander(f"Bukti yang digunakan ({len(evidence)})"):
+                if not evidence:
+                    st.caption("Potongan bukti belum tersedia untuk jawaban ini.")
+                for chunk in evidence:
+                    st.write(chunk.get("title") or "Potongan dokumen")
+                    st.caption(chunk["chunk_id"])
+                    st.write(chunk["text"])
         if result.get("sql"):
-            with st.expander("Tampilkan SQL"):
+            with st.expander("Lihat kueri data"):
                 st.code(result["sql"], language="sql")
-
-            country_match = _COUNTRY_RE.search(result["sql"])
-            indicator_match = _INDICATOR_RE.search(result["sql"])
-            if country_match and indicator_match:
-                series = fetch_series(country_match.group(1), indicator_match.group(1))
+            filters = series_filters(result["sql"])
+            if filters:
+                series = fetch_series(*filters)
                 if series is not None and not series.empty:
-                    st.subheader(f"Tren {indicator_match.group(1)} -- {country_match.group(1)}")
+                    st.subheader("Tren indikator")
+                    st.caption(f"{filters[1]} · {filters[0]}")
                     st.line_chart(series)
-
-        if result["route"] in ("DOC", "HYBRID"):
-            with st.expander("Tampilkan potongan dokumen yang diambil"):
-                try:
-                    search_resp = httpx.post(f"{API_BASE}/search", json={"query": latest["question"], "k": 8}, timeout=30.0)
-                    search_resp.raise_for_status()
-                    for chunk in search_resp.json()["chunks"]:
-                        st.markdown(f"**[{chunk['chunk_id']}]** {chunk.get('title', '')}")
-                        st.caption(chunk["text"][:400])
-                except httpx.HTTPError as exc:
-                    st.caption(f"Tidak dapat memuat potongan dokumen: {exc}")
-
-        with st.expander("Latensi per tahap"):
+                else:
+                    st.caption("Data tren belum dapat dimuat. Jawaban di atas tetap tersedia.")
+        with st.expander("Detail jawaban"):
+            st.caption(f"Skor bukti: {result['confidence']:.2f}. Skor ini bukan peluang jawaban benar.")
             st.json(result.get("per_stage_latency_ms", {}))
+        st.download_button("Unduh jawaban", download_text(latest["question"], result),
+                            file_name="nusalens-jawaban.txt", mime="text/plain", key="download_answer")
 
-st.divider()
-st.subheader("Riwayat")
-for item in st.session_state.history[1:11]:
-    with st.expander(item["question"]):
-        st.write(item["result"].get("answer", item["result"].get("error", "")))
+if len(st.session_state.history) > 1:
+    st.divider()
+    st.subheader("Pertanyaan sebelumnya")
+    for item in st.session_state.history[1:]:
+        with st.expander(item["question"]):
+            st.write(item["result"].get("answer", item["result"].get("error", "")))
+
+with st.sidebar:
+    if st.session_state.history and st.button("Hapus riwayat sesi", key="clear_history"):
+        st.session_state.history = []
+        st.rerun()

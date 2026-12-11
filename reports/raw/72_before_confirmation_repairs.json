@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "public_startup_with_nondefault_credentials": true,
+    "missing_and_invalid_tokens_rejected": true,
+    "oversized_body_rejected": true,
+    "authenticated_readonly_query": true,
+    "bounded_aggregate_query_accepted": true,
+    "write_statement_rejected": true,
+    "overload_rejected_and_active_request_completes": true,
+    "document_elapsed_s": 29.61,
+    "capacity_recovers_after_active_request": true,
+    "unreachable_model_fails_closed": true,
+    "unreachable_database_fails_closed": true,
+    "healthy_configuration_restored": true,
+    "temporary_roles_removed": true
+  },
+  "scope": "Single-process loopback HTTP, real database/model, isolated temporary credentials. Unreachable-endpoint simulation, not target-host fault injection or an external load/soak test.",
+  "public_production_gate": "NOT_MET"
+}

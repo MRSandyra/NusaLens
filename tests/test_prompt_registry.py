@@ -4,11 +4,10 @@ from nusalens.llm.prompt_registry import active_version, list_versions, load_pro
 
 
 def test_active_version_reads_settings_yaml():
-    # config/settings.yaml pins each role's production version; these are the Phase 8/9 decisions
-    # (D15/D17), not invented here -- a changed default should be caught by this test.
+    # Preserve the reviewed defaults, including the deterministic synthesizer.
     assert active_version("router") == "v1"
     assert active_version("text2sql") == "v2"
-    assert active_version("synthesizer") == "v1"
+    assert active_version("synthesizer") == "v12"
     assert active_version("judge") == "v3"
 
 
@@ -18,7 +17,7 @@ def test_active_version_defaults_to_v1_for_unknown_role():
 
 def test_list_versions_finds_every_file():
     versions = list_versions("synthesizer")
-    assert versions == ["v1", "v2", "v3", "v4"]
+    assert versions == ["v1", "v12", "v2", "v3", "v4", "v5"]
 
 
 def test_list_versions_empty_for_unknown_role():

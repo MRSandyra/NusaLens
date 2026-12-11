@@ -1,0 +1,1108 @@
+{
+  "dataset": "eval/realistic_v1.jsonl",
+  "dataset_sha256": "046c11fb015d130d58adbf92236bec30e3032fc7efc5a51cec4d9bef2063b8ca",
+  "results": [
+    {
+      "qid": "doc-01a",
+      "question": "Bisa jelaskan fotosintesis itu proses apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Bukti yang ditemukan belum cukup untuk menjawab pertanyaan ini.",
+      "sources": [],
+      "sql": null,
+      "confidence": 0.4,
+      "abstained": true,
+      "per_stage_latency_ms": {
+        "route_ms": 561.1288000000059,
+        "retrieve_ms": 319.35299999895506,
+        "rerank_ms": 4686.299599998165,
+        "generate_ms": 2420.5523999989964
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Fotosintesis_1480",
+        "wikipedia:Fotosintesis_0",
+        "wikipedia:Reaksi_kimia_1850",
+        "wikipedia:Fotosintesis_1850",
+        "wikipedia:Fotosintesis_740",
+        "wikipedia:Fotosintesis_1110",
+        "wikipedia:Metabolisme_3700",
+        "wikipedia:Energi_terbarukan_1110"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [],
+      "status": "abstained",
+      "elapsed_s": 8.812,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": false,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-01b",
+      "question": "Selain tumbuhan, siapa yang bisa melakukan fotosintesis?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil. Selain yang mengandung zat hijau daun, ada juga makhluk hidup yang berfotosintesis yaitu alga, dan beberapa jenis bakteri dengan menggunakan zat hara, karbon dioksida, dan air serta dibutuhkan bantuan energi cahaya matahari. Hampir semua makhluk hidup bergantung pada energi yang dihasilkan dalam proses fotosintesis. Akibatnya fotosintesis menjadi sangat penting bagi kehidupan di bumi. Fotosintesis juga berjasa menghasilkan sebagian besar oksigen yang terdapat di atmosfer bumi. Proses Hingga sekarang fotosintesis masih terus dipelajari karena masih ada sejumlah tahap yang belum bisa dijelaskan, meskipun sudah sangat banyak yang diketahui tentang proses vital ini. Sel yang tidak mempunyai pigmen fotosintetik ini tidak mampu melakukan proses fotosintesis.",
+      "sources": [
+        {
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis",
+          "doc_id": "wikipedia:Fotosintesis"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.8116798996925354,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 563.1991000045673,
+        "retrieve_ms": 483.0956000005244,
+        "rerank_ms": 4581.236700003501,
+        "generate_ms": 5912.784499996633
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Fotosintesis_0",
+        "wikipedia:Tumbuhan_0",
+        "wikipedia:Fotosintesis_370",
+        "wikipedia:Karbon_dioksida_1480",
+        "wikipedia:Fotosintesis_1110",
+        "wikipedia:Klorofil_370",
+        "wikipedia:Daun_370",
+        "wikipedia:Fotosintesis_2590"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Fotosintesis_0",
+          "text": "Fotosintesis adalah suatu proses biokimia pembentukan karbohidrat dari bahan anorganik yang dilakukan oleh tumbuhan, terutama tumbuhan yang mengandung zat hijau daun, yaitu klorofil. Selain yang mengandung zat hijau daun, ada juga makhluk hidup yang berfotosintesis yaitu alga, dan beberapa jenis bakteri dengan menggunakan zat hara, karbon dioksida, dan air serta dibutuhkan bantuan energi cahaya matahari. Hampir semua makhluk hidup bergantung pada energi yang dihasilkan dalam proses fotosintesis. Akibatnya fotosintesis menjadi sangat penting bagi kehidupan di bumi. Fotosintesis juga berjasa menghasilkan sebagian besar oksigen yang terdapat di atmosfer bumi. Organisme yang menghasilkan energi melalui fotosintesis (photos berarti cahaya) disebut sebagai fototrof. Fotosintesis merupakan salah satu cara asimilasi karbon karena dalam fotosintesis karbon bebas dari CO2 diikat (difiksasi) menjadi gula sebagai molekul penyimpan energi. Cara lain yang ditempuh organisme untuk mengasimilasi karbon adalah melalui kemosintesis, yang dilakukan oleh sejumlah bakteri belerang. Sejarah penemuan Meskipun masih ada langkah-langkah dalam fotosintesis yang belum dipahami, persamaan umum fotosintesis telah diketahui sejak tahun 1800-an. Pada awal tahun 1600-an, seorang dokter dan ahli kimia, Jan van Helmont, seorang Flandria (sekarang bagian dari Belgia), melakukan percobaan untuk mengetahui faktor apa yang menyebabkan massa tumbuhan bertambah dari waktu ke waktu. Dari penelitiannya, Helmont menyimpulkan bahwa massa tumbuhan bertambah hanya karena pemberian air. Namun, pada tahun 1727, ahli botani Inggris, Stephen Hales berhipotesis bahwa pasti ada faktor lain selain air yang berperan. Ia mengemukakan bahwa sebagian makanan tumbuhan berasal dari atmosfer dan cahaya yang terlibat dalam proses tertentu. Pada saat itu belum diketahui bahwa udara mengandung unsur gas yang berlainan. Pada tahun 1771, Joseph Priestley, seorang ahli kimia dan pendeta berkebangsaan Inggris, menemukan bahwa ketika ia menutupi sebuah lilin menyala dengan sebuah toples terbalik, nyalanya akan mati sebelum lilinnya habis terbakar. Ia kemudian menemukan bila ia meletakkan tikus dalam toples terbalik bersama lilin, tikus itu akan mati lemas. Dari kedua percobaan itu, Priestley menyimpulkan bahwa nyala lilin telah \"merusak\" udara dalam toples itu dan menyebabkan matinya tikus. Ia kemudian menunjukkan bahwa udara yang telah “dirusak” oleh lilin tersebut dapat “dipulihkan” oleh tumbuhan. Ia juga menunjukkan bahwa tikus dapat tetap hidup dalam toples tertutup asalkan di dalamnya juga terdapat tumbuhan. Pada tahun 1778, Jan Ingenhousz, dokter kerajaan Austria, mengulangi eksperimen Priestley. Ia memperlihatkan bahwa cahaya Matahari berpengaruh pada tumbuhan sehingga dapat \"memulihkan\" udara yang \"rusak\". Ia juga menemukan bahwa tumbuhan juga 'mengotori udara' pada keadaan gelap sehingga ia lalu menyarankan agar tumbuhan dikeluarkan dari rumah pada malam hari untuk mencegah kemungkinan meracuni penghuninya. Akhirnya pada tahun 1782, Jean Senebier, seorang pastor Prancis, menunjukkan bahwa udara yang \"dipulihkan\" dan \"merusak\" itu adalah karbon dioksida yang diserap oleh tumbuhan dalam fotosintesis. Tidak lama kemudian, Theodore de Saussure berhasil menunjukkan hubungan antara hipotesis Stephen Hale dengan percobaan-percobaan \"pemulihan\" udara. Ia menemukan bahwa peningkatan massa",
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis"
+        },
+        {
+          "chunk_id": "wikipedia:Fotosintesis_370",
+          "text": "\"memulihkan\" udara yang \"rusak\". Ia juga menemukan bahwa tumbuhan juga 'mengotori udara' pada keadaan gelap sehingga ia lalu menyarankan agar tumbuhan dikeluarkan dari rumah pada malam hari untuk mencegah kemungkinan meracuni penghuninya. Akhirnya pada tahun 1782, Jean Senebier, seorang pastor Prancis, menunjukkan bahwa udara yang \"dipulihkan\" dan \"merusak\" itu adalah karbon dioksida yang diserap oleh tumbuhan dalam fotosintesis. Tidak lama kemudian, Theodore de Saussure berhasil menunjukkan hubungan antara hipotesis Stephen Hale dengan percobaan-percobaan \"pemulihan\" udara. Ia menemukan bahwa peningkatan massa tumbuhan bukan hanya karena penyerapan karbon dioksida, tetapi juga oleh pemberian air. Melalui serangkaian eksperimen inilah akhirnya para ahli berhasil menggambarkan persamaan umum dari fotosintesis yang menghasilkan makanan (seperti glukosa). Perangkat fotosintesis Pigmen Proses fotosintesis tidak dapat berlangsung pada setiap sel, tetapi hanya pada sel yang mengandung pigmen fotosintetik. Sel yang tidak mempunyai pigmen fotosintetik ini tidak mampu melakukan proses fotosintesis. Pada percobaan Jan Ingenhousz, dapat diketahui bahwa intensitas cahaya memengaruhi laju fotosintesis pada tumbuhan. Hal ini dapat terjadi karena perbedaan energi yang dihasilkan oleh setiap spektrum cahaya. Di samping adanya perbedaan energi tersebut, faktor lain yang menjadi pembeda adalah kemampuan daun dalam menyerap berbagai spektrum cahaya yang berbeda tersebut. Perbedaan kemampuan daun dalam menyerap berbagai spektrum cahaya tersebut disebabkan adanya perbedaan jenis pigmen yang terkandung pada jaringan daun. Di dalam daun terdapat mesofil yang terdiri atas jaringan bunga karang dan jaringan pagar. Pada kedua jaringan ini, terdapat kloroplas yang mengandung pigmen hijau klorofil. Pigmen ini merupakan salah satu dari pigmen fotosintesis yang berperan penting dalam menyerap energi matahari. Dari semua radiasi Matahari yang dipancarkan, hanya panjang gelombang tertentu yang dimanfaatkan tumbuhan untuk proses fotosintesis, yaitu panjang gelombang yang berada pada kisaran cahaya tampak (380 - 700 nm). Cahaya tampak terbagi atas cahaya merah (610 - 700 nm), hijau kuning (510 - 600 nm), biru (410 - 500 nm), dan violet (< 400 nm). Masing-masing jenis cahaya berbeda pengaruhnya terhadap fotosintesis. Hal ini terkait pada sifat pigmen penangkap cahaya yang bekerja dalam fotosintesis. Pigmen yang terdapat pada membran grana menyerap cahaya yang memiliki panjang gelombang tertentu. Pigmen yang berbeda menyerap cahaya pada panjang gelombang yang berbeda. Kloroplas mengandung beberapa pigmen. Sebagai contoh, klorofil a terutama menyerap cahaya biru-violet dan merah, sementara klorofil b menyerap cahaya biru dan oranye dan memantulkan cahaya kuning-hijau. Klorofil a berperan langsung dalam reaksi terang, sedangkan klorofil b tidak secara langsung berperan dalam reaksi terang. Proses absorpsi energi cahaya menyebabkan lepasnya elektron berenergi tinggi dari klorofil a yang selanjutnya akan disalurkan dan ditangkap oleh akseptor elektron. Proses ini merupakan awal dari rangkaian panjang reaksi fotosintesis. Kloroplas Kloroplas terdapat pada semua bagian tumbuhan yang berwarna hijau, termasuk batang dan buah yang belum matang. Di dalam kloroplas terdapat pigmen klorofil yang berperan dalam proses fotosintesis. Kloroplas mempunyai bentuk",
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis"
+        },
+        {
+          "chunk_id": "wikipedia:Fotosintesis_1110",
+          "text": "gelombang 700 nm sehingga klorofil a disebut juga P700. Energi yang diperoleh P700 ditransfer dari kompleks antena. Pada fotosistem II penyerapan energi cahaya dilakukan oleh klorofil a yang sensitif terhadap panjang gelombang 680 nm sehingga disebut P680. P680 yang teroksidasi merupakan agen pengoksidasi yang lebih kuat daripada P700. Dengan potensial redoks yang lebih besar, akan cukup elektron negatif untuk memperoleh elektron dari molekul-molekul air. Fotosintesis pada tumbuhan Tumbuhan bersifat autotrof. Autotrof artinya dapat mensintesis makanan langsung dari senyawa anorganik. Tumbuhan menggunakan karbon dioksida dan air untuk menghasilkan gula dan oksigen yang diperlukan sebagai makanannya. Energi untuk menjalankan proses ini berasal dari fotosintesis. Berikut ini adalah persamaan reaksi fotosintesis yang menghasilkan glukosa: 6H2O + 6CO2 + cahaya → C6H12O6 (glukosa) + 6O2 Glukosa dapat digunakan untuk membentuk senyawa organik lain seperti selulosa dan dapat pula digunakan sebagai bahan bakar. Proses ini berlangsung melalui respirasi seluler yang terjadi baik pada hewan maupun tumbuhan. Secara umum reaksi yang terjadi pada respirasi seluler berkebalikan dengan persamaan di atas. Pada respirasi, gula (glukosa) dan senyawa lain akan bereaksi dengan oksigen untuk menghasilkan karbon dioksida, air, dan energi kimia. Tumbuhan menangkap cahaya menggunakan pigmen yang disebut klorofil. Pigmen inilah yang memberi warna hijau pada tumbuhan. Klorofil terdapat dalam organel yang disebut kloroplas. Klorofil menyerap cahaya yang akan digunakan dalam fotosintesis. Meskipun seluruh bagian tubuh tumbuhan yang berwarna hijau mengandung kloroplas, namun sebagian besar energi dihasilkan di daun. Di dalam daun terdapat lapisan sel yang disebut mesofil yang mengandung setengah juta kloroplas setiap milimeter perseginya. Cahaya akan melewati lapisan epidermis tanpa warna dan yang transparan, menuju mesofil, tempat terjadinya sebagian besar proses fotosintesis. Permukaan daun biasanya dilapisi oleh kutikula dari lilin yang bersifat anti air untuk mencegah terjadinya penyerapan sinar Matahari ataupun penguapan air yang berlebihan. Fotosintesis pada alga dan bakteri Alga terdiri dari alga multiseluler seperti ganggang hingga alga mikroskopik yang hanya terdiri dari satu sel. Meskipun alga tidak memiliki struktur sekompleks tumbuhan darat, fotosintesis pada keduanya terjadi dengan cara yang sama. Hanya saja karena alga memiliki berbagai jenis pigmen dalam kloroplasnya, maka panjang gelombang cahaya yang diserapnya pun lebih bervariasi. Semua alga menghasilkan oksigen dan kebanyakan bersifat autotrof. Hanya sebagian kecil saja yang bersifat heterotrof yang berarti bergantung pada materi yang dihasilkan oleh organisme lain. Proses Hingga sekarang fotosintesis masih terus dipelajari karena masih ada sejumlah tahap yang belum bisa dijelaskan, meskipun sudah sangat banyak yang diketahui tentang proses vital ini. Proses fotosintesis sangat kompleks karena melibatkan semua cabang ilmu pengetahuan alam utama, seperti fisika, kimia, maupun biologi sendiri. Pada tumbuhan, organ utama tempat berlangsungnya fotosintesis adalah daun. Namun secara umum, semua sel yang memiliki kloroplas berpotensi untuk melangsungkan reaksi ini. Di organel inilah tempat berlangsungnya fotosintesis, tepatnya pada bagian stroma. Hasil fotosintesis (disebut fotosintat)",
+          "title": "Fotosintesis",
+          "url": "https://id.wikipedia.org/wiki/Fotosintesis"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 12.375,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-02a",
+      "question": "Apa bedanya penyebab gempa bumi tektonik dan vulkanik?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gempa bumi () adalah fenomena guncangan yang terjadi pada permukaan bumi. Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Gempa bumi memiliki intensitas yang beragam, mulai dari yang sangat lemah sehingga tidak dapat dirasakan, sampai gempa yang cukup kuat yang dapat melontarkan benda dan manusia ke udara, merusak infrastruktur penting, dan menghancurkan satu kota. Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan. Dalam pengertian yang paling umum, kata gempa bumi digunakan untuk menggambarkan peristiwa seismik apa pun, baik yang terjadi secara alami maupun yang disebabkan oleh manusia, yang menghasilkan gelombang seismik. Jenis Gempa Bumi Berdasarkan Penyebab Gempa Bumi Tektonik Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan.",
+      "sources": [
+        {
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi",
+          "doc_id": "wikipedia:Gempa_bumi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9517688751220703,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 614.6940999969956,
+        "retrieve_ms": 184.93219999800203,
+        "rerank_ms": 4677.25039999641,
+        "generate_ms": 3249.5449999987613
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gempa_bumi_0",
+        "wikipedia:Geomorfologi_370",
+        "wikipedia:Gunung_berapi_0",
+        "wikipedia:Gempa_bumi_370",
+        "wikipedia:Gelombang_seismik_0",
+        "wikipedia:Laut_3700",
+        "wikipedia:Tsunami_370",
+        "wikipedia:Gempa_bumi_740"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gempa_bumi_0",
+          "text": "Gempa bumi () adalah fenomena guncangan yang terjadi pada permukaan bumi. Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Gempa bumi memiliki intensitas yang beragam, mulai dari yang sangat lemah sehingga tidak dapat dirasakan, sampai gempa yang cukup kuat yang dapat melontarkan benda dan manusia ke udara, merusak infrastruktur penting, dan menghancurkan satu kota. Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan. Dalam pengertian yang paling umum, kata gempa bumi digunakan untuk menggambarkan peristiwa seismik apa pun, baik yang terjadi secara alami maupun yang disebabkan oleh manusia, yang menghasilkan gelombang seismik. Titik awal terjadinya gempa bumi disebut hiposentrum atau fokus. Episentrum adalah titik di permukaan tanah yang berada tepat di atas hiposentrum. Di permukaan bumi, gempa bumi ditunjukkan dengan guncangan dan pergerakan atau gangguan pada tanah. Ketika pusat gempa bumi besar terletak di lepas pantai, dasar laut dapat bergeser cukup jauh sehingga menyebabkan tsunami. Gempa bumi juga dapat memicu tanah longsor. Aktivitas seismik di suatu daerah adalah frekuensi, jenis, dan ukuran gempa bumi yang dialami dalam kurun waktu tertentu. Seismisitas di lokasi tertentu di Bumi adalah tingkat rata-rata pelepasan energi seismik per satuan volume. Kata tremor digunakan untuk gemuruh seismik non-gempa. Jenis Gempa Bumi Berdasarkan Penyebab Gempa Bumi Tektonik Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan. Permukaan bumi terdiri dari lempeng-lempeng yang berdekatan antara satu dengan yang lain. Lempeng-lempeng ini selalu mengalami pergerakan yang per tahunnya bisa mencapai 10 cm. Sisi-sisinya hanya dapat bergerak saling melewati satu sama lain secara mulus dan tanpa disertai getaran (aseismik) jika tidak adanya ketidakteraturan atau asperitas di sepanjang permukaan patahan yang meningkatkan hambatan gesekan. Sebagian besar permukaan lempeng memiliki asperitas, yang menyebabkan bentuk perilaku pergesekan yang rapat. Saat patahan terkunci, gerakan relatif yang terus berlangsung di antara lempeng-lempeng akan meningkatkan tekanan dan, oleh karenanya, menyebabkan terakumulasinya energi tegangan di dalam volume di sekitar permukaan patahan. Hal ini terus berlanjut hingga tegangan antara dua atau lebih lempeng yang terjadi mencapai tingkat yang cukup untuk membobol asperitas, yang kemudian menyebabkan terjadinya pergeseran mendadak pada bagian patahan yang terkunci dan melepaskan energi yang terakumulasi. Energi ini dilepaskan sebagai kombinasi gelombang seismik tekanan elastis yang menjalar, pemanasan gesekan pada bidang patahan, dan retakan pada",
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.5,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-02b",
+      "question": "Gempa bumi diukur pakai alat apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gempa bumi () adalah fenomena guncangan yang terjadi pada permukaan bumi. Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Gempa bumi memiliki intensitas yang beragam, mulai dari yang sangat lemah sehingga tidak dapat dirasakan, sampai gempa yang cukup kuat yang dapat melontarkan benda dan manusia ke udara, merusak infrastruktur penting, dan menghancurkan satu kota. Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan. Dalam pengertian yang paling umum, kata gempa bumi digunakan untuk menggambarkan peristiwa seismik apa pun, baik yang terjadi secara alami maupun yang disebabkan oleh manusia, yang menghasilkan gelombang seismik.",
+      "sources": [
+        {
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi",
+          "doc_id": "wikipedia:Gempa_bumi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9874479174613953,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 663.6257999998634,
+        "retrieve_ms": 141.25770000100601,
+        "rerank_ms": 4583.501599998272,
+        "generate_ms": 2627.376699994784
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Seismometer_0",
+        "wikipedia:Gempa_bumi_0",
+        "wikipedia:Seismologi_370",
+        "wikipedia:Geofisika_370",
+        "wikipedia:Dinasti_Han_9620",
+        "wikipedia:Gempa_bumi_740",
+        "wikipedia:Skala_kekuatan_seismik_0",
+        "wikipedia:Hiposentrum_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gempa_bumi_0",
+          "text": "Gempa bumi () adalah fenomena guncangan yang terjadi pada permukaan bumi. Terdapat beberapa jenis gempa bumi berdasarkan penyebabnya, antara lain adalah gempa bumi tektonik, yang diakibatkan oleh pelepasan energi yang terakumulasi di antara dua atau lebih lempeng bumi yang berdempetan (yang masing-masing selalu bergerak hingga 10 cm per tahunnya); gempa bumi vulkanik, yang diakibatkan oleh aktivitas gunung berapi; gempa bumi runtuhan, yang diakibatkan oleh runtuhan gua atau tambang bawah tanah; dan gempa bumi ledakan yang diakibatkan oleh ledakan yang besar seperti dari bom nuklir. Gempa bumi memiliki intensitas yang beragam, mulai dari yang sangat lemah sehingga tidak dapat dirasakan, sampai gempa yang cukup kuat yang dapat melontarkan benda dan manusia ke udara, merusak infrastruktur penting, dan menghancurkan satu kota. Gempa Bumi diukur dengan menggunakan alat Seismometer, dan Moment magnitudo adalah skala yang paling umum digunakan. Dalam pengertian yang paling umum, kata gempa bumi digunakan untuk menggambarkan peristiwa seismik apa pun, baik yang terjadi secara alami maupun yang disebabkan oleh manusia, yang menghasilkan gelombang seismik. Titik awal terjadinya gempa bumi disebut hiposentrum atau fokus. Episentrum adalah titik di permukaan tanah yang berada tepat di atas hiposentrum. Di permukaan bumi, gempa bumi ditunjukkan dengan guncangan dan pergerakan atau gangguan pada tanah. Ketika pusat gempa bumi besar terletak di lepas pantai, dasar laut dapat bergeser cukup jauh sehingga menyebabkan tsunami. Gempa bumi juga dapat memicu tanah longsor. Aktivitas seismik di suatu daerah adalah frekuensi, jenis, dan ukuran gempa bumi yang dialami dalam kurun waktu tertentu. Seismisitas di lokasi tertentu di Bumi adalah tingkat rata-rata pelepasan energi seismik per satuan volume. Kata tremor digunakan untuk gemuruh seismik non-gempa. Jenis Gempa Bumi Berdasarkan Penyebab Gempa Bumi Tektonik Gempa bumi tektonik terjadi di mana saja di bumi di tempat yang terdapat energi tekanan elastis yang terakumulasi dengan cukup untuk mendorong perambatan fraktur di sepanjang bidang patahan. Permukaan bumi terdiri dari lempeng-lempeng yang berdekatan antara satu dengan yang lain. Lempeng-lempeng ini selalu mengalami pergerakan yang per tahunnya bisa mencapai 10 cm. Sisi-sisinya hanya dapat bergerak saling melewati satu sama lain secara mulus dan tanpa disertai getaran (aseismik) jika tidak adanya ketidakteraturan atau asperitas di sepanjang permukaan patahan yang meningkatkan hambatan gesekan. Sebagian besar permukaan lempeng memiliki asperitas, yang menyebabkan bentuk perilaku pergesekan yang rapat. Saat patahan terkunci, gerakan relatif yang terus berlangsung di antara lempeng-lempeng akan meningkatkan tekanan dan, oleh karenanya, menyebabkan terakumulasinya energi tegangan di dalam volume di sekitar permukaan patahan. Hal ini terus berlanjut hingga tegangan antara dua atau lebih lempeng yang terjadi mencapai tingkat yang cukup untuk membobol asperitas, yang kemudian menyebabkan terjadinya pergeseran mendadak pada bagian patahan yang terkunci dan melepaskan energi yang terakumulasi. Energi ini dilepaskan sebagai kombinasi gelombang seismik tekanan elastis yang menjalar, pemanasan gesekan pada bidang patahan, dan retakan pada",
+          "title": "Gempa bumi",
+          "url": "https://id.wikipedia.org/wiki/Gempa%20bumi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.86,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-03a",
+      "question": "Sebenarnya tsunami itu apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Awalnya gelombang tersebut memiliki amplitudo kecil (umumnya 30–60 cm) sehingga tidak terasa di laut lepas, tetapi amplitudonya membesar saat mendekati pantai. Saat mencapai pantai, tsunami kadang menghantam daratan berupa dinding air raksasa (terutama pada tsunami-tsunami besar), tetapi bentuk yang lebih umum adalah naiknya permukaan air secara tiba-tiba. Kenaikan permukaan air dapat mencapai 15–30 meter, menyebabkan banjir dengan kecepatan arus hingga 90 km/jam, menjangkau beberapa kilometer dari pantai, dan menyebabkan kerusakan dan korban jiwa yang besar. Para pakar lebih menyukai istilah tsunami, walaupun sebenarnya fenomena ini tidak hanya terjadi di pelabuhan.",
+      "sources": [
+        {
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami",
+          "doc_id": "wikipedia:Tsunami"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.6042436361312866,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 692.2816000005696,
+        "retrieve_ms": 156.9937999956892,
+        "rerank_ms": 4588.081599998986,
+        "generate_ms": 3135.0490000040736
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Tsunami_0",
+        "wikipedia:Tsunami_740",
+        "wikipedia:Tsunami_370",
+        "wikipedia:Laut_2960",
+        "wikipedia:Tsunami_1480",
+        "wikipedia:Bantuan_kemanusiaan_untuk_korban_gempa_bumi_Samudra_Hindia_2004_0",
+        "wikipedia:Megatsunami_0",
+        "wikipedia:Laut_3330"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Tsunami_0",
+          "text": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Awalnya gelombang tersebut memiliki amplitudo kecil (umumnya 30–60 cm) sehingga tidak terasa di laut lepas, tetapi amplitudonya membesar saat mendekati pantai. Saat mencapai pantai, tsunami kadang menghantam daratan berupa dinding air raksasa (terutama pada tsunami-tsunami besar), tetapi bentuk yang lebih umum adalah naiknya permukaan air secara tiba-tiba. Kenaikan permukaan air dapat mencapai 15–30 meter, menyebabkan banjir dengan kecepatan arus hingga 90 km/jam, menjangkau beberapa kilometer dari pantai, dan menyebabkan kerusakan dan korban jiwa yang besar. Sebab tsunami yang paling umum adalah gempa bumi bawah laut, terutama yang terjadi di zona penunjaman dengan kekuatan 7,0 skala magnitudo momen atau lebih. Penyebab lainnya adalah longsor, letusan gunung, dan jatuhnya benda besar seperti meteor ke dalam air. Secara geografis, hampir seluruh tsunami terjadi di kawasan Lingkaran Api Pasifik dan kawasan Palung Sumatra di Samudra Hindia. Risiko tsunami dapat dideteksi dengan sistem peringatan dini tsunami yang mengamati gempa-gempa berkekuatan besar dan melakukan analisis data perubahan air laut yang terjadi setelahnya. Jika dianggap ada risiko tsunami, pihak berwenang dapat memberi peringatan atau mengambil tindakan seperti evakuasi. Risiko kerusakan juga dapat dikurangi dengan rancangan tahan tsunami, seperti membuat bangunan dengan ruang luas, serta penggunaan bahan beton bertulang, maupun dengan penyuluhan kepada masyarakat tentang cara menyelamatkan diri dari tsunami, seperti pentingnya mengungsi dan menyiapkan rencana darurat dari jauh-jauh hari. Istilah Kata tsunami adalah serapan dari bahasa Jepang 津波 (tsunami): tsu berarti pelabuhan, dan nami berarti gelombang. Nama ini diperkirakan berasal dari para nelayan Jepang, yang mengamati bahwa kapal-kapal dan bangunan di pelabuhan rusak akibat fenomena ini sekalipun mereka tidak merasakan gelombang besar ketika berada di laut lepas. Oleh orang awam, tsunami kadang disebut \"gelombang pasang\". Namun, istilah yang dulunya populer ditolak para pakar karena fenomena ini tidak ada hubungannya dengan fenomena pasang surut yang diakibatkan gravitasi matahari dan bulan. Para pakar lebih menyukai istilah tsunami, walaupun sebenarnya fenomena ini tidak hanya terjadi di pelabuhan. Beberapa bahasa memiliki padanan untuk istilah tsunami. Contohnya, dalam bahasa Aceh, tsunami disebut ië beuna atau alôn buluël (tergantung daerah). Kata smong dan emong digunakan dalam bahasa-bahasa di Pulau Simeulue, yang berada sebelah barat pantai Sumatra. Dalam bahasa Tamil di pantai timur India, tsunami disebut aazhi peralai. Pemicu Tsunami dapat dipicu oleh gangguan pada dasar laut yang menyebabkan perpindahan sejumlah besar air. Dalam proses kembalinya air yang terganggu ini menuju ekuilibrium atau keadaan tenang, suatu gelombang dapat terbentuk dan menyebar meninggalkan pusat gangguan, sehingga menyebabkan tsunami. Peristiwa-peristiwa yang dapat menyebabkan perpindahan air seperti ini meliputi gempa bumi bawah laut, longsor",
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.422,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-03b",
+      "question": "Apa penyebab tsunami yang paling umum?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Awalnya gelombang tersebut memiliki amplitudo kecil (umumnya 30–60 cm) sehingga tidak terasa di laut lepas, tetapi amplitudonya membesar saat mendekati pantai. Saat mencapai pantai, tsunami kadang menghantam daratan berupa dinding air raksasa (terutama pada tsunami-tsunami besar), tetapi bentuk yang lebih umum adalah naiknya permukaan air secara tiba-tiba. Kenaikan permukaan air dapat mencapai 15–30 meter, menyebabkan banjir dengan kecepatan arus hingga 90 km/jam, menjangkau beberapa kilometer dari pantai, dan menyebabkan kerusakan dan korban jiwa yang besar. Sebab tsunami yang paling umum adalah gempa bumi bawah laut, terutama yang terjadi di zona penunjaman dengan kekuatan 7,0 skala magnitudo momen atau lebih.",
+      "sources": [
+        {
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami",
+          "doc_id": "wikipedia:Tsunami"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9925191402435303,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 706.2103999996907,
+        "retrieve_ms": 281.3650999960373,
+        "rerank_ms": 4621.353200003796,
+        "generate_ms": 2977.5386999972397
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Tsunami_740",
+        "wikipedia:Tsunami_370",
+        "wikipedia:Tsunami_0",
+        "wikipedia:Gempa_bumi_0",
+        "wikipedia:Tsunami_1480",
+        "wikipedia:Krakatau_740",
+        "wikipedia:Tsunami_1110",
+        "wikipedia:Laut_3330"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Tsunami_0",
+          "text": "Tsunami (serapan dari bahasa Jepang: , arti harfiah: \"ombak besar di pelabuhan\") atau semong adalah gelombang air besar yang diakibatkan oleh gangguan di dasar laut, seperti gempa bumi. Gangguan ini membentuk gelombang yang menyebar ke segala arah dengan kecepatan gelombang mencapai 600–900 km/jam. Awalnya gelombang tersebut memiliki amplitudo kecil (umumnya 30–60 cm) sehingga tidak terasa di laut lepas, tetapi amplitudonya membesar saat mendekati pantai. Saat mencapai pantai, tsunami kadang menghantam daratan berupa dinding air raksasa (terutama pada tsunami-tsunami besar), tetapi bentuk yang lebih umum adalah naiknya permukaan air secara tiba-tiba. Kenaikan permukaan air dapat mencapai 15–30 meter, menyebabkan banjir dengan kecepatan arus hingga 90 km/jam, menjangkau beberapa kilometer dari pantai, dan menyebabkan kerusakan dan korban jiwa yang besar. Sebab tsunami yang paling umum adalah gempa bumi bawah laut, terutama yang terjadi di zona penunjaman dengan kekuatan 7,0 skala magnitudo momen atau lebih. Penyebab lainnya adalah longsor, letusan gunung, dan jatuhnya benda besar seperti meteor ke dalam air. Secara geografis, hampir seluruh tsunami terjadi di kawasan Lingkaran Api Pasifik dan kawasan Palung Sumatra di Samudra Hindia. Risiko tsunami dapat dideteksi dengan sistem peringatan dini tsunami yang mengamati gempa-gempa berkekuatan besar dan melakukan analisis data perubahan air laut yang terjadi setelahnya. Jika dianggap ada risiko tsunami, pihak berwenang dapat memberi peringatan atau mengambil tindakan seperti evakuasi. Risiko kerusakan juga dapat dikurangi dengan rancangan tahan tsunami, seperti membuat bangunan dengan ruang luas, serta penggunaan bahan beton bertulang, maupun dengan penyuluhan kepada masyarakat tentang cara menyelamatkan diri dari tsunami, seperti pentingnya mengungsi dan menyiapkan rencana darurat dari jauh-jauh hari. Istilah Kata tsunami adalah serapan dari bahasa Jepang 津波 (tsunami): tsu berarti pelabuhan, dan nami berarti gelombang. Nama ini diperkirakan berasal dari para nelayan Jepang, yang mengamati bahwa kapal-kapal dan bangunan di pelabuhan rusak akibat fenomena ini sekalipun mereka tidak merasakan gelombang besar ketika berada di laut lepas. Oleh orang awam, tsunami kadang disebut \"gelombang pasang\". Namun, istilah yang dulunya populer ditolak para pakar karena fenomena ini tidak ada hubungannya dengan fenomena pasang surut yang diakibatkan gravitasi matahari dan bulan. Para pakar lebih menyukai istilah tsunami, walaupun sebenarnya fenomena ini tidak hanya terjadi di pelabuhan. Beberapa bahasa memiliki padanan untuk istilah tsunami. Contohnya, dalam bahasa Aceh, tsunami disebut ië beuna atau alôn buluël (tergantung daerah). Kata smong dan emong digunakan dalam bahasa-bahasa di Pulau Simeulue, yang berada sebelah barat pantai Sumatra. Dalam bahasa Tamil di pantai timur India, tsunami disebut aazhi peralai. Pemicu Tsunami dapat dipicu oleh gangguan pada dasar laut yang menyebabkan perpindahan sejumlah besar air. Dalam proses kembalinya air yang terganggu ini menuju ekuilibrium atau keadaan tenang, suatu gelombang dapat terbentuk dan menyebar meninggalkan pusat gangguan, sehingga menyebabkan tsunami. Peristiwa-peristiwa yang dapat menyebabkan perpindahan air seperti ini meliputi gempa bumi bawah laut, longsor",
+          "title": "Tsunami",
+          "url": "https://id.wikipedia.org/wiki/Tsunami"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.453,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-04a",
+      "question": "Kenapa gunung berapi banyak terdapat di batas lempeng?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gunung berapi, gunung api atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus. Gunung berapi di Bumi terbentuk dikarenakan keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Oleh karena itu, gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain. Bahaya dari debu vulkanik adalah terhadap penerbangan khususnya pesawat jet karena debu tersebut dapat merusak turbin dari mesin jet. Oleh karenanya gunung berapi banyak ditemukan dekat dengan perbatasan lempeng tektonik.",
+      "sources": [
+        {
+          "title": "Gunung berapi",
+          "url": "https://id.wikipedia.org/wiki/Gunung%20berapi",
+          "doc_id": "wikipedia:Gunung_berapi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9416046738624573,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 505.9982000020682,
+        "retrieve_ms": 307.4159000025247,
+        "rerank_ms": 4646.451000000525,
+        "generate_ms": 2730.36680000223
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gunung_berapi_0",
+        "wikipedia:Gunung_berapi_370",
+        "wikipedia:Gunung_Merapi_370",
+        "wikipedia:Gunung_370",
+        "wikipedia:Tektonika_lempeng_1110",
+        "wikipedia:Bumi_1110",
+        "wikipedia:Tektonika_lempeng_0",
+        "wikipedia:Subduksi_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gunung_berapi_0",
+          "text": "Gunung berapi, gunung api atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus. Gunung berapi di Bumi terbentuk dikarenakan keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Oleh karena itu, gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain. Bahaya dari debu vulkanik adalah terhadap penerbangan khususnya pesawat jet karena debu tersebut dapat merusak turbin dari mesin jet. Letusan besar dapat mempengaruhi suhu dikarenakan asap dan butiran asam sulfat yang dimuntahkan letusan dapat menghalangi matahari dan mendinginkan bagian bawah atmosfer bumi seperti troposfer, tetapi material tersebut juga dapat menyerap panas yang dipancarkan dari bumi sehingga memanaskan stratosfer. Lebih lanjut, istilah \"gunung api\" juga dipakai untuk menamai fenomena pembentukan ice volcano (gunung api es) dan mud volcano (gunung api lumpur). Gunung api es biasa terjadi di daerah garis lintang tinggi yang mempunyai musim dingin bersalju. Gunung berapi terdapat di seluruh dunia, tetapi lokasi gunung berapi yang paling dikenali adalah gunung berapi yang berada di sepanjang busur Cincin Api Pasifik (Pacific Ring of Fire). Busur Cincin Api Pasifik merupakan garis bergeseknya antara dua lempengan tektonik dan lebih, dimana Lempeng Pasifik saling bergesek dengan lempeng-lempeng tetangganya. Gunung berapi dapat dijumpai dalam beberapa bentuk sepanjang masa hidupnya. Gunung berapi yang aktif mungkin berubah fase menjadi separuh aktif, istirahat, sebelum akhirnya menjadi tidak aktif atau mati. Namun gunung berapi mampu istirahat dalam waktu yang sangat lama, lebih dari ribuan tahun sebelum berubah menjadi aktif kembali. Letusan gunung berapi terjadi apabila magma naik melintasi kerak bumi dan muncul di atas permukaan. Apabila gunung berapi meletus, magma yang terkandung di dalam kamar magma di bawah gunung berapi meletus keluar sebagai lava, dimana lava ini dapat berubah menjadi lahar setelah mengalir dan bercampur dengan material-material di permukaan bumi. Selain dari aliran lava, kehancuran yang disebabkan oleh letusan gunung berapi. Ilmu yang mempelajari gunung berapi dinamakan Vulkanologi, dimana ilmu ini mempelajari letusan gunung berapi untuk tujuan memperkirakan kemungkinan letusan yang bisa terjadi dari suatu gunung berapi, sehingga dampak negatif letusan gunung berapi dapat ditekan. Wilayah pembentukan Gunung berapi di Bumi terbentuk dari aktivitas lempeng tektonik di kerak yang saling bergesekan dan menekan satu sama lain. Oleh karenanya gunung berapi banyak ditemukan dekat dengan perbatasan lempeng tektonik. Secara geologis, Wilayah dimana gunung berapi terbentuk dibagi tiga, yaitu: Batas divergen antar lempeng Apabila kedua lempeng tektonik bergerak saling menjauhi satu sama lain, maka",
+          "title": "Gunung berapi",
+          "url": "https://id.wikipedia.org/wiki/Gunung%20berapi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.906,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-04b",
+      "question": "Apa bahaya debu gunung berapi untuk pesawat jet?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gunung berapi, gunung api atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus. Gunung berapi di Bumi terbentuk dikarenakan keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Oleh karena itu, gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain. Bahaya dari debu vulkanik adalah terhadap penerbangan khususnya pesawat jet karena debu tersebut dapat merusak turbin dari mesin jet.",
+      "sources": [
+        {
+          "title": "Gunung berapi",
+          "url": "https://id.wikipedia.org/wiki/Gunung%20berapi",
+          "doc_id": "wikipedia:Gunung_berapi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9848104119300842,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 408.7396999966586,
+        "retrieve_ms": 123.94420000055106,
+        "rerank_ms": 4619.338000004063,
+        "generate_ms": 2872.353699996893
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gunung_berapi_0",
+        "wikipedia:Gunung_Merapi_2220",
+        "wikipedia:Gunung_berapi_2220",
+        "wikipedia:Gunung_Merapi_1110",
+        "wikipedia:Penerbangan_714_ke_Sydney_0",
+        "wikipedia:Tanah_longsor_0",
+        "wikipedia:Gunung_Salak_1110",
+        "wikipedia:Antarktika_5550"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gunung_berapi_0",
+          "text": "Gunung berapi, gunung api atau vulkan secara umum adalah istilah yang dapat didefinisikan sebagai suatu sistem saluran fluida panas (batuan dalam wujud cair atau lava) yang memanjang dari kedalaman sekitar 10 km di bawah permukaan bumi sampai ke permukaan bumi, termasuk endapan hasil akumulasi material yang dikeluarkan pada saat meletus. Gunung berapi di Bumi terbentuk dikarenakan keraknya terpecah menjadi 17 lempeng tektonik utama yang kaku dan mengambang di atas lapisan mantel yang lebih panas dan lunak. Oleh karena itu, gunung berapi di Bumi sering ditemukan di batas divergen dan konvergen dari lempeng tektonik. Gunung berapi biasanya tidak terbentuk di wilayah dua lempeng tektonik bergeser satu sama lain. Bahaya dari debu vulkanik adalah terhadap penerbangan khususnya pesawat jet karena debu tersebut dapat merusak turbin dari mesin jet. Letusan besar dapat mempengaruhi suhu dikarenakan asap dan butiran asam sulfat yang dimuntahkan letusan dapat menghalangi matahari dan mendinginkan bagian bawah atmosfer bumi seperti troposfer, tetapi material tersebut juga dapat menyerap panas yang dipancarkan dari bumi sehingga memanaskan stratosfer. Lebih lanjut, istilah \"gunung api\" juga dipakai untuk menamai fenomena pembentukan ice volcano (gunung api es) dan mud volcano (gunung api lumpur). Gunung api es biasa terjadi di daerah garis lintang tinggi yang mempunyai musim dingin bersalju. Gunung berapi terdapat di seluruh dunia, tetapi lokasi gunung berapi yang paling dikenali adalah gunung berapi yang berada di sepanjang busur Cincin Api Pasifik (Pacific Ring of Fire). Busur Cincin Api Pasifik merupakan garis bergeseknya antara dua lempengan tektonik dan lebih, dimana Lempeng Pasifik saling bergesek dengan lempeng-lempeng tetangganya. Gunung berapi dapat dijumpai dalam beberapa bentuk sepanjang masa hidupnya. Gunung berapi yang aktif mungkin berubah fase menjadi separuh aktif, istirahat, sebelum akhirnya menjadi tidak aktif atau mati. Namun gunung berapi mampu istirahat dalam waktu yang sangat lama, lebih dari ribuan tahun sebelum berubah menjadi aktif kembali. Letusan gunung berapi terjadi apabila magma naik melintasi kerak bumi dan muncul di atas permukaan. Apabila gunung berapi meletus, magma yang terkandung di dalam kamar magma di bawah gunung berapi meletus keluar sebagai lava, dimana lava ini dapat berubah menjadi lahar setelah mengalir dan bercampur dengan material-material di permukaan bumi. Selain dari aliran lava, kehancuran yang disebabkan oleh letusan gunung berapi. Ilmu yang mempelajari gunung berapi dinamakan Vulkanologi, dimana ilmu ini mempelajari letusan gunung berapi untuk tujuan memperkirakan kemungkinan letusan yang bisa terjadi dari suatu gunung berapi, sehingga dampak negatif letusan gunung berapi dapat ditekan. Wilayah pembentukan Gunung berapi di Bumi terbentuk dari aktivitas lempeng tektonik di kerak yang saling bergesekan dan menekan satu sama lain. Oleh karenanya gunung berapi banyak ditemukan dekat dengan perbatasan lempeng tektonik. Secara geologis, Wilayah dimana gunung berapi terbentuk dibagi tiga, yaitu: Batas divergen antar lempeng Apabila kedua lempeng tektonik bergerak saling menjauhi satu sama lain, maka",
+          "title": "Gunung berapi",
+          "url": "https://id.wikipedia.org/wiki/Gunung%20berapi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.781,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-05a",
+      "question": "Internet itu jaringan seperti apa dan pakai protokol apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Internet (lakuran bahasa Inggris dari interconnected network; arti harfiah: \"jaringan yang saling berhubungan\") adalah sistem jaringan komputer yang saling terhubung secara global dengan menggunakan paket protokol internet (TCP/IP) untuk menghubungkan perangkat di seluruh dunia. Ini adalah jaringan dari jaringan yang terdiri dari jaringan privat, publik, akademik, bisnis, dan pemerintah lokal ke lingkup global, dihubungkan oleh beragam teknologi elektronik, nirkabel, dan jaringan optik. Internet membawa beragam sumber daya dan layanan informasi, seperti dokumen hiperteks yang saling terkait dan aplikasi World Wide Web (WWW), surat elektronik, telepon, dan berbagi berkas. Asal usul Internet berasal dari penelitian yang ditugaskan oleh pemerintah federal Amerika Serikat pada tahun 1960-an untuk membangun komunikasi yang kuat dan toleran terhadap kesalahan dengan jaringan komputer. Jaringan prekursor utama, ARPANET, awalnya berfungsi sebagai tulang punggung untuk interkoneksi jaringan akademik dan militer regional pada 1980-an. Sebagian besar media komunikasi tradisional, termasuk telepon, radio, televisi, surat kertas dan surat kabar dibentuk ulang, didefinisikan ulang, atau bahkan dilewati oleh internet, sehingga melahirkan layanan baru seperti email, telepon Internet, televisi Internet, musik online, surat kabar digital, dan situs web streaming video.",
+      "sources": [
+        {
+          "title": "Internet",
+          "url": "https://id.wikipedia.org/wiki/Internet",
+          "doc_id": "wikipedia:Internet"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.7620353102684021,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 716.8003000042518,
+        "retrieve_ms": 296.94040000322275,
+        "rerank_ms": 4592.369400001189,
+        "generate_ms": 5804.458799997519
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Internet_0",
+        "wikipedia:Internet_1480",
+        "wikipedia:Situs_web_0",
+        "wikipedia:Protokol_Transfer_Hiperteks_0",
+        "wikipedia:Situs_web_370",
+        "wikipedia:Internet_1110",
+        "wikipedia:Jaringan_area_lokal_370",
+        "wikipedia:Situs_web_1850"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Internet_0",
+          "text": "Internet (lakuran bahasa Inggris dari interconnected network; arti harfiah: \"jaringan yang saling berhubungan\") adalah sistem jaringan komputer yang saling terhubung secara global dengan menggunakan paket protokol internet (TCP/IP) untuk menghubungkan perangkat di seluruh dunia. Ini adalah jaringan dari jaringan yang terdiri dari jaringan privat, publik, akademik, bisnis, dan pemerintah lokal ke lingkup global, dihubungkan oleh beragam teknologi elektronik, nirkabel, dan jaringan optik. Internet membawa beragam sumber daya dan layanan informasi, seperti dokumen hiperteks yang saling terkait dan aplikasi World Wide Web (WWW), surat elektronik, telepon, dan berbagi berkas. Asal usul Internet berasal dari penelitian yang ditugaskan oleh pemerintah federal Amerika Serikat pada tahun 1960-an untuk membangun komunikasi yang kuat dan toleran terhadap kesalahan dengan jaringan komputer. Jaringan prekursor utama, ARPANET, awalnya berfungsi sebagai tulang punggung untuk interkoneksi jaringan akademik dan militer regional pada 1980-an. Pendanaan National Science Foundation Network sebagai tulang punggung baru pada 1980-an, serta pendanaan swasta untuk ekstensi komersial lainnya, mendorong partisipasi dunia dalam pengembangan teknologi jaringan baru, dan penggabungan banyak jaringan. Keterkaitan jaringan komersial dan perusahaan pada awal 1990-an menandai dimulainya transisi ke internet modern, dan menghasilkan pertumbuhan eksponensial yang berkelanjutan ketika generasi komputer institusional, personal, dan seluler terhubung ke jaringan. Meskipun internet banyak digunakan oleh akademisi sejak 1980-an, komersialisasi memasukkan layanan dan teknologinya ke dalam hampir setiap aspek kehidupan modern. Sebagian besar media komunikasi tradisional, termasuk telepon, radio, televisi, surat kertas dan surat kabar dibentuk ulang, didefinisikan ulang, atau bahkan dilewati oleh internet, sehingga melahirkan layanan baru seperti email, telepon Internet, televisi Internet, musik online, surat kabar digital, dan situs web streaming video. Surat kabar, buku, dan penerbitan cetak lainnya beradaptasi dengan teknologi situs web, atau dibentuk kembali menjadi blogging, feed web, dan agregator berita online. Internet telah memungkinkan dan mempercepat bentuk interaksi pribadi baru melalui pesan instan, forum Internet, dan jejaring sosial. Belanja online telah tumbuh secara eksponensial baik untuk pengecer besar, usaha kecil dan pengusaha, karena memungkinkan perusahaan untuk memperluas kehadiran \"batu bata dan mortir\" mereka untuk melayani pasar yang lebih besar atau bahkan menjual barang dan jasa sepenuhnya online. Layanan bisnis-ke-bisnis dan keuangan di Internet mempengaruhi rantai pasokan di seluruh industri. Internet tidak memiliki tata kelola terpusat tunggal dalam implementasi teknologi atau kebijakan untuk akses dan penggunaan; setiap jaringan konstituen menetapkan kebijakannya sendiri. Definisi melampaui batas dari dua ruang nama utama di Internet, ruang alamat Protokol Internet (alamat IP) dan Sistem Penamaan Domain (DNS), diarahkan oleh organisasi pengelola, Internet Corporation for Assigned Names and Numbers (ICANN). Dasar-dasar teknis dan standardisasi protokol inti adalah kegiatan dari Internet Engineering Task Force (IETF), sebuah organisasi nirlaba dari para peserta internasional yang berafiliasi secara terbuka yang dapat diajak bekerjasama oleh siapa saja dengan kontribusi berkeahlian teknis. Pada November 2006, Internet dimasukkan ke dalam daftar New Seven Wonders",
+          "title": "Internet",
+          "url": "https://id.wikipedia.org/wiki/Internet"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 12.282,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-05b",
+      "question": "Apa saja contoh layanan di Internet?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Internet (lakuran bahasa Inggris dari interconnected network; arti harfiah: \"jaringan yang saling berhubungan\") adalah sistem jaringan komputer yang saling terhubung secara global dengan menggunakan paket protokol internet (TCP/IP) untuk menghubungkan perangkat di seluruh dunia. Ini adalah jaringan dari jaringan yang terdiri dari jaringan privat, publik, akademik, bisnis, dan pemerintah lokal ke lingkup global, dihubungkan oleh beragam teknologi elektronik, nirkabel, dan jaringan optik. Internet membawa beragam sumber daya dan layanan informasi, seperti dokumen hiperteks yang saling terkait dan aplikasi World Wide Web (WWW), surat elektronik, telepon, dan berbagi berkas. Asal usul Internet berasal dari penelitian yang ditugaskan oleh pemerintah federal Amerika Serikat pada tahun 1960-an untuk membangun komunikasi yang kuat dan toleran terhadap kesalahan dengan jaringan komputer. Jaringan prekursor utama, ARPANET, awalnya berfungsi sebagai tulang punggung untuk interkoneksi jaringan akademik dan militer regional pada 1980-an. Di Indonesia, seperti negara berkembang di mana akses Internet dan penetrasi PC sudah cukup tinggi dengan didukungnya Internet murah dan netbook murah, hanya saja di Indonesia operator kurang adil dalam menentukan harga dan bahkan ada salah satu operator yang sengaja membuat \"jebakan\" agar pengguna Internet tersebut membayar lebih mahal.",
+      "sources": [
+        {
+          "title": "Internet",
+          "url": "https://id.wikipedia.org/wiki/Internet",
+          "doc_id": "wikipedia:Internet"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.05842169001698494,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 696.7078000016045,
+        "retrieve_ms": 104.38209999119863,
+        "rerank_ms": 4598.096899993834,
+        "generate_ms": 2986.549000001105
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Internet_0",
+        "wikipedia:Internet_1850",
+        "wikipedia:Situs_web_1850",
+        "wikipedia:Internet_370",
+        "wikipedia:Komunitas_maya_370",
+        "wikipedia:Layanan_web_1110",
+        "wikipedia:Situs_web_370",
+        "wikipedia:Peladen_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Internet_0",
+          "text": "Internet (lakuran bahasa Inggris dari interconnected network; arti harfiah: \"jaringan yang saling berhubungan\") adalah sistem jaringan komputer yang saling terhubung secara global dengan menggunakan paket protokol internet (TCP/IP) untuk menghubungkan perangkat di seluruh dunia. Ini adalah jaringan dari jaringan yang terdiri dari jaringan privat, publik, akademik, bisnis, dan pemerintah lokal ke lingkup global, dihubungkan oleh beragam teknologi elektronik, nirkabel, dan jaringan optik. Internet membawa beragam sumber daya dan layanan informasi, seperti dokumen hiperteks yang saling terkait dan aplikasi World Wide Web (WWW), surat elektronik, telepon, dan berbagi berkas. Asal usul Internet berasal dari penelitian yang ditugaskan oleh pemerintah federal Amerika Serikat pada tahun 1960-an untuk membangun komunikasi yang kuat dan toleran terhadap kesalahan dengan jaringan komputer. Jaringan prekursor utama, ARPANET, awalnya berfungsi sebagai tulang punggung untuk interkoneksi jaringan akademik dan militer regional pada 1980-an. Pendanaan National Science Foundation Network sebagai tulang punggung baru pada 1980-an, serta pendanaan swasta untuk ekstensi komersial lainnya, mendorong partisipasi dunia dalam pengembangan teknologi jaringan baru, dan penggabungan banyak jaringan. Keterkaitan jaringan komersial dan perusahaan pada awal 1990-an menandai dimulainya transisi ke internet modern, dan menghasilkan pertumbuhan eksponensial yang berkelanjutan ketika generasi komputer institusional, personal, dan seluler terhubung ke jaringan. Meskipun internet banyak digunakan oleh akademisi sejak 1980-an, komersialisasi memasukkan layanan dan teknologinya ke dalam hampir setiap aspek kehidupan modern. Sebagian besar media komunikasi tradisional, termasuk telepon, radio, televisi, surat kertas dan surat kabar dibentuk ulang, didefinisikan ulang, atau bahkan dilewati oleh internet, sehingga melahirkan layanan baru seperti email, telepon Internet, televisi Internet, musik online, surat kabar digital, dan situs web streaming video. Surat kabar, buku, dan penerbitan cetak lainnya beradaptasi dengan teknologi situs web, atau dibentuk kembali menjadi blogging, feed web, dan agregator berita online. Internet telah memungkinkan dan mempercepat bentuk interaksi pribadi baru melalui pesan instan, forum Internet, dan jejaring sosial. Belanja online telah tumbuh secara eksponensial baik untuk pengecer besar, usaha kecil dan pengusaha, karena memungkinkan perusahaan untuk memperluas kehadiran \"batu bata dan mortir\" mereka untuk melayani pasar yang lebih besar atau bahkan menjual barang dan jasa sepenuhnya online. Layanan bisnis-ke-bisnis dan keuangan di Internet mempengaruhi rantai pasokan di seluruh industri. Internet tidak memiliki tata kelola terpusat tunggal dalam implementasi teknologi atau kebijakan untuk akses dan penggunaan; setiap jaringan konstituen menetapkan kebijakannya sendiri. Definisi melampaui batas dari dua ruang nama utama di Internet, ruang alamat Protokol Internet (alamat IP) dan Sistem Penamaan Domain (DNS), diarahkan oleh organisasi pengelola, Internet Corporation for Assigned Names and Numbers (ICANN). Dasar-dasar teknis dan standardisasi protokol inti adalah kegiatan dari Internet Engineering Task Force (IETF), sebuah organisasi nirlaba dari para peserta internasional yang berafiliasi secara terbuka yang dapat diajak bekerjasama oleh siapa saja dengan kontribusi berkeahlian teknis. Pada November 2006, Internet dimasukkan ke dalam daftar New Seven Wonders",
+          "title": "Internet",
+          "url": "https://id.wikipedia.org/wiki/Internet"
+        },
+        {
+          "chunk_id": "wikipedia:Internet_1850",
+          "text": "komunitas, Internet juga mempunyai tata tertib tertentu, yang dikenal dengan nama Nettiquette atau dalam bahasa Indonesia dikenal dengan istilah netiket. Untuk di Indonesia selain tata tertib sosial di Internet juga diberlakukan peraturan (UU ITE). Isu moral dan undang-undang Terdapat kebimbangan masyarakat tentang Internet yang berpuncak pada beberapa bahan kontroversi di dalamnya. Pelanggaran hak cipta, pornografi, pencurian identitas, dan pernyataan kebencian (hate speech), adalah biasa dan sulit dijaga. Hingga tahun 2007, Indonesia masih belum memiliki Cyberlaw, padahal draft akademis RUU Cyberlaw sudah dibahas sejak tahun 2000 oleh Ditjen Postel dan Deperindag. UU yang masih ada kaitannya dengan teknologi informasi dan telekomunikasi adalah UU Telekomunikasi tahun 1999. Internet juga disalahkan oleh sebagian orang karena dianggap menjadi sebab kematian. Brandon Vedas meninggal dunia akibat pemakaian narkotik yang melampaui batas dengan semangat dari teman-teman chatting IRCnya. Shawn Woolley bunuh diri karena ketagihan dengan permainan online, Everquest. Brandes ditikam bunuh, dan dimakan oleh Armin Meiwes setelah menjawab iklan dalam Internet. Akses Internet Negara dengan akses Internet yang terbaik termasuk Korea Selatan (50% daripada penduduknya mempunyai akses jalurlebar - Broadband), dan Swedia. Terdapat dua bentuk akses Internet yang umum, yaitu dial-up, dan jalurlebar. Di Indonesia, seperti negara berkembang di mana akses Internet dan penetrasi PC sudah cukup tinggi dengan didukungnya Internet murah dan netbook murah, hanya saja di Indonesia operator kurang adil dalam menentukan harga dan bahkan ada salah satu operator yang sengaja membuat \"jebakan\" agar pengguna Internet tersebut membayar lebih mahal. Lainnya sekitar 42% dari akses Internet melalui fasilitas Public Internet Access seperti warnet, cybercafe, hotspot dll. Tempat umum lainnya yang sering dipakai untuk akses Internet adalah di kampus dan perkantoran. Disamping menggunakan PC (Personal Computer), kita juga dapat mengakses Internet melalui Handphone (HP) menggunakan fasilitas yang disebut GPRS (General Packet Radio Service). GPRS merupakan salah satu standar komunikasi wireless (nirkabel) yang memiliki kecepatan koneksi 115 kbps dan mendukung aplikasi yang lebih luas (grafis dan multimedia). Teknologi GPRS dapat diakses yang mendukung fasilitas tersebut. Pengaturan GPRS pada ponsel tergantung dari operator yang digunakan. Biaya akses Internet dihitung melalui besarnya kapasitas (per-kilobyte) yang diunduh. Dalam hal ini, ukuran besarnya kapasitas yang diunduh untuk akses kecepatan internet terdri dari bps, Kbps, Mbps, dan Gbps. Masing-masing tersebut memiliki satuan yang mengandung makna dan nilai yang berbeda. Sedangkan satuan lainnya, diawali dengan Kilo, Mega, dan Giga. Lalu diakhiri dengan bit per second (bps) yang merupakan masing-masing satuan kecepatan transfer data kecepatan internet. Dengan mengetahui akses internet, masyarakat sebagai pengguna internet tentu bisa memilih koneksi internet terbaik. Penggunaan Internet di tempat umum Internet juga semakin banyak digunakan di tempat umum. Beberapa tempat umum yang menyediakan layanan Internet termasuk perpustakaan, dan Internet cafe/warnet (juga disebut Cyber Cafe). Terdapat juga tempat awam yang menyediakan pusat akses Internet, seperti Internet Kiosk, Public access",
+          "title": "Internet",
+          "url": "https://id.wikipedia.org/wiki/Internet"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.171,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-06a",
+      "question": "Apa yang dimaksud dengan algoritma dalam komputer?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Dalam matematika dan ilmu komputer, algoritme (serapan dari ) adalah rangkaian terbatas dari instruksi-instruksi yang rumit, yang biasanya digunakan untuk menyelesaikan atau menjalankan suatu kelompok masalah komputasi tertentu. Algoritma digunakan sebagai spesifikasi untuk melakukan perhitungan dan pemrosesan data. Algoritma yang lebih mutakhir dapat melakukan deduksi otomatis (disebut sebagai penalaran otomatis) dan menggunakan tes matematis dan logis untuk mengarahkan eksekusi kode melalui berbagai rute (disebut sebagai pengambilan keputusan otomatis). Penggunaan karakteristik manusia sebagai deskriptor mesin secara metaforis telah dipraktekkan oleh Alan Turing dengan terminologi seperti \"memory\", \"search\" dan \"stimulus\". Sebaliknya, heuristika adalah pendekatan untuk pemecahan masalah komputasi yang mungkin tidak sepenuhnya terspesifikasi atau tidak menjamin hasil yang benar atau optimal, terutama dalam ranah masalah komputasi yang mana tidak ada hasil yang benar atau optimal yang terdefinisi dengan baik.",
+      "sources": [
+        {
+          "title": "Algoritma",
+          "url": "https://id.wikipedia.org/wiki/Algoritma",
+          "doc_id": "wikipedia:Algoritma"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9748159646987915,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 686.9833999953698,
+        "retrieve_ms": 68.11520000337623,
+        "rerank_ms": 4571.00850000279,
+        "generate_ms": 3214.289600000484
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Algoritma_0",
+        "wikipedia:Algoritma_740",
+        "wikipedia:Algoritma_1110",
+        "wikipedia:Algoritma_370",
+        "wikipedia:Program_komputer_0",
+        "wikipedia:Ilmu_komputer_740",
+        "wikipedia:Algoritma_3700",
+        "wikipedia:Ilmu_komputer_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Algoritma_0",
+          "text": "Dalam matematika dan ilmu komputer, algoritme (serapan dari ) adalah rangkaian terbatas dari instruksi-instruksi yang rumit, yang biasanya digunakan untuk menyelesaikan atau menjalankan suatu kelompok masalah komputasi tertentu. Algoritma digunakan sebagai spesifikasi untuk melakukan perhitungan dan pemrosesan data. Algoritma yang lebih mutakhir dapat melakukan deduksi otomatis (disebut sebagai penalaran otomatis) dan menggunakan tes matematis dan logis untuk mengarahkan eksekusi kode melalui berbagai rute (disebut sebagai pengambilan keputusan otomatis). Penggunaan karakteristik manusia sebagai deskriptor mesin secara metaforis telah dipraktekkan oleh Alan Turing dengan terminologi seperti \"memory\", \"search\" dan \"stimulus\". Sebaliknya, heuristika adalah pendekatan untuk pemecahan masalah komputasi yang mungkin tidak sepenuhnya terspesifikasi atau tidak menjamin hasil yang benar atau optimal, terutama dalam ranah masalah komputasi yang mana tidak ada hasil yang benar atau optimal yang terdefinisi dengan baik. Sebagai metode yang efektif, algoritma dapat diekspresikan dalam jumlah ruang dan waktu yang terbatas, dan dalam bahasa formal yang terdefinisi dengan baik untuk menghitung suatu fungsi. Dimulai dari tataran awal dan input awal (bisa jadi kosong), instruksi-instruksi yang ada menggambarkan sebuah komputasi yang, ketika dieksekusi, berjalan melalui sejumlah tataran dengan jumlah terhingga yang terdefinisi dengan baik, yang pada akhirnya menghasilkan \"output\" dan berakhir pada tataran final akhir. Transisi dari satu tataran ke tataran berikutnya tidak selalu bersifat menentukan; beberapa algoritme, yang dikenal sebagai algoritme acak, menggabungkan input acak. Sejarah Konsep algoritma telah ada sejak zaman prasejarah. Algoritma aritmatika, seperti algoritma divisi, digunakan oleh matematikawan Babilonia kuno sekitar tahun 2500 SM dan matematikawan Mesir sekitar tahun 1550 SM. Matematikawan Yunani kemudian juga menggunakan algoritma pada 240 SM sebagaimana yang terdapat pada Tapis Eratosthenes untuk menemukan bilangan prima, dan Algoritma Euklides untuk menemukan pembagi persekutuan terbesar dari dua bilangan. Matematikawan Arab seperti al-Kindi pada abad ke-9 menggunakan algoritma kriptografi untuk pemecahan kode, berdasarkan analisis frekuensi. Kata algoritma berasal dari nama matematikawan Persia abad ke-9, Muḥammad bin Mūsā al-Khwārizmī, yang nisbah-nya (yang mengidentifikasikannya sebagai seseorang yang berasal dari Khwarezmia) dilatinkan sebagai Algoritmi (bahasa Persia yang diarabkan: الخوارزمی sekitar: 780-850). Namanya bermakna 'yang berasal dari (daerah) Khwarezmia', sebuah daerah yang dulunya merupakan bagian dari Iran Raya dan sekarang sebagai bagian dari Uzbekistan. Sekitar tahun 825, Al-Khwarizmi menulis sebuah risalah berbahasa Arab tentang sistem angka Hindu-Arab, yang diterjemahkan ke dalam bahasa Latin selama abad ke-12. Naskah ini dimulai dengan frasa Dixit Algorizmi ('Maka berkatalah Al-Khwarizmi'), di mana \"Algorizmi\" di sini adalah Latinisasi penerjemah akan nama Al-Khwarizmi. Bukunya yang bernama Aljabar menjadi salah satu buku matematikawan yang paling banyak dibaca di Eropa pada abad pertengahan. Dalam bahasa Latin abad pertengahan, kata algorismus, yang merupakan pengadaptasian dari namanya, menjadi kata yang bermakna \"sistem bilangan desimal\". Pada abad ke-15, di bawah pengaruh kata Yunani ἀριθμός (arithmos), 'angka' (lih. 'aritmatika'), kata Latin-nya diubah menjadi algorithmus. Dalam bahasa Inggris, kata algorithm pertama kali",
+          "title": "Algoritma",
+          "url": "https://id.wikipedia.org/wiki/Algoritma"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.282,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-06b",
+      "question": "Algoritma digunakan untuk apa?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Dalam matematika dan ilmu komputer, algoritme (serapan dari ) adalah rangkaian terbatas dari instruksi-instruksi yang rumit, yang biasanya digunakan untuk menyelesaikan atau menjalankan suatu kelompok masalah komputasi tertentu. Algoritma digunakan sebagai spesifikasi untuk melakukan perhitungan dan pemrosesan data. Algoritma yang lebih mutakhir dapat melakukan deduksi otomatis (disebut sebagai penalaran otomatis) dan menggunakan tes matematis dan logis untuk mengarahkan eksekusi kode melalui berbagai rute (disebut sebagai pengambilan keputusan otomatis). Penggunaan karakteristik manusia sebagai deskriptor mesin secara metaforis telah dipraktekkan oleh Alan Turing dengan terminologi seperti \"memory\", \"search\" dan \"stimulus\". Sebaliknya, heuristika adalah pendekatan untuk pemecahan masalah komputasi yang mungkin tidak sepenuhnya terspesifikasi atau tidak menjamin hasil yang benar atau optimal, terutama dalam ranah masalah komputasi yang mana tidak ada hasil yang benar atau optimal yang terdefinisi dengan baik.",
+      "sources": [
+        {
+          "title": "Algoritma",
+          "url": "https://id.wikipedia.org/wiki/Algoritma",
+          "doc_id": "wikipedia:Algoritma"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9738014340400696,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 648.2764999964274,
+        "retrieve_ms": 95.15499999542953,
+        "rerank_ms": 4571.628300000157,
+        "generate_ms": 2653.8690000015777
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Algoritma_0",
+        "wikipedia:Algoritma_6290",
+        "wikipedia:Aritmetika_0",
+        "wikipedia:Algoritma_740",
+        "wikipedia:Algoritma_370",
+        "wikipedia:Algoritma_1110",
+        "wikipedia:Algoritma_4070",
+        "wikipedia:Algoritma_3700"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Algoritma_0",
+          "text": "Dalam matematika dan ilmu komputer, algoritme (serapan dari ) adalah rangkaian terbatas dari instruksi-instruksi yang rumit, yang biasanya digunakan untuk menyelesaikan atau menjalankan suatu kelompok masalah komputasi tertentu. Algoritma digunakan sebagai spesifikasi untuk melakukan perhitungan dan pemrosesan data. Algoritma yang lebih mutakhir dapat melakukan deduksi otomatis (disebut sebagai penalaran otomatis) dan menggunakan tes matematis dan logis untuk mengarahkan eksekusi kode melalui berbagai rute (disebut sebagai pengambilan keputusan otomatis). Penggunaan karakteristik manusia sebagai deskriptor mesin secara metaforis telah dipraktekkan oleh Alan Turing dengan terminologi seperti \"memory\", \"search\" dan \"stimulus\". Sebaliknya, heuristika adalah pendekatan untuk pemecahan masalah komputasi yang mungkin tidak sepenuhnya terspesifikasi atau tidak menjamin hasil yang benar atau optimal, terutama dalam ranah masalah komputasi yang mana tidak ada hasil yang benar atau optimal yang terdefinisi dengan baik. Sebagai metode yang efektif, algoritma dapat diekspresikan dalam jumlah ruang dan waktu yang terbatas, dan dalam bahasa formal yang terdefinisi dengan baik untuk menghitung suatu fungsi. Dimulai dari tataran awal dan input awal (bisa jadi kosong), instruksi-instruksi yang ada menggambarkan sebuah komputasi yang, ketika dieksekusi, berjalan melalui sejumlah tataran dengan jumlah terhingga yang terdefinisi dengan baik, yang pada akhirnya menghasilkan \"output\" dan berakhir pada tataran final akhir. Transisi dari satu tataran ke tataran berikutnya tidak selalu bersifat menentukan; beberapa algoritme, yang dikenal sebagai algoritme acak, menggabungkan input acak. Sejarah Konsep algoritma telah ada sejak zaman prasejarah. Algoritma aritmatika, seperti algoritma divisi, digunakan oleh matematikawan Babilonia kuno sekitar tahun 2500 SM dan matematikawan Mesir sekitar tahun 1550 SM. Matematikawan Yunani kemudian juga menggunakan algoritma pada 240 SM sebagaimana yang terdapat pada Tapis Eratosthenes untuk menemukan bilangan prima, dan Algoritma Euklides untuk menemukan pembagi persekutuan terbesar dari dua bilangan. Matematikawan Arab seperti al-Kindi pada abad ke-9 menggunakan algoritma kriptografi untuk pemecahan kode, berdasarkan analisis frekuensi. Kata algoritma berasal dari nama matematikawan Persia abad ke-9, Muḥammad bin Mūsā al-Khwārizmī, yang nisbah-nya (yang mengidentifikasikannya sebagai seseorang yang berasal dari Khwarezmia) dilatinkan sebagai Algoritmi (bahasa Persia yang diarabkan: الخوارزمی sekitar: 780-850). Namanya bermakna 'yang berasal dari (daerah) Khwarezmia', sebuah daerah yang dulunya merupakan bagian dari Iran Raya dan sekarang sebagai bagian dari Uzbekistan. Sekitar tahun 825, Al-Khwarizmi menulis sebuah risalah berbahasa Arab tentang sistem angka Hindu-Arab, yang diterjemahkan ke dalam bahasa Latin selama abad ke-12. Naskah ini dimulai dengan frasa Dixit Algorizmi ('Maka berkatalah Al-Khwarizmi'), di mana \"Algorizmi\" di sini adalah Latinisasi penerjemah akan nama Al-Khwarizmi. Bukunya yang bernama Aljabar menjadi salah satu buku matematikawan yang paling banyak dibaca di Eropa pada abad pertengahan. Dalam bahasa Latin abad pertengahan, kata algorismus, yang merupakan pengadaptasian dari namanya, menjadi kata yang bermakna \"sistem bilangan desimal\". Pada abad ke-15, di bawah pengaruh kata Yunani ἀριθμός (arithmos), 'angka' (lih. 'aritmatika'), kata Latin-nya diubah menjadi algorithmus. Dalam bahasa Inggris, kata algorithm pertama kali",
+          "title": "Algoritma",
+          "url": "https://id.wikipedia.org/wiki/Algoritma"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.75,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-07a",
+      "question": "Gravitasi itu apa sih?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gravitasi adalah fenomena alam di mana semua hal yang memiliki massa atau energi di alam semesta—termasuk planet, bintang, galaksi, dan bahkan cahaya—saling tarik-menarik satu sama lain. Di bumi, gravitasi menyebabkan benda fisik memiliki berat, gravitasi Bulan menyebabkan air laut pasang laut, dan gravitasi matahari mengakibatkan planet dan beragam objek lainnya berada pada orbitnya masing-masing tata surya. Gaya gravitasi dari materi di ruang angkasa yang ada di alam semesta menyebabkan materi tersebut mulai berkumpul, membentuk bintang dan menyebabkan bintang-bintang tersebut berkumpul membentuk galaksi sehingga dapat dikatakan struktur berskala besar dalam alam semesta diciptakan oleh gravitasi. Gravitasi memiliki bentang nilai tak terbatas. Walaupun demikian, efeknya akan semakin melemah seiring suatu objek berjarak semakin jauh.",
+      "sources": [
+        {
+          "title": "Gravitasi",
+          "url": "https://id.wikipedia.org/wiki/Gravitasi",
+          "doc_id": "wikipedia:Gravitasi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9531481266021729,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 627.5880999965011,
+        "retrieve_ms": 55.24390000209678,
+        "rerank_ms": 4568.173699997715,
+        "generate_ms": 3025.525099998049
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gravitasi_0",
+        "wikipedia:Geofisika_370",
+        "wikipedia:Gravitasi_370",
+        "wikipedia:Gaya_(fisika)_740",
+        "wikipedia:Isaac_Newton_1850",
+        "wikipedia:Massa_740",
+        "wikipedia:Relativitas_umum_370",
+        "wikipedia:Relativitas_khusus_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gravitasi_0",
+          "text": "Gravitasi adalah fenomena alam di mana semua hal yang memiliki massa atau energi di alam semesta—termasuk planet, bintang, galaksi, dan bahkan cahaya—saling tarik-menarik satu sama lain. Di bumi, gravitasi menyebabkan benda fisik memiliki berat, gravitasi Bulan menyebabkan air laut pasang laut, dan gravitasi matahari mengakibatkan planet dan beragam objek lainnya berada pada orbitnya masing-masing tata surya. Gaya gravitasi dari materi di ruang angkasa yang ada di alam semesta menyebabkan materi tersebut mulai berkumpul, membentuk bintang dan menyebabkan bintang-bintang tersebut berkumpul membentuk galaksi sehingga dapat dikatakan struktur berskala besar dalam alam semesta diciptakan oleh gravitasi. Gravitasi memiliki bentang nilai tak terbatas. Walaupun demikian, efeknya akan semakin melemah seiring suatu objek berjarak semakin jauh. Fisika modern paling akurat mendeskripsikan gravitasi menggunakan teori relativitas umum yang diajukan oleh Albert Einstein pada 1915, yang menjabarkan gravitasi bukan sebagai sebuah gaya, namun sebagai konsekuensi dari massa yang bergerak \"lurus\" dalam sebuah kelengkungan ruang-waktu yang disebabkan oleh distribusi massa yang tidak merata. Contoh paling ekstrim dari kelengkungan ruang-waktu tersebut adalah lubang hitam, di mana tiada suatu benda apapun, bahkan cahaya, dapat lolos begitu ia melewati horizon peristiwa lubang hitam. Namun, untuk kebanyakan kasus, gravitasi dapat dijelaskan oleh hukum gravitasi universal Newton yang lebih sederhana. Newton menjabarkan gravitasi sebagai sebuah gaya yang menyebabkan dua benda fisik untuk saling tarik-menarik satu sama lainnya, dengan daya yang sebanding dengan massa yang dihasilkan dan berbanding terbalik dengan jarak di antara kedua benda dikuadratkan. Beberapa teori yang belum dapat dibuktikan menyebutkan bahwa gaya gravitasi timbul karena adanya partikel graviton dalam setiap atom. Hukum Gravitasi Universal Newton Hukum gravitasi universal Newton dirumuskan sebagai berikut: Setiap massa menarik massa titik lainnya dengan gaya segaris dengan garis yang menghubungkan kedua titik. Besar gaya tersebut berbanding lurus dengan perkalian kedua massa tersebut dan berbanding terbalik dengan kuadrat jarak antara kedua massa titik tersebut. F adalah besar dari gaya gravitasi antara kedua massa titik tersebut G adalah konstanta gravitasi m1 adalah besar massa titik pertama m2 adalah besar massa titik kedua r adalah jarak antara kedua massa titik, dan g adalah percepatan gravitasi = Dalam Sistem Internasional, F diukur dalam newton (N), m1 dan m2 dalam kilogram (kg), r dalam meter (m), dan konstanta G kira-kira sama dengan 6,67 × 10−11 N m2 kg−2. Dari persamaan ini dapat diturunkan persamaan untuk menghitung berat. Berat suatu benda adalah hasil kali massa benda tersebut dengan percepatan gravitasi bumi. Persamaan tersebut dapat dituliskan sebagai berikut: . W adalah gaya berat benda tersebut, m adalah massa dan g adalah percepatan gravitasi. Percepatan gravitasi ini berbeda-beda dari satu tempat. Sejarah teori gravitasi Revolusi ilmiah Penelitian modern dalam teori gravitasi dimulai dengan kerja Galileo Galilei di akhir abad ke-16 dan awal abad ke-17. Dengan hasil percobaannya menjatuhkan bola dari Menara Pisa, dan",
+          "title": "Gravitasi",
+          "url": "https://id.wikipedia.org/wiki/Gravitasi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.093,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-07b",
+      "question": "Apa hubungan gravitasi Bulan dengan air laut?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Gravitasi adalah fenomena alam di mana semua hal yang memiliki massa atau energi di alam semesta—termasuk planet, bintang, galaksi, dan bahkan cahaya—saling tarik-menarik satu sama lain. Di bumi, gravitasi menyebabkan benda fisik memiliki berat, gravitasi Bulan menyebabkan air laut pasang laut, dan gravitasi matahari mengakibatkan planet dan beragam objek lainnya berada pada orbitnya masing-masing tata surya. Gaya gravitasi dari materi di ruang angkasa yang ada di alam semesta menyebabkan materi tersebut mulai berkumpul, membentuk bintang dan menyebabkan bintang-bintang tersebut berkumpul membentuk galaksi sehingga dapat dikatakan struktur berskala besar dalam alam semesta diciptakan oleh gravitasi. Gravitasi memiliki bentang nilai tak terbatas. Walaupun demikian, efeknya akan semakin melemah seiring suatu objek berjarak semakin jauh.",
+      "sources": [
+        {
+          "title": "Gravitasi",
+          "url": "https://id.wikipedia.org/wiki/Gravitasi",
+          "doc_id": "wikipedia:Gravitasi"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.6774640083312988,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 668.7860999954864,
+        "retrieve_ms": 147.13060000212863,
+        "rerank_ms": 4658.785999999964,
+        "generate_ms": 2558.321699994849
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Gravitasi_0",
+        "wikipedia:Laut_2220",
+        "wikipedia:Bumi_0",
+        "wikipedia:Air_0",
+        "wikipedia:Bumi_6290",
+        "wikipedia:Tenaga_air_0",
+        "wikipedia:Bulan_6660",
+        "wikipedia:Bulan_3330"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Gravitasi_0",
+          "text": "Gravitasi adalah fenomena alam di mana semua hal yang memiliki massa atau energi di alam semesta—termasuk planet, bintang, galaksi, dan bahkan cahaya—saling tarik-menarik satu sama lain. Di bumi, gravitasi menyebabkan benda fisik memiliki berat, gravitasi Bulan menyebabkan air laut pasang laut, dan gravitasi matahari mengakibatkan planet dan beragam objek lainnya berada pada orbitnya masing-masing tata surya. Gaya gravitasi dari materi di ruang angkasa yang ada di alam semesta menyebabkan materi tersebut mulai berkumpul, membentuk bintang dan menyebabkan bintang-bintang tersebut berkumpul membentuk galaksi sehingga dapat dikatakan struktur berskala besar dalam alam semesta diciptakan oleh gravitasi. Gravitasi memiliki bentang nilai tak terbatas. Walaupun demikian, efeknya akan semakin melemah seiring suatu objek berjarak semakin jauh. Fisika modern paling akurat mendeskripsikan gravitasi menggunakan teori relativitas umum yang diajukan oleh Albert Einstein pada 1915, yang menjabarkan gravitasi bukan sebagai sebuah gaya, namun sebagai konsekuensi dari massa yang bergerak \"lurus\" dalam sebuah kelengkungan ruang-waktu yang disebabkan oleh distribusi massa yang tidak merata. Contoh paling ekstrim dari kelengkungan ruang-waktu tersebut adalah lubang hitam, di mana tiada suatu benda apapun, bahkan cahaya, dapat lolos begitu ia melewati horizon peristiwa lubang hitam. Namun, untuk kebanyakan kasus, gravitasi dapat dijelaskan oleh hukum gravitasi universal Newton yang lebih sederhana. Newton menjabarkan gravitasi sebagai sebuah gaya yang menyebabkan dua benda fisik untuk saling tarik-menarik satu sama lainnya, dengan daya yang sebanding dengan massa yang dihasilkan dan berbanding terbalik dengan jarak di antara kedua benda dikuadratkan. Beberapa teori yang belum dapat dibuktikan menyebutkan bahwa gaya gravitasi timbul karena adanya partikel graviton dalam setiap atom. Hukum Gravitasi Universal Newton Hukum gravitasi universal Newton dirumuskan sebagai berikut: Setiap massa menarik massa titik lainnya dengan gaya segaris dengan garis yang menghubungkan kedua titik. Besar gaya tersebut berbanding lurus dengan perkalian kedua massa tersebut dan berbanding terbalik dengan kuadrat jarak antara kedua massa titik tersebut. F adalah besar dari gaya gravitasi antara kedua massa titik tersebut G adalah konstanta gravitasi m1 adalah besar massa titik pertama m2 adalah besar massa titik kedua r adalah jarak antara kedua massa titik, dan g adalah percepatan gravitasi = Dalam Sistem Internasional, F diukur dalam newton (N), m1 dan m2 dalam kilogram (kg), r dalam meter (m), dan konstanta G kira-kira sama dengan 6,67 × 10−11 N m2 kg−2. Dari persamaan ini dapat diturunkan persamaan untuk menghitung berat. Berat suatu benda adalah hasil kali massa benda tersebut dengan percepatan gravitasi bumi. Persamaan tersebut dapat dituliskan sebagai berikut: . W adalah gaya berat benda tersebut, m adalah massa dan g adalah percepatan gravitasi. Percepatan gravitasi ini berbeda-beda dari satu tempat. Sejarah teori gravitasi Revolusi ilmiah Penelitian modern dalam teori gravitasi dimulai dengan kerja Galileo Galilei di akhir abad ke-16 dan awal abad ke-17. Dengan hasil percobaannya menjatuhkan bola dari Menara Pisa, dan",
+          "title": "Gravitasi",
+          "url": "https://id.wikipedia.org/wiki/Gravitasi"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.844,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-08a",
+      "question": "Bagaimana hujan terbentuk dari uap air?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Hujan (bahasa Inggris: Rain) adalah sebuah presipitasi berwujud cairan, berbeda dengan presipitasi non-cair seperti salju, batu es dan campuran hujan dengan salju (slit). Hujan memerlukan keberadaan lapisan atmosfer tebal agar dapat menemui suhu di atas titik leleh es di dekat dan di atas permukaan Bumi. Di Bumi, hujan adalah proses kondensasi uap air di atmosfer menjadi butir air yang cukup berat untuk jatuh dan biasanya tiba di daratan. Dua proses yang mungkin terjadi bersamaan dapat mendorong udara semakin jenuh menjelang hujan, yaitu pendinginan udara atau penambahan uap air ke udara. Virga adalah presipitasi yang jatuh ke Bumi namun menguap sebelum mencapai daratan; inilah satu cara penjenuhan udara.",
+      "sources": [
+        {
+          "title": "Hujan",
+          "url": "https://id.wikipedia.org/wiki/Hujan",
+          "doc_id": "wikipedia:Hujan"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.4870309829711914,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 762.76830000279,
+        "retrieve_ms": 95.13870000228053,
+        "rerank_ms": 4628.265200000897,
+        "generate_ms": 2850.793199999316
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Hujan_0",
+        "wikipedia:Salju_0",
+        "wikipedia:Hujan_740",
+        "wikipedia:Uap_air_0",
+        "wikipedia:Cuaca_370",
+        "wikipedia:Angin_1480",
+        "wikipedia:Hujan_370",
+        "wikipedia:Hujan_asam_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Hujan_0",
+          "text": "Hujan (bahasa Inggris: Rain) adalah sebuah presipitasi berwujud cairan, berbeda dengan presipitasi non-cair seperti salju, batu es dan campuran hujan dengan salju (slit). Hujan memerlukan keberadaan lapisan atmosfer tebal agar dapat menemui suhu di atas titik leleh es di dekat dan di atas permukaan Bumi. Di Bumi, hujan adalah proses kondensasi uap air di atmosfer menjadi butir air yang cukup berat untuk jatuh dan biasanya tiba di daratan. Dua proses yang mungkin terjadi bersamaan dapat mendorong udara semakin jenuh menjelang hujan, yaitu pendinginan udara atau penambahan uap air ke udara. Virga adalah presipitasi yang jatuh ke Bumi namun menguap sebelum mencapai daratan; inilah satu cara penjenuhan udara. Presipitasi terbentuk melalui tabrakan antara butir air atau kristal es dengan awan. Butir hujan memiliki ukuran yang beragam mulai dari pepat, mirip panekuk (butir besar), hingga bola kecil (butir kecil). Kelembapan yang bergerak di sepanjang zona perbedaan suhu dan kelembapan tiga dimensi yang disebut front cuaca adalah metode utama dalam pembuatan hujan. Jika pada saat itu terdapat kelembapan dan gerakan ke atas yang cukup, hujan akan jatuh dari awan konvektif (awan dengan gerakan kuat ke atas) seperti kumulonimbus (badai petir) yang dapat terkumpul menjadi ikatan hujan sempit. Di kawasan pegunungan, hujan deras bisa terjadi jika aliran atas lembah meningkat di sisi atas angin permukaan pada ketinggian yang memaksa udara lembap mengembun dan jatuh sebagai hujan di sepanjang sisi pegunungan. Di sisi bawah angin pegunungan, iklim gurun dapat terjadi karena udara kering yang diakibatkan aliran bawah lembah yang mengakibatkan pemanasan dan pengeringan massa udara. Pergerakan truf monsun, atau zona konvergensi intertropis, membawa musim hujan ke iklim sabana. Hujan adalah sumber utama air tawar di sebagian besar daerah di dunia, menyediakan kondisi cocok untuk keragaman ekosistem, juga air untuk pembangkit listrik hidroelektrik dan irigasi ladang. Curah hujan dihitung menggunakan pengukur hujan. Jumlah curah hujan dihitung secara aktif oleh radar cuaca dan secara pasif oleh satelit cuaca. Dampak pulau panas perkotaan mendorong peningkatan curah hujan dalam jumlah dan intensitasnya di bawah angin perkotaan. Pemanasan global juga dapat mengakibatkan perubahan pola hujan di seluruh dunia, termasuk suasana hujan di timur Amerika Utara dan suasana kering di wilayah tropis. Hujan adalah komponen utama dalam siklus air dan penyedia utama air tawar di planet ini. Curah hujan rata-rata tahunan global adalah . Sistem pengelompokan iklim seperti sistem pengelompokan iklim Köppen menggunakan curah hujan rata-rata tahunan untuk membantu membedakan kawasan-kawasan iklim. Antartika adalah benua terkering di Bumi. Di daerah lain, hujan juga pernah turun dengan kandungan metana, besi, neon, dan asam sulfur. Pembentukan Udara lembap Udara berisikan uap air dan sejumlah air dalam massa udara kering, disebut Rasio Pencampuran, diukur dalam satuan gram air per kilogram udara kering (g/kg). Jumlah kelembapan di udara juga disebut sebagai kelembapan relatif; yaitu persentase",
+          "title": "Hujan",
+          "url": "https://id.wikipedia.org/wiki/Hujan"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.094,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-08b",
+      "question": "Apa yang disebut virga dalam pembahasan hujan?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Hujan (bahasa Inggris: Rain) adalah sebuah presipitasi berwujud cairan, berbeda dengan presipitasi non-cair seperti salju, batu es dan campuran hujan dengan salju (slit). Hujan memerlukan keberadaan lapisan atmosfer tebal agar dapat menemui suhu di atas titik leleh es di dekat dan di atas permukaan Bumi. Di Bumi, hujan adalah proses kondensasi uap air di atmosfer menjadi butir air yang cukup berat untuk jatuh dan biasanya tiba di daratan. Dua proses yang mungkin terjadi bersamaan dapat mendorong udara semakin jenuh menjelang hujan, yaitu pendinginan udara atau penambahan uap air ke udara. Virga adalah presipitasi yang jatuh ke Bumi namun menguap sebelum mencapai daratan; inilah satu cara penjenuhan udara. Hujan adalah sumber utama air tawar di sebagian besar daerah di dunia, menyediakan kondisi cocok untuk keragaman ekosistem, juga air untuk pembangkit listrik hidroelektrik dan irigasi ladang.",
+      "sources": [
+        {
+          "title": "Hujan",
+          "url": "https://id.wikipedia.org/wiki/Hujan",
+          "doc_id": "wikipedia:Hujan"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9619306921958923,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 799.4704000011552,
+        "retrieve_ms": 119.32389999856241,
+        "rerank_ms": 4627.371599999606,
+        "generate_ms": 2854.821799999627
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Hujan_0",
+        "wikipedia:Cuaca_370",
+        "wikipedia:Salju_0",
+        "wikipedia:Siklon_tropis_370",
+        "wikipedia:Hujan_740",
+        "wikipedia:Hujan_370",
+        "wikipedia:Hujan_4070",
+        "wikipedia:Sungai_0"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Hujan_0",
+          "text": "Hujan (bahasa Inggris: Rain) adalah sebuah presipitasi berwujud cairan, berbeda dengan presipitasi non-cair seperti salju, batu es dan campuran hujan dengan salju (slit). Hujan memerlukan keberadaan lapisan atmosfer tebal agar dapat menemui suhu di atas titik leleh es di dekat dan di atas permukaan Bumi. Di Bumi, hujan adalah proses kondensasi uap air di atmosfer menjadi butir air yang cukup berat untuk jatuh dan biasanya tiba di daratan. Dua proses yang mungkin terjadi bersamaan dapat mendorong udara semakin jenuh menjelang hujan, yaitu pendinginan udara atau penambahan uap air ke udara. Virga adalah presipitasi yang jatuh ke Bumi namun menguap sebelum mencapai daratan; inilah satu cara penjenuhan udara. Presipitasi terbentuk melalui tabrakan antara butir air atau kristal es dengan awan. Butir hujan memiliki ukuran yang beragam mulai dari pepat, mirip panekuk (butir besar), hingga bola kecil (butir kecil). Kelembapan yang bergerak di sepanjang zona perbedaan suhu dan kelembapan tiga dimensi yang disebut front cuaca adalah metode utama dalam pembuatan hujan. Jika pada saat itu terdapat kelembapan dan gerakan ke atas yang cukup, hujan akan jatuh dari awan konvektif (awan dengan gerakan kuat ke atas) seperti kumulonimbus (badai petir) yang dapat terkumpul menjadi ikatan hujan sempit. Di kawasan pegunungan, hujan deras bisa terjadi jika aliran atas lembah meningkat di sisi atas angin permukaan pada ketinggian yang memaksa udara lembap mengembun dan jatuh sebagai hujan di sepanjang sisi pegunungan. Di sisi bawah angin pegunungan, iklim gurun dapat terjadi karena udara kering yang diakibatkan aliran bawah lembah yang mengakibatkan pemanasan dan pengeringan massa udara. Pergerakan truf monsun, atau zona konvergensi intertropis, membawa musim hujan ke iklim sabana. Hujan adalah sumber utama air tawar di sebagian besar daerah di dunia, menyediakan kondisi cocok untuk keragaman ekosistem, juga air untuk pembangkit listrik hidroelektrik dan irigasi ladang. Curah hujan dihitung menggunakan pengukur hujan. Jumlah curah hujan dihitung secara aktif oleh radar cuaca dan secara pasif oleh satelit cuaca. Dampak pulau panas perkotaan mendorong peningkatan curah hujan dalam jumlah dan intensitasnya di bawah angin perkotaan. Pemanasan global juga dapat mengakibatkan perubahan pola hujan di seluruh dunia, termasuk suasana hujan di timur Amerika Utara dan suasana kering di wilayah tropis. Hujan adalah komponen utama dalam siklus air dan penyedia utama air tawar di planet ini. Curah hujan rata-rata tahunan global adalah . Sistem pengelompokan iklim seperti sistem pengelompokan iklim Köppen menggunakan curah hujan rata-rata tahunan untuk membantu membedakan kawasan-kawasan iklim. Antartika adalah benua terkering di Bumi. Di daerah lain, hujan juga pernah turun dengan kandungan metana, besi, neon, dan asam sulfur. Pembentukan Udara lembap Udara berisikan uap air dan sejumlah air dalam massa udara kering, disebut Rasio Pencampuran, diukur dalam satuan gram air per kilogram udara kering (g/kg). Jumlah kelembapan di udara juga disebut sebagai kelembapan relatif; yaitu persentase",
+          "title": "Hujan",
+          "url": "https://id.wikipedia.org/wiki/Hujan"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 9.234,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-09a",
+      "question": "Karbohidrat tersusun dari atom apa saja?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Karbohidrat ('hidrat dari karbon'), hidrat arang, atau sakarida (dari bahasa Yunani σάκχαρον, sákcharon, berarti \"gula\") adalah biomolekul yang terdiri dari atom karbon (C), hidrogen (H), dan oksigen (O), biasanya dengan perbandingan atom hidrogen–oksigen 2:1 (seperti pada molekul air) dan rumus empiris (dengan m bisa saja sama atau berbeda dengan n). Namun, tidak semua karbohidrat sesuai dengan definisi stoikiometri ini (misalnya asam uronat dan gula deoksi seperti fukosa) dan ada pula yang mengandung nitrogen, fosforus, atau belerang. Selain itu, tidak semua bahan kimia yang sesuai dengan definisi ini secara otomatis diklasifikasikan sebagai karbohidrat (misalnya formaldehida). Secara biokimia, karbohidrat mengandung gugus fungsi karbonil (sebagai aldehida atau keton) dan banyak gugus hidroksil (–OH), atau senyawa yang menghasilkan senyawa-senyawa ini bila dihidrolisis. Bentuk molekul karbohidrat paling sederhana terdiri dari satu molekul gula sederhana yang disebut monosakarida, misalnya glukosa, galaktosa, dan fruktosa. Monosakarida Monosakarida merupakan karbohidrat paling sederhana karena molekulnya hanya terdiri atas beberapa atom karbon dan tidak dapat diuraikan dengan cara hidrolisis menjadi karbohidrat yang lebih kecil.",
+      "sources": [
+        {
+          "title": "Karbohidrat",
+          "url": "https://id.wikipedia.org/wiki/Karbohidrat",
+          "doc_id": "wikipedia:Karbohidrat"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9587289690971375,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 602.829000003112,
+        "retrieve_ms": 79.59239999763668,
+        "rerank_ms": 4629.6704999986105,
+        "generate_ms": 2671.638299994811
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Karbohidrat_0",
+        "wikipedia:Glukosa_0",
+        "wikipedia:Karbon_0",
+        "wikipedia:Karbohidrat_370",
+        "wikipedia:Monosakarida_0",
+        "wikipedia:Karbohidrat_740",
+        "wikipedia:Karbohidrat_2590",
+        "wikipedia:Biokimia_740"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Karbohidrat_0",
+          "text": "Karbohidrat ('hidrat dari karbon'), hidrat arang, atau sakarida (dari bahasa Yunani σάκχαρον, sákcharon, berarti \"gula\") adalah biomolekul yang terdiri dari atom karbon (C), hidrogen (H), dan oksigen (O), biasanya dengan perbandingan atom hidrogen–oksigen 2:1 (seperti pada molekul air) dan rumus empiris (dengan m bisa saja sama atau berbeda dengan n). Namun, tidak semua karbohidrat sesuai dengan definisi stoikiometri ini (misalnya asam uronat dan gula deoksi seperti fukosa) dan ada pula yang mengandung nitrogen, fosforus, atau belerang. Selain itu, tidak semua bahan kimia yang sesuai dengan definisi ini secara otomatis diklasifikasikan sebagai karbohidrat (misalnya formaldehida). Secara biokimia, karbohidrat mengandung gugus fungsi karbonil (sebagai aldehida atau keton) dan banyak gugus hidroksil (–OH), atau senyawa yang menghasilkan senyawa-senyawa ini bila dihidrolisis. Bentuk molekul karbohidrat paling sederhana terdiri dari satu molekul gula sederhana yang disebut monosakarida, misalnya glukosa, galaktosa, dan fruktosa. Dua monosakarida yang bergabung disebut disakarida, contohnya sukrosa yang terbuat dari glukosa dan fruktosa. Terdapat pula oligosakarida yang merupakan rangkaian beberapa monosakarida. Banyak karbohidrat merupakan polimer (rantai berulang yang panjang), yang tersusun dari banyak rangkaian molekul gula,yang disebut polisakarida, misalnya pati, kitin, dan selulosa. Karbohidrat merupakan senyawa organik yang paling melimpah di Bumi. Karbohidrat memiliki berbagai fungsi dalam tubuh makhluk hidup, terutama sebagai bahan bakar (misalnya glukosa), cadangan makanan (misalnya pati pada tumbuhan dan glikogen pada hewan), dan materi pembangun (misalnya selulosa pada tumbuhan, serta kitin pada hewan dan jamur). Pada proses fotosintesis, tumbuhan berklorofil dan beberapa organisme lain mengubah karbon dioksida menjadi karbohidrat. Ahli nutrisi membagi karbohidrat menjadi dua, yaitu karbohidrat sederhana (misalnya gula pasir dan permen) dan karbohidrat kompleks (misalnya gandum utuh dan makanan yang mengandung serat seperti buah-buahan). Terminologi Dalam literatur ilmiah, istilah \"karbohidrat\" memiliki banyak sinonim, seperti \"gula\" (dalam arti luas), \"sakarida\", \"osa\", \"glusida\", \"hidrat karbon\", atau \"senyawa polihidroksi dengan aldehida atau keton\". Beberapa istilah ini, khususnya \"karbohidrat\" dan \"gula\", juga digunakan dengan arti lain. Dalam ilmu pangan dan dalam banyak konteks informal, istilah \"karbohidrat\" sering kali berarti makanan yang kaya akan karbohidrat kompleks berupa pati (seperti sereal, roti, dan pasta) atau karbohidrat sederhana, seperti gula (terdapat dalam permen, selai, dan makanan penutup). Sering kali dalam daftar informasi nutrisi, seperti Basis Data Nutrisi Nasional USDA, istilah \"karbohidrat\" digunakan untuk semua hal selain air, protein, lemak, abu, dan etanol. Terkadang pula termasuk senyawa kimia seperti asam asetat atau asam laktat, yang biasanya tidak dianggap sebagai karbohidrat. Dalam label nutrisi, karbohidrat juga termasuk serat makanan yang memang merupakan karbohidrat tetapi tidak menyumbang banyak energi makanan (kilokalori), meskipun sering dimasukkan dalam penghitungan total energi makanan seolah-olah serat ini adalah gula. Dalam arti sempit, \"gula\" diterapkan untuk karbohidrat manis dan larut, yang banyak di antaranya digunakan dalam makanan. Struktur Sebelumnya, nama \"karbohidrat\" digunakan dalam kimia untuk senyawa apa pun dengan rumus Cm(H2O)n. Menurut",
+          "title": "Karbohidrat",
+          "url": "https://id.wikipedia.org/wiki/Karbohidrat"
+        },
+        {
+          "chunk_id": "wikipedia:Karbohidrat_370",
+          "text": "pula termasuk senyawa kimia seperti asam asetat atau asam laktat, yang biasanya tidak dianggap sebagai karbohidrat. Dalam label nutrisi, karbohidrat juga termasuk serat makanan yang memang merupakan karbohidrat tetapi tidak menyumbang banyak energi makanan (kilokalori), meskipun sering dimasukkan dalam penghitungan total energi makanan seolah-olah serat ini adalah gula. Dalam arti sempit, \"gula\" diterapkan untuk karbohidrat manis dan larut, yang banyak di antaranya digunakan dalam makanan. Struktur Sebelumnya, nama \"karbohidrat\" digunakan dalam kimia untuk senyawa apa pun dengan rumus Cm(H2O)n. Menurut definisi ini, beberapa ahli kimia menganggap formaldehida (CH2O) sebagai karbohidrat paling sederhana, sementara ahli yang lain mengklaim sebutan karbohidrat paling sederhana untuk glikolaldehida. Saat ini, istilah karbohidrat umumnya dipahami dalam pengertian biokimia, dengan mengecualikan senyawa yang hanya memiliki satu atau dua karbon dan turut mencakup banyak karbohidrat biologis yang menyimpang dari rumus ini. Meskipun rumus di atas tampaknya telah meliputi karbohidrat yang umum dikenal, karbohidrat yang berlimpah dan ada di mana-mana sering kali menyimpang dari rumus tersebut. Misalnya, karbohidrat bisa mengandung gugus kimia seperti N- asetil (misalnya kitin), sulfat (misalnya glikosaminoglikan), asam karboksilat (misalnya asam sialat), dan modifikasi deoksi (misalnya fukosa dan asam sialat). Sakarida alami umumnya tersusun dari karbohidrat sederhana yang disebut monosakarida dengan rumus umum (CH2O)n dengan angka n adalah tiga atau lebih. Monosakarida umumnya memiliki struktur H–(CHOH)x(C=O)–(CHOH)y–H, yaitu aldehida atau keton dengan tambahan banyak gugus hidroksil, biasanya satu pada setiap atom karbon yang bukan bagian dari gugus fungsi aldehida atau keton. Contoh monosakarida adalah glukosa, fruktosa, dan gliseraldehida. Namun, beberapa zat biologis yang digolongkan \"monosakarida\" tidak sesuai dengan rumus ini (misalnya asam uronat dan gula deoksi seperti fukosa) dan ada banyak bahan kimia yang sesuai dengan rumus ini tetapi tidak dianggap sebagai monosakarida (misalnya formaldehida CH2O dan inositol (CH2O)6). Bentuk rantai terbuka dari monosakarida sering berdampingan dengan bentuk cincin tertutup, berupa gugus karbonil aldehida/keton (C=O) dan gugus hidroksil (–OH) yang bereaksi membentuk hemiasetal dengan jembatan C–O–C baru. Sejumlah monosakarida dapat saling dihubungkan bersama-sama menjadi molekul yang disebut polisakarida (atau oligosakarida) dengan berbagai cara. Banyak karbohidrat mengandung satu unit (atau lebih) monosakarida termodifikasi yang yang salah satu gugusnya (atau lebih) telah diganti atau dihilangkan. Misalnya deoksiribosa, suatu komponen DNA, adalah versi modifikasi dari ribosa; kitin terdiri dari unit N-asetil glukosamin yang berulang, suatu bentuk glukosa yang mengandung nitrogen. Klasifikasi Karbohidrat dapat diklasifikasikan menurut derajat polimerisasinya, dan awalnya dapat dibagi menjadi tiga kelompok utama, yaitu gula, oligosakarida, dan polisakarida. Monosakarida Monosakarida merupakan karbohidrat paling sederhana karena molekulnya hanya terdiri atas beberapa atom karbon dan tidak dapat diuraikan dengan cara hidrolisis menjadi karbohidrat yang lebih kecil. Secara kimiawi, monosakarida merupakan aldosa atau ketosa dengan dua gugus hidroksil atau lebih. Rumus kimia dari monosakarida yang tidak termodifikasi adalah (C•H2O)n, yang secara harfiah adalah \"karbon hidrat\". Monosakarida merupakan molekul bahan bakar penting",
+          "title": "Karbohidrat",
+          "url": "https://id.wikipedia.org/wiki/Karbohidrat"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.844,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-09b",
+      "question": "Sebutkan contoh monosakarida pada karbohidrat.",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Monosakarida (dari Bahasa Yunani mono: satu, sacchar: gula) adalah senyawa karbohidrat dalam bentuk gula yang paling sederhana..Gugus fungsi yang menyusun monosakarida adalah satu unit aldehid atau keton. Dalam bentuk stereoisomer, monosakarida memiliki sedikitnya satu atom karbon asimetrik. Monosakarida terbentuk dari hasil sintesis senyawa sederhana melalui proses glukoneogenesis. Pembentukan monosakarida juga dapat dilakukan melalui fotosintesis pada tumbuhan dan bakteri tertentu. Dalam lipid kompleks, monosakarida merupakan komponen pembentuk asam nukleat dan senyawa-senyawa penting. Contoh dari monosakarida adalah glukosa (dekstrosa), fruktosa (levulosa), galaktosa, xilosa, dan ribosa. Contoh lainnya: triosa: gliseraldehida dan dihidroksiaseton tetrosa: eritrosa pentosa: liksosa, ribosa, dan deoksiribosa heksosa: idosa, glukosa, fruktosa, dan galaktosa Monosakarida rantai lurus Monosakarida sederhana mempunyai rantai karbon yang lurus dan tidak bercabang dengan satu grup fungsional karbonil (C=O), dan satu grup hidroksil (OH) di setiap atom karbon yang tersisa.",
+      "sources": [
+        {
+          "title": "Monosakarida",
+          "url": "https://id.wikipedia.org/wiki/Monosakarida",
+          "doc_id": "wikipedia:Monosakarida"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9853265285491943,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 588.8059999997495,
+        "retrieve_ms": 75.50030000129482,
+        "rerank_ms": 4642.7556999988155,
+        "generate_ms": 2741.295899999386
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Monosakarida_0",
+        "wikipedia:Karbohidrat_370",
+        "wikipedia:Karbohidrat_0",
+        "wikipedia:Karbohidrat_1480",
+        "wikipedia:Karbohidrat_740",
+        "wikipedia:Monosakarida_370",
+        "wikipedia:Metabolisme_1110",
+        "wikipedia:Biokimia_740"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Monosakarida_0",
+          "text": "Monosakarida (dari Bahasa Yunani mono: satu, sacchar: gula) adalah senyawa karbohidrat dalam bentuk gula yang paling sederhana..Gugus fungsi yang menyusun monosakarida adalah satu unit aldehid atau keton. Dalam bentuk stereoisomer, monosakarida memiliki sedikitnya satu atom karbon asimetrik. Monosakarida terbentuk dari hasil sintesis senyawa sederhana melalui proses glukoneogenesis. Pembentukan monosakarida juga dapat dilakukan melalui fotosintesis pada tumbuhan dan bakteri tertentu. Dalam lipid kompleks, monosakarida merupakan komponen pembentuk asam nukleat dan senyawa-senyawa penting. Beberapa monosakarida mempunyai rasa manis. Sifat umum dari monosakarida adalah larut air, tidak berwarna, dan berbentuk padat kristal. Contoh dari monosakarida adalah glukosa (dekstrosa), fruktosa (levulosa), galaktosa, xilosa, dan ribosa. Bahan makanan alami yang sebagian besar mengandung monosakarida khususnya fruktosa dan glukosa ialah madu. Monosakarida merupakan senyawa pembentuk disakarida (seperti sukrosa) dan polisakarida (seperti selulosa dan amilum). Penggolongan Monosakarida digolongkan berdasarkan jumlah atom karbon yang dikandungnya (triosa, tetrosa, pentosa, heksosa, dan heptosa) dan gugus aktifnya, yang bisa berupa aldehida atau keton. Ini kemudian bergabung, menjadi misalnya aldoheksosa dan ketotriosa. Selanjutnya, tiap atom karbon yang mengikat gugus hidroksil (kecuali pada kedua ujungnya) bersifat optik aktif, sehingga menghasilkan beberapa karbohidrat yang berlainan meskipun struktur dasarnya sama. Sebagai contoh, galaktosa adalah aldoheksosa, namun memiliki sifat yang berbeda dari glukosa karena atom-atomnya disusun berlainan. Struktur dan penamaan Dengan beberapa pengecualian (contohnya deoksribosa), monosakarida mempunyai rumus kimia umum Cx(H2O)y, di mana x minimal 3. Monosakarida dapat dikelompokkan berdasarkan jumlah atom karbon (atau jumlah x) yang terkandung: diosa (2) triosa (3) tetrosa (4), pentosa (5), heksosa (6), heptosa (7), dan seterusnya. Jenis monosakarida yang paling penting, glukosa, merupakan heksosa. Contoh dari heptosa adalah manoheptulosa ketosa dan sedoheptulosa. Monosakarida dengan atom karbon 8 atau lebih jarang ditemukan karena agak tidak seimbang. Contoh lainnya: triosa: gliseraldehida dan dihidroksiaseton tetrosa: eritrosa pentosa: liksosa, ribosa, dan deoksiribosa heksosa: idosa, glukosa, fruktosa, dan galaktosa Monosakarida rantai lurus Monosakarida sederhana mempunyai rantai karbon yang lurus dan tidak bercabang dengan satu grup fungsional karbonil (C=O), dan satu grup hidroksil (OH) di setiap atom karbon yang tersisa. Maka, struktur molekuler dari monosakarida sederhana dapat dituliskan sebagai H(CHOH)n(C=O)(CHOH)mH, di mana n+1+m = x; maka, rumus elemennya adalah CxH2xOx. Sifat fisik Kebanyakan monosakarida tidak berwarna, dan padat kristalin (manis). Struktur Dengan beberapa pengecualian (misalnya deoksiribosa atau gula amino), monosakarida memiliki rumus kimia umum: (CH2O)n Monosakarida mengandung salah satu dari gugus fungsi keton atau aldehida. Struktur siklik Cara umum untuk menampilkan struktur siklik monosakarida adalah dengan menggunakan proyeksi Haworth. Isomerisme Biasanya digunakan sistem D,L. Tatanama Monosakarida yang mengandung gugus aldehida digolongkan sebagai aldosa, sedangkan yang mengandung gugus keton disebut ketosa. Reaksi Pembentukan asetal. Pembentukan Enzim Monosakarida dapat terbentuk melalui hidrolisis selulosa oleh enzim-enzim selulase yaitu endoglukanase, eksoglukanase, dan selobiase. Endogklukanase berperan melakukan hidrolisis secara acak pada bagian amorf selulosa. Hasil hidrolisis berupa molekul dengan massa yang",
+          "title": "Monosakarida",
+          "url": "https://id.wikipedia.org/wiki/Monosakarida"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 8.922,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    },
+    {
+      "qid": "doc-10a",
+      "question": "Apa pengertian listrik?",
+      "route": "DOC",
+      "route_source": "rule",
+      "summary": "Listrik adalah rangkaian fenomena fisika yang berhubungan dengan kehadiran dan aliran muatan listrik. Listrik menimbulkan berbagai macam efek yang telah umum diketahui, seperti petir, listrik statis, induksi elektromagnetik dan arus listrik. Adanya listrik juga bisa menimbulkan dan menerima radiasi elektromagnetik seperti gelombang radio. Dalam listrik, muatan menghasilkan medan elektromagnetik yang dilakukan ke muatan lainnya. Listrik muncul akibat adanya beberapa tipe fisika: muatan listrik: sifat beberapa partikel subatomik yang menentukan interaksi elektromagnetik.",
+      "sources": [
+        {
+          "title": "Listrik",
+          "url": "https://id.wikipedia.org/wiki/Listrik",
+          "doc_id": "wikipedia:Listrik"
+        }
+      ],
+      "sql": null,
+      "confidence": 0.9279273748397827,
+      "abstained": false,
+      "per_stage_latency_ms": {
+        "route_ms": 422.46180000074673,
+        "retrieve_ms": 77.49680000415538,
+        "rerank_ms": 2402.815499997814,
+        "generate_ms": 2593.1692000012845
+      },
+      "token_counts": {
+        "router": 0,
+        "text2sql": 0,
+        "synthesizer": 0
+      },
+      "prompt_versions": {
+        "synthesizer": "v12"
+      },
+      "retrieved_chunk_ids": [
+        "wikipedia:Listrik_0",
+        "wikipedia:Listrik_3330",
+        "wikipedia:Muatan_listrik_0",
+        "wikipedia:Arus_listrik_0",
+        "wikipedia:Medan_listrik_0",
+        "wikipedia:Listrik_3700",
+        "wikipedia:Listrik_4070",
+        "wikipedia:Listrik_4440"
+      ],
+      "sql_rows": [],
+      "partial": false,
+      "evidence_chunks": [
+        {
+          "chunk_id": "wikipedia:Listrik_0",
+          "text": "Listrik adalah rangkaian fenomena fisika yang berhubungan dengan kehadiran dan aliran muatan listrik. Listrik menimbulkan berbagai macam efek yang telah umum diketahui, seperti petir, listrik statis, induksi elektromagnetik dan arus listrik. Adanya listrik juga bisa menimbulkan dan menerima radiasi elektromagnetik seperti gelombang radio. Dalam listrik, muatan menghasilkan medan elektromagnetik yang dilakukan ke muatan lainnya. Listrik muncul akibat adanya beberapa tipe fisika: muatan listrik: sifat beberapa partikel subatomik yang menentukan interaksi elektromagnetik. Substansi yang bermuatan listrik menghasilkan dan dipengaruhi oleh medan elektromagnetik medan listrik (lihat elektrostatis): tipe medan elektromagnetik sederhana yang dihasilkan oleh muatan listrik ketika diam (maka tidak ada arus listrik). Medan listrik menghasilkan gaya ke muatan lainnya potensial listrik: kapasitas medan listrik untuk melakukan kerja pada sebuah muatan listrik, biasanya diukur dalam volt arus listrik: perpindahan atau aliran partikel bermuatan listrik, biasanya diukur dalam ampere elektromagnet: Muatan berpindah menghasilkan medan magnet. Arus listrik menghasilkan medan magnet dan perubahan medan magnet menghasilkan arus listrik Pada teknik elektro, listrik digunakan untuk: tenaga listrik yang digunakan untuk menghidupkan peralatan elektronik yang berhubungan dengan sirkuit listrik yang melibatkan komponen listrik aktif seperti tabung vakum, transistor, dioda dan sirkuit terintegrasi Fenomena listrik telah dipelajari sejak zaman purba, meskipun pemahaman secara teoritisnya berkembang lamban hingga abad ke-17 dan 18. Meski begitu, aplikasi praktisnya saat itu masih sedikit, hingga di akhir abad ke-19 para insinyur dapat memanfaatkannya pada industri dan rumah tangga. Perkembangan yang luar biasa cepat pada teknologi listrik mengubah industri dan masyarakat. Fleksibilitas listrik yang amat beragam menjadikan penggunaannya yang hampir tak terbatas seperti transportasi, pemanasan, penerangan, telekomunikasi, dan komputasi. Tenaga listrik saat ini adalah tulang punggung masyarakat industri modern. Sejarah Jauh sebelum pengetahuan tentang listrik ada, orang pada saat itu takut akan kejutan dari ikan listrik. Penduduk Mesir Kuno dari zaman 2750 BC menyebut ikan ini sebagai \"Guntur dari Nil\", dan menganggap mereka sebagai \"pelindung\" dari semua ikan lainnya. Ikan listrik kemudian juga dilaporkan satu milenium kemudian oleh Yunani Kuno, Kekaisaran Romawi dan para naturalis Arab. Beberapa penulis kuno, seperti Plinius yang Tua dan Scribonius Largus, membuktikan efek mati rasa sengatan listrik dari lele dan pari torpedo, dan tahu bahwa kejutan listrik tersebut dapat mengalir melalui benda berkonduktansi. Pasien yang terkena pirai atau sakit kepala juga diarahkan untuk memegang ikan listrik dengan harapan bahwa kejutan yang kuat tersebut mampu menyembuhkan mereka. Kemungkinan pendekatan awal dan paling dekat kepada penemuan listrik dari sumber lainnya adalah kepada orang-orang Arab, di mana sebelum abad ke-15 mereka telah memiliki kata berbahasa Arab untuk petir (raad) ke pari listrik. Beberapa budaya kuno sekitar Mediterania mengetahui bahwa beberapa benda, seperti batang ambar, dapat digosok dengan bulu kucing untuk menarik benda ringan seperti bulu. Thales membuat beberapa observasi pada listrik statis sekitar tahun 600 BC, di mana ia percaya bahwa",
+          "title": "Listrik",
+          "url": "https://id.wikipedia.org/wiki/Listrik"
+        }
+      ],
+      "status": "answered",
+      "elapsed_s": 5.922,
+      "sql_columns": [],
+      "sql_result_correct": null,
+      "status_correct": true,
+      "semantic_review": null
+    }
+  ],
+  "implementation_sha256": "247d8c03d63971e36f582ee903a3186274fdbd19b503b94fc84786edaedb97c7",
+  "config_sha256": "7eb61f55be3263c0470817f91235c32101b9cbd2a3fe1b1f2c9db50514556a58",
+  "review_scope": "Results await explicit semantic review; no phrase-matching fact score.",
+  "candidate_synthesizer": "v12",
+  "total_dataset_items": 120,
+  "selected_items": 120,
+  "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+  "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+}

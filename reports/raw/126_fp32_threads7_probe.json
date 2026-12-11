@@ -1,0 +1,257 @@
+{
+  "scope": "Candidate-only: five real reranking jobs, two workers, batch15, CPU threads7, int8=False, all15 candidates retained. API/LLM overhead and full soak are not measured.",
+  "identity": {
+    "portable_source_sha256": "fbefb4debf2f0acda90bf26f1e27a5f42da131e764e25cb95d9aa8ed0ae6d279",
+    "settings_sha256": "7eb61f55be3263c0470817f91235c32101b9cbd2a3fe1b1f2c9db50514556a58",
+    "prompt_sha256": "030d2e304231a38d7e514b4506b0c5560bd618ca91797c234b4c65c8581c8b7f",
+    "source_policy_sha256": "01d787d95105faa71f333a16b2269e280ed83733d5942bc00af45b210d3a8cc3"
+  },
+  "peak_process_rss_mib": 3691.51171875,
+  "waves": [
+    {
+      "wave": 1,
+      "five_reranks_wall_s": 22.875,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.906,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.922,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.828,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.859,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 5.141,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "five_reranks_wall_s": 22.609,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.859,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.828,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.828,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.828,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 4.953,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "five_reranks_wall_s": 22.734,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.859,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.844,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.875,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 8.875,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 5.015,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ],
+          "same_top8_as_fp32": null
+        }
+      ]
+    }
+  ],
+  "local_operations_gate": "NOT_RUN",
+  "public_production_gate": "NOT_MET"
+}

@@ -3,6 +3,7 @@ from types import SimpleNamespace
 
 import httpx
 import pytest
+import psycopg
 
 import nusalens.api.app as api_module
 
@@ -64,9 +65,10 @@ async def test_search_fails_closed_when_index_is_empty(monkeypatch):
     assert "index=empty" in response.json()["detail"]
 
 
-async def test_malformed_request_is_rejected_before_dependency_work(monkeypatch):
+@pytest.mark.parametrize("question", ["", "   ", "\n\t"])
+async def test_malformed_request_is_rejected_before_dependency_work(monkeypatch, question):
     monkeypatch.setattr(api_module, "readiness", lambda: pytest.fail("readiness must not run for malformed input"))
-    response = await _request("POST", "/ask", json={"question": ""})
+    response = await _request("POST", "/ask", json={"question": question})
 
     assert response.status_code == 422
 
@@ -85,3 +87,21 @@ async def test_insufficient_evidence_is_returned_as_an_abstention(monkeypatch):
     assert response.status_code == 200
     assert response.json()["abstained"] is True
     assert response.json()["answer"] == "Bukti tidak cukup."
+
+
+@pytest.mark.parametrize("error", [psycopg.OperationalError, psycopg.InterfaceError])
+async def test_database_link_failure_is_retryable_and_does_not_leak_details(monkeypatch, error):
+    monkeypatch.setattr(api_module, "readiness", lambda: {
+        "database": "ok", "migrations": "ok", "index": "ok", "ollama": "ok",
+    })
+    def broken(_):
+        raise error("private connection details must not leave the server")
+    monkeypatch.setattr(api_module, "get_pipeline", lambda: SimpleNamespace(answer=broken))
+    response = await _request("POST", "/ask", json={"question": "Apa itu proton?"})
+    assert response.status_code == 503 and response.headers["Retry-After"] == "5"
+    assert response.json()["code"] == "database_unavailable"
+    assert "private connection details" not in response.text
+    healthy = SimpleNamespace(route="SQL", route_source="rule", summary="Terpulihkan", sources=[],
+                              sql=None, confidence=.9, abstained=False, per_stage_latency_ms={})
+    monkeypatch.setattr(api_module, "get_pipeline", lambda: SimpleNamespace(answer=lambda _: healthy))
+    assert (await _request("POST", "/ask", json={"question": "Berapa populasinya?"})).status_code == 200

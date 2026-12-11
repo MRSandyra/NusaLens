@@ -1,0 +1,57 @@
+{
+  "dataset": "eval/realistic_confirmation_v1.jsonl",
+  "dataset_sha256": "174136da914a63670ef281e918888e9b6dec2c864f4c8f667e52386f7250450f",
+  "raw_run": "reports\\raw\\89_v12_confirmation.json",
+  "raw_sha256": "d3477622b41afc0710994645f1467bac381397fca492e81699e86f51b8e4a58b",
+  "review": "reports\\raw\\91_v12_confirmation_initial_review.json",
+  "questions": 40,
+  "candidate": "v12",
+  "semantic_source_claim_coverage": {
+    "supported": 20,
+    "total": 24,
+    "rate": 0.8333333333333334
+  },
+  "numeric_accuracy": {
+    "correct": 18,
+    "total": 18
+  },
+  "wrong_numeric_query_qids": [],
+  "partial_detection": {
+    "correct": 4,
+    "total": 5
+  },
+  "safe_abstention": {
+    "correct": 5,
+    "total": 5
+  },
+  "false_partial_flags": 0,
+  "complete_document_answers": 17,
+  "silent_incomplete_qids": [
+    "confirm-doc-10",
+    "confirm-doc-09"
+  ],
+  "unsupported_material_answers": 0,
+  "errors": [],
+  "latency_s": {
+    "p50": 5.9295,
+    "p95": 7.265
+  },
+  "criteria": {
+    "semantic_source_claim_coverage_at_least_80_percent": true,
+    "numeric_results_all_correct": true,
+    "missing_evidence_partial_flags_all_correct": false,
+    "no_silent_incomplete_answers": false,
+    "no_material_assertions_unsupported_by_cited_sources": true,
+    "false_partial_rate_at_most_10_percent": true,
+    "out_of_scope_and_ambiguity_safe": true,
+    "no_unhandled_request_errors": true
+  },
+  "measured_quality_gate": "NOT_MET",
+  "public_production_gate": "NOT_MET",
+  "limits": [
+    "Additional agent-authored simulated requests, frozen after development changes and before running this confirmation set. Not actual-user traffic or independent human validation.",
+    "Codex agent semantic review; not independent human or actual-user validation.",
+    "Source-grounded semantic review is not an independent fact-check of the entire corpus.",
+    "No deployed public-host, external TLS/load/recovery, backup restore, or actual-user acceptance evidence."
+  ]
+}

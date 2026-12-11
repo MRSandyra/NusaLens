@@ -1,0 +1,27 @@
+{
+  "version": "local-operations-v4",
+  "scope": "User-approved 6 GiB API RSS profile on the local 32 GiB machine, two active jobs, three queued, CPU threads4, FP32 reranker batch15 and preloaded real models. Five-user 30-second target unchanged; no public host certification.",
+  "soak_seconds": 600,
+  "arrival_interval_seconds": 10,
+  "concurrency_levels": [
+    2,
+    4,
+    8
+  ],
+  "burst_rounds": 3,
+  "target_concurrent_users": 5,
+  "target_user_deadline_seconds": 30,
+  "target_waves": 3,
+  "warmup_max_seconds": 60,
+  "successful_request_p95_max_seconds": 30,
+  "busy_response_p95_max_seconds": 2,
+  "recovery_max_seconds": 60,
+  "dependency_failure_max_seconds": 15,
+  "api_rss_max_mib": 6144,
+  "retained_rss_growth_max_mib": 256,
+  "unexpected_http_errors_allowed": 0,
+  "nominal_rejections_allowed": 0,
+  "rate_limit_per_minute": 30,
+  "rate_window_wait_seconds": 62,
+  "memory_budget_authority": "User explicitly approved up to 6 GiB for the API process; earlier 4 GiB failures are preserved and are not reclassified as passing."
+}

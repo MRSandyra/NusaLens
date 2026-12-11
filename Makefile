@@ -5,7 +5,7 @@ UV ?= uv
 PYTHON ?= $(UV) run python
 # This intentionally avoids installing the project's ML/runtime dependency set.  It has only
 # the packages needed to import the CLI/API surface and validate recorded evidence.
-SMOKE_PYTHON ?= $(UV) run --no-project --with typer==0.27.2 --with pydantic==2.13.5 --with pydantic-settings==2.15.0 --with pyyaml==6.0.3 --with httpx==0.28.1 --with fastapi==0.142.1 --with "psycopg[binary]==3.3.6" python
+SMOKE_PYTHON ?= $(UV) run --no-project --with typer==0.27.2 --with pydantic==2.13.5 --with pydantic-settings==2.15.0 --with pyyaml==6.0.3 --with httpx==0.28.1 --with fastapi==0.142.1 --with "psycopg[binary]==3.3.6" --with sqlglot==30.20.0 python
 
 .PHONY: setup setup-env models migrate seed health ingest index bootstrap verify smoke eval train-embed serve mcp test test-unit test-integration all db-up db-down
 

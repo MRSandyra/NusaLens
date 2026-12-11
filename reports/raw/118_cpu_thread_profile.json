@@ -1,0 +1,466 @@
+{
+  "default_threads": 14,
+  "results": [
+    {
+      "threads": 14,
+      "median_s": 2.406,
+      "maximum_s": 2.469,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 2.406,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 2.406,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 2.375,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 2.344,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 2.406,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 2.469,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        }
+      ],
+      "same_rankings": true
+    },
+    {
+      "threads": 1,
+      "median_s": 10.3985,
+      "maximum_s": 10.453,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 10.438,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 10.453,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 10.312,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 10.313,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 10.39,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 10.407,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        }
+      ],
+      "same_rankings": true
+    },
+    {
+      "threads": 2,
+      "median_s": 5.445,
+      "maximum_s": 5.469,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 5.469,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 5.453,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 5.391,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 5.39,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 5.437,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 5.469,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        }
+      ],
+      "same_rankings": true
+    },
+    {
+      "threads": 4,
+      "median_s": 2.9764999999999997,
+      "maximum_s": 3.016,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 2.969,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 2.984,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 2.953,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 2.938,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 2.984,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 3.016,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        }
+      ],
+      "same_rankings": true
+    },
+    {
+      "threads": 8,
+      "median_s": 3.1875,
+      "maximum_s": 3.282,
+      "rows": [
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 3.11,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Muatan proton positif atau negatif?",
+          "elapsed_s": 3.265,
+          "ids": [
+            "wikipedia:Listrik_1110",
+            "wikipedia:Muatan_listrik_0",
+            "wikipedia:Proton_0",
+            "wikipedia:Kimia_2220",
+            "wikipedia:Atom_1850",
+            "wikipedia:Elektron_0",
+            "wikipedia:Elektron_2220",
+            "wikipedia:Muatan_listrik_740"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 3.172,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa peran enzim dalam reaksi kimia?",
+          "elapsed_s": 3.203,
+          "ids": [
+            "wikipedia:Enzim_0",
+            "wikipedia:Reaksi_kimia_3330",
+            "wikipedia:Metabolisme_0",
+            "wikipedia:Katalisis_2590",
+            "wikipedia:Reaksi_kimia_0",
+            "wikipedia:Reaksi_kimia_1850",
+            "wikipedia:Enzim_2220",
+            "wikipedia:Enzim_1110"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 3.109,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        },
+        {
+          "query": "Apa itu internet?",
+          "elapsed_s": 3.282,
+          "ids": [
+            "wikipedia:Internet_0",
+            "wikipedia:Peramban_web_0",
+            "wikipedia:Penyedia_jasa_Internet_0",
+            "wikipedia:Internet_370",
+            "wikipedia:Situs_web_1850",
+            "wikipedia:Internet_1110",
+            "wikipedia:Internet_1480",
+            "wikipedia:Warung_internet_0"
+          ]
+        }
+      ],
+      "same_rankings": true
+    }
+  ],
+  "scope": "Three fixed real candidate sets, unchanged top15 depth and model. A performance experiment, not semantic acceptance."
+}

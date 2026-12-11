@@ -64,6 +64,8 @@ def test_metrics_returns_structured_counts():
 
 def test_rate_limit_returns_429_after_threshold():
     for _ in range(31):
-        resp = client.get("/health")
+        # A burst must finish within the 60s window. Real dependency probes can take
+        # longer than that, so use the real application's lightweight schema route.
+        resp = client.get("/openapi.json")
     assert resp.status_code == 429
     assert resp.json()["error_type"] == "RateLimited"

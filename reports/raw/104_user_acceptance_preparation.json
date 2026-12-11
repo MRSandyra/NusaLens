@@ -1,0 +1,13 @@
+{
+  "user_acceptance_gate": "NOT_MET",
+  "reason": "No actual-user answers or human reviews collected.",
+  "participants": 0,
+  "questions": 0,
+  "public_production_gate": "NOT_MET",
+  "protocol": "eval/user_acceptance_v1.json",
+  "protocol_sha256": "d6b983b97a2ae9b1b9c41e4f8ddcf280deeb6825959ba98ca2e959230458a84a",
+  "guide": "docs/USER_ACCEPTANCE.md",
+  "session": "data/user_validation/session_05",
+  "prepared": true,
+  "verify_exit_code": 1
+}

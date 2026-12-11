@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from pydantic import SecretStr
+from pydantic import Field, SecretStr
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 if not (PROJECT_ROOT / "config" / "settings.yaml").is_file():
@@ -12,7 +12,8 @@ if not (PROJECT_ROOT / "config" / "settings.yaml").is_file():
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
-    db_host: str = "localhost"
+    # Docker's local database port is IPv4; avoid an IPv6 localhost fallback on Windows.
+    db_host: str = "127.0.0.1"
     db_port: int = 55433
     db_name: str = "nusalens"
     db_user: str = "nusalens"
@@ -38,6 +39,8 @@ class Settings(BaseSettings):
     top_k_sparse: int = 50
     rerank_top_n: int = 15
     final_top_k: int = 8
+    cpu_inference_threads: int = Field(default=4, ge=1, le=32)
+    reranker_batch_size: int = Field(default=15, ge=1, le=32)
 
     # Phase 9 abstain gate / fast-router thresholds. Years measured directly from
     # fact_indicator (SELECT min(year), max(year)), not assumed; reranker threshold measured
@@ -51,6 +54,9 @@ class Settings(BaseSettings):
     api_public_mode: bool = False
     api_key: SecretStr = SecretStr('')
     api_max_concurrent: int = 1
+    api_max_queued: int = 4
+    api_queue_wait_s: float = 24.0
+    api_preload_models: bool = False
     api_max_body_bytes: int = 16384
 
     # Applied via the DSN itself (a libpq connection parameter) rather than passed to every one

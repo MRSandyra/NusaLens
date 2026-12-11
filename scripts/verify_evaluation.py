@@ -34,6 +34,13 @@ def main() -> int:
     args = parser.parse_args()
 
     active = yaml.safe_load((ROOT/'config/settings.yaml').read_text(encoding='utf-8'))['prompts']['synthesizer']
+    if active == 'v12':
+        result = runpy.run_path(str(ROOT/'scripts/verify_v12_readiness.py'))['summarize']()
+        print(json.dumps(result, indent=2))
+        if args.require_fact_coverage_target:
+            return int(any(b['semantic_source_claim_coverage']['rate'] < FACT_COVERAGE_TARGET
+                           for b in result['benchmarks']))
+        return int(args.require_production_gate and result['public_production_gate'] != 'PASS')
     if active == 'v11':
         result = runpy.run_path(str(ROOT/'scripts/verify_public_readiness.py'))['summarize']()
         print(json.dumps({k:v for k,v in result.items() if k!='per_item'},indent=2))
